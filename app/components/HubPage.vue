@@ -18,6 +18,31 @@ const route = useRoute()
 const router = useRouter()
 const { theme: selectedTheme } = useKnotTheme()
 const pilot = computed(() => isFractalWeaveRoute(route.path))
+const livingHub = computed(() => route.path.replace(/\/$/, "") === "/lore")
+const motionPreference = useCookie("tkk-motion", { default: () => "full", sameSite: "lax", maxAge: 31536000 })
+const loreRoutes = SECTION_ROUTES_BY_SYSTEM.lore
+const nextLoreRoute = ref(null)
+const hoveredLoreRoute = ref(null)
+const focusedLoreRoute = ref(null)
+const previousLoreRoute = useState("lore-previous-route", () => null)
+const highlightedLoreRoute = computed(() => nextLoreRoute.value || focusedLoreRoute.value || hoveredLoreRoute.value)
+let removeLoreRouteHook
+
+function beginLoreNavigation(event, destination) {
+  if (event.button > 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
+  nextLoreRoute.value = destination
+}
+
+onMounted(() => {
+  if (!livingHub.value) return
+  removeLoreRouteHook = router.afterEach((destination, source, failure) => {
+    if (!failure && source.path.replace(/\/$/, "") === "/lore" && Object.values(loreRoutes).includes(destination.path)) {
+      previousLoreRoute.value = destination.path
+    }
+    nextLoreRoute.value = null
+  })
+})
+onUnmounted(() => removeLoreRouteHook?.())
 const pilotPalette = computed(() => pilot.value ? FRACTAL_WEAVE_THEMES[selectedTheme.value] : null)
 const sparkMaskId = `spark-occlusion-${useId().replace(/[^a-z0-9_-]/gi, '')}`
 const sparkFadeId = `spark-fade-${useId().replace(/[^a-z0-9_-]/gi, '')}`
@@ -235,7 +260,7 @@ watch(() => state.active, (id) => {
 })
 
 const canvasEl = ref(null)
-const { start, stop } = useKnotCanvas(canvasEl, 46, selectedTheme, pilotPalette)
+const { start, stop } = useKnotCanvas(canvasEl, 46, selectedTheme, pilotPalette, livingHub, motionPreference)
 onMounted(start)
 onUnmounted(stop)
 
@@ -258,6 +283,10 @@ const center = reactive({ x: 0, y: 0 })
 function applyFit() {
   center.x = window.innerWidth / 2 + 34
   center.y = window.innerHeight / 2
+  if (livingHub.value) {
+    fit.value = Math.min(1.14, (window.innerWidth - 112) / 1000, (window.innerHeight - 90) / 828)
+    return
+  }
   const sys = state.view === 'system'
   const wide = sys && state.section === 'Классы'
   const HW = wide ? 712 : 645, HH = wide ? 470 : 500
@@ -414,7 +443,7 @@ function mkNode(o, th) {
   const frameKnot = o.frameKnot || o.knot
   const frameRadius = mantraFrame ? '2px' : '7px'
   return {
-    label: o.label, sub: o.sub || '', onClick: o.onClick || null,
+    label: o.label, sub: o.sub || '', onClick: o.onClick || null, to: o.to, hubCenter: o.hubCenter,
     sparkOccluder: { x:o.x, y:o.y, r:Math.max(18, o.knot*0.72) },
     noImg: !hasImg,
     hasFrame: o.frame === 'diamond' || mantraFrame,
@@ -486,7 +515,7 @@ function mkLink(d, kind, open, th) {
       animation:'threadBead 15s linear infinite', animationDelay:(idx*0.6)+'s' } }
 }
 
-function mkLoreLink(d, open, th, kind = 'thread') {
+function mkLoreLink(d, open, th, kind = 'thread', to = null) {
   const ornament = kind === 'ornament'
   const lace = kind === 'lace'
   const alpha = ornament ? 0.08 : (lace ? 0.18 : (open ? 0.82 : 0.48))
@@ -500,7 +529,7 @@ function mkLoreLink(d, open, th, kind = 'thread') {
     transition: 'stroke .45s, stroke-width .45s',
   }
   if (ornament) base.strokeDasharray = '1 9'
-  return { d, base, hasGlow:false, hasSpark:false, flow:{ stroke:'none', fill:'none' } }
+  return { d, base, to, kind, hasGlow:false, hasSpark:false, flow:{ stroke:'none', fill:'none' } }
 }
 function mkThread(d, open, dash, th) {
   const idx = _ci++
@@ -664,6 +693,7 @@ const vm = computed(() => {
       // once as it nears its node instead of radiating as a straight spoke,
       // so navigation still reads as one continuous ornament.
       const loreRingSections = ['Пантеон', 'Осколки', 'География', 'Фракции', 'Нить Башни Мафраш', 'Гильдии', 'Сказания', 'Узлы', 'Глоссарий', 'Календарь']
+      const ringSections = [...new Set([...loreRingSections, ...sysObj.sections])]
       const loreRingRadius = 350
       function loreSpoke(angleDeg) {
         const rad = angleDeg * Math.PI / 180
@@ -675,11 +705,11 @@ const vm = computed(() => {
         return { pos: pEnd, d, bends: [p1, p2, p3] }
       }
       const lorePositions = {}
-      const loreRoutes = {}
-      loreRingSections.forEach((sec, i) => {
-        const spoke = loreSpoke(i * (360 / loreRingSections.length))
+      const loreSpokes = {}
+      ringSections.forEach((sec, i) => {
+        const spoke = loreSpoke(i * (360 / ringSections.length))
         lorePositions[sec] = spoke.pos
-        loreRoutes[sec] = [spoke.d, spoke.bends]
+        loreSpokes[sec] = [spoke.d, spoke.bends]
       })
 
       // Nested octagons, two interlocked squares and angular diagonals build the
@@ -704,7 +734,7 @@ const vm = computed(() => {
       for (let i=0; i<8; i++) {
         const points = petal.map(point => rotateLorePoint(point, i*Math.PI/4))
         const d = `M ${points[0][0]} ${points[0][1]} ` + points.slice(1).map(([px, py]) => `L ${px} ${py}`).join(' ') + ' Z'
-        connectors.push(mkLoreLink(d, false, th, i%2?'ornament':'lace'))
+        connectors.push(mkLoreLink(d, false, th, livingHub.value ? 'solar' : i%2?'ornament':'lace'))
       }
       ;[
         [0,-268],[238,-188],[338,0],[238,188],[0,268],[-238,188],[-338,0],[-238,-188],
@@ -713,20 +743,21 @@ const vm = computed(() => {
 
       sysObj.sections.forEach((sec) => {
         const [x, y] = lorePositions[sec]
-        const [d, bends] = loreRoutes[sec]
+        const [d, bends] = loreSpokes[sec]
         const isOpen = S.section === sec
-        connectors.push(mkLoreLink(d, isOpen, th))
+        const destination = loreRoutes[sec]
+        connectors.push(mkLoreLink(d, isOpen, th, 'thread', destination))
         bends.forEach(([bx, by], bi) => markers.push(mkMarker(bx, by, bi === 1 ? 3.2 : 2.5, false, th)))
         nodes.push(mkNode({
           cx:CX, x, y, scale:isOpen?1.14:1, opacity:1, color:isOpen?inkHi:ink,
           knot:70, label:sec, sub:'', lsize:12.5,
           dense:true, wrap:true, active:isOpen,
-          frame:'mantra', mask:nodeImg(sec, sysObj.id), onClick:() => openSection(sec),
+          frame:'mantra', mask:nodeImg(sec, sysObj.id), to:destination, onClick:() => openSection(sec),
         }, th))
       })
 
       const outerThread = 'M 0 -328 L 296 -232 L 416 0 L 296 232 L 0 328 L -296 232 L -416 0 L -296 -232 Z'
-      sparks.push(mkSpark(outerThread, 92, '-18s'))
+      if (!livingHub.value) sparks.push(mkSpark(outerThread, 92, '-18s'))
     } else if (sysObj.groups) {
       // ---- knot library. Section knots sit on a ring; every connection is a
       // drafted "circuit-board" branch (the /dnd5e/races look) — right-angle
@@ -790,7 +821,7 @@ const vm = computed(() => {
     const centreLabel = sysObj.id === 'lore' ? '' : sysObj.name
     const centreSub = sysObj.id === 'lore' ? '' : sysObj.tag
     nodes.unshift(mkNode({ cx:CX, x:0, y:0, scale:1.1, opacity:1, color:inkHi, knot:150,
-      img:IMG[sysObj.id], label:centreLabel, sub:centreSub, lsize:25, active:true, onClick:() => recenter() }, th))
+      img:IMG[sysObj.id], label:centreLabel, sub:centreSub, lsize:25, active:true, hubCenter: livingHub.value, to: livingHub.value ? '/' : undefined, onClick:() => recenter() }, th))
   }
 
   const showSection = !!S.section && !!sysObj
@@ -1176,13 +1207,14 @@ if (initialClass) await loadClassData()
 </script>
 
 <template>
-  <div class="tkk" :class="[`theme-${state.theme}`, { 'is-lore-map': vm.isLoreMap, 'ds-atlas': !vm.isSystem || state.active === '2024' }]" :style="{ background: vm.th.bg }">
+  <div class="tkk" :class="[`theme-${state.theme}`, { 'is-lore-map': vm.isLoreMap, 'living-hub': livingHub, 'ds-atlas': !vm.isSystem || state.active === '2024' }]" :style="{ background: vm.th.bg, '--living-scale': fit }">
     <canvas ref="canvasEl" class="tkk-canvas" aria-hidden="true" />
     <div v-if="vm.isLoreMap" class="tkk-lore-carpet-bg" aria-hidden="true" />
 
     <main v-if="!vm.showClassPage && !vm.showCards && !vm.showLoreHistory && !vm.showLoreGlossary && !vm.showLorePantheon && !vm.showLoreGeography && !vm.showLoreShards && !vm.showLoreFactions && !vm.showLoreTales && !vm.showLoreUzly && !vm.showLoreCalendar && !vm.showLoreGuilds" class="tkk-mobile" aria-label="Мобильная навигация">
       <header class="tkk-mobile-head">
-        <button class="tkk-mobile-back ds-control ds-button" :class="{ placeholder: !vm.isSystem }" type="button" :aria-label="vm.isSystem ? 'Назад к системам' : undefined" :tabindex="vm.isSystem ? 0 : -1" @click="vm.isSystem && goUp()">
+        <NuxtLink v-if="livingHub" to="/" class="tkk-mobile-back ds-control ds-button" aria-label="Назад к системам"><UiActionIcon name="back" /></NuxtLink>
+        <button v-else class="tkk-mobile-back ds-control ds-button" :class="{ placeholder: !vm.isSystem }" type="button" :aria-label="vm.isSystem ? 'Назад к системам' : undefined" :tabindex="vm.isSystem ? 0 : -1" @click="vm.isSystem && goUp()">
           <UiActionIcon name="back" />
         </button>
         <div class="tkk-mobile-brand">
@@ -1210,7 +1242,8 @@ if (initialClass) await loadClassData()
 
       <template v-else>
         <section class="tkk-mobile-system-hero">
-          <button class="tkk-mobile-system-orbit" type="button" aria-label="Вернуться назад" @click="mobileCentralBack">
+          <NuxtLink v-if="livingHub" to="/" class="tkk-mobile-system-orbit" aria-label="Вернуться к системам"><span /><span /><img :src="IMG.lore" alt=""></NuxtLink>
+          <button v-else class="tkk-mobile-system-orbit" type="button" aria-label="Вернуться назад" @click="mobileCentralBack">
             <span /><span />
             <img :src="IMG[state.active]" alt="">
           </button>
@@ -1245,11 +1278,21 @@ if (initialClass) await loadClassData()
           <div class="tkk-mobile-groups">
             <section v-for="(group, groupIndex) in mobileGroups" :key="group.name" class="tkk-mobile-group">
               <header v-if="!vm.isLoreMap"><span>0{{ groupIndex + 1 }}</span><h3>{{ group.name }}</h3></header>
-              <button v-for="section in group.sections" :key="section" type="button" class="ds-control" @click="openSection(section)">
+              <template v-for="section in group.sections" :key="section">
+                <NuxtLink v-if="livingHub && loreRoutes[section]" :to="loreRoutes[section]" no-prefetch class="living-mobile-link ds-control"
+                  :data-selected="previousLoreRoute === loreRoutes[section] || undefined"
+                  :data-navigating="nextLoreRoute === loreRoutes[section] || undefined"
+                  @click="beginLoreNavigation($event, loreRoutes[section])">
+                  <span class="tkk-mobile-section-knot"><img :src="nodeImg(section, state.active)" alt=""></span>
+                  <b>{{ section }}</b>
+                  <UiActionIcon name="next" />
+                </NuxtLink>
+                <button v-else type="button" class="ds-control" @click="openSection(section)">
                 <span class="tkk-mobile-section-knot"><img v-if="nodeImg(section, state.active)" :src="nodeImg(section, state.active)" alt=""></span>
                 <b>{{ section }}</b>
                 <UiActionIcon name="next" />
-              </button>
+                </button>
+              </template>
             </section>
           </div>
         </section>
@@ -1287,7 +1330,7 @@ if (initialClass) await loadClassData()
       </g>
     </svg>
 
-    <svg class="tkk-conn">
+    <svg class="tkk-conn" aria-hidden="true" focusable="false">
       <g :transform.attr="`translate(${center.x},${center.y}) scale(${fit})`">
         <defs>
           <radialGradient :id="sparkFadeId">
@@ -1313,7 +1356,7 @@ if (initialClass) await loadClassData()
         </g>
         <g v-for="(c, i) in vm.connectors" :key="'c'+i" :mask="`url(#${sparkMaskId})`">
           <path v-if="c.hasGlow" :d="c.d" :style="c.glow" />
-          <path :d="c.d" :style="c.base" />
+          <path :d="c.d" :style="c.base" :data-thread="livingHub && c.to || undefined" :data-ornament="livingHub && !c.to ? c.kind : undefined" :class="{ 'living-thread-highlight': livingHub && c.to && highlightedLoreRoute === c.to }" />
           <path :d="c.d" :style="c.flow" />
           <circle v-if="c.hasSpark" :r.attr="c.sparkR" :style="c.sparkStyle">
             <animateMotion :dur="c.sparkDur" :begin="c.sparkBegin" repeatCount="indefinite" :path="c.d" />
@@ -1328,10 +1371,10 @@ if (initialClass) await loadClassData()
     </svg>
 
     <div class="tkk-nodes" :style="{ transform: `scale(${fit})` }">
-      <div v-for="(node, i) in vm.nodes" :key="'n'+i" class="tkk-node" :class="{ 'is-interactive': !!node.onClick }" :style="node.boxStyle" :role="pilot && node.onClick ? 'button' : undefined"
-        :tabindex="pilot && node.onClick ? (state.section ? -1 : 0) : undefined"
-        :aria-label="pilot && node.onClick ? node.label : undefined"
-        @click="node.onClick?.()"
+      <div v-for="(node, i) in vm.nodes" :key="'n'+i" class="tkk-node" :class="{ 'is-interactive': !!node.onClick && !(livingHub && node.to), 'living-node': livingHub && node.to, 'living-center': livingHub && node.hubCenter }" :style="node.boxStyle" :role="pilot && node.onClick && !(livingHub && node.to) ? 'button' : undefined"
+        :tabindex="pilot && node.onClick && !(livingHub && node.to) ? (state.section ? -1 : 0) : undefined"
+        :aria-label="pilot && node.onClick && !(livingHub && node.to) ? node.label : undefined"
+        @click="!(livingHub && node.to) && node.onClick?.()"
         @keydown.enter.self="pilot && node.onClick?.()"
         @keydown.space.self="pilot && node.onClick && ($event.preventDefault(), node.onClick())"
       >
@@ -1348,7 +1391,16 @@ if (initialClass) await loadClassData()
             </g>
           </svg>
         </div>
-        <div :style="node.textStyle">
+        <NuxtLink v-if="livingHub && node.to" :to="node.to" no-prefetch class="living-knot-link"
+          :data-selected="previousLoreRoute === node.to || undefined"
+          :data-navigating="nextLoreRoute === node.to || undefined"
+          :aria-label="node.hubCenter ? 'Вернуться к системам' : undefined"
+          @pointerenter="hoveredLoreRoute = node.to" @pointerleave="hoveredLoreRoute = null"
+          @focus="focusedLoreRoute = node.to" @blur="focusedLoreRoute = null"
+          @click="beginLoreNavigation($event, node.to)">
+          <span class="living-knot-label">{{ node.hubCenter ? 'Узел Узлов' : node.label }}</span>
+        </NuxtLink>
+        <div v-else :style="node.textStyle">
           <div :style="node.labelStyle">{{ node.label }}</div>
           <div :style="node.subStyle">{{ node.sub }}</div>
         </div>
@@ -1360,7 +1412,11 @@ if (initialClass) await loadClassData()
       <div class="tkk-wordmark-title">TKK<span style="opacity:.5">.club</span></div>
     </div>
 
-    <div v-if="vm.isSystem && route.path !== '/dnd55e'" class="tkk-crumb">
+    <nav v-if="livingHub" aria-label="Навигационная цепочка" class="tkk-crumb">
+      <NuxtLink to="/" class="tkk-crumb-link">Системы</NuxtLink><span aria-hidden="true" class="tkk-crumb-sep">/</span>
+      <span aria-current="page" class="tkk-crumb-strong">Lore</span>
+    </nav>
+    <div v-else-if="vm.isSystem && route.path !== '/dnd55e'" class="tkk-crumb">
       <span class="tkk-crumb-link" @click="recenter">Системы</span>
       <span class="tkk-crumb-sep">/</span>
       <span class="tkk-crumb-link tkk-crumb-strong" @click="crumbSystem">{{ vm.activeName }}</span>
@@ -1388,7 +1444,8 @@ if (initialClass) await loadClassData()
     </div>
 
     <div class="tkk-sidebar">
-      <button type="button" class="tkk-sidebar-btn tkk-sidebar-main ds-control" title="Главная" aria-label="Главная" @click="mobileHome">
+      <NuxtLink v-if="livingHub" to="/" class="tkk-sidebar-btn tkk-sidebar-main ds-control" aria-label="Главная"><UiActionIcon name="home" /></NuxtLink>
+      <button v-else type="button" class="tkk-sidebar-btn tkk-sidebar-main ds-control" title="Главная" aria-label="Главная" @click="mobileHome">
         <UiActionIcon name="home" />
       </button>
       <button type="button" class="tkk-sidebar-btn ds-control" title="Поиск" aria-label="Поиск" :aria-expanded="state.overlay === 'search'" @click="toggleOverlay('search')">
@@ -1412,7 +1469,7 @@ if (initialClass) await loadClassData()
       </button>
     </div>
 
-    <UiMobileNav :current="mobileNavCurrent" @select="selectMobileNav" />
+    <UiMobileNav :current="mobileNavCurrent" :home-link="livingHub" @select="selectMobileNav" />
 
     <div v-if="mobileMoreOpen" class="tkk-mobile-more-backdrop" @click="mobileMoreOpen = false">
       <section class="tkk-mobile-more" aria-label="Дополнительные действия" @click.stop>
@@ -1436,7 +1493,7 @@ if (initialClass) await loadClassData()
     <LazyLoreUzlyPage v-if="vm.showLoreUzly" :theme="vm.th" @up="closeLoreHistory" />
     <SectionCards v-if="vm.showCards" :vm="vm" @up="goUp" @add-bookmark="addBookmark" v-model:query="state.cardQuery" />
 
-    <HubOverlays :vm="vm" :state="state" :pilot="pilot" @close="closeOverlay" @stop="stopClick" />
+    <HubOverlays :vm="vm" :state="state" :pilot="pilot" :living-hub="livingHub" v-model:motion="motionPreference" @close="closeOverlay" @stop="stopClick" />
   </div>
 </template>
 

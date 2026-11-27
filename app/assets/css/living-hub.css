@@ -1,0 +1,170 @@
+/* Lore map only. The material and palette are supplied by Foundations 07.2–07.3. */
+html[data-theme][data-design="fractal-weave"] .living-hub {
+  --living-knot-ink: var(--theme-text);
+  --living-knot-glow: rgba(var(--theme-thread-rgb), .26);
+
+  & .tkk-lore-carpet-bg {
+    opacity: .5;
+  }
+
+  & .tkk-conn {
+    transition: opacity .18s ease;
+  }
+
+  & .tkk-conn path[data-ornament="solar"] {
+    stroke: var(--theme-thread) !important;
+    stroke-width: .85 !important;
+    opacity: .15;
+  }
+
+  &.theme-shamas .tkk-conn path[data-ornament="solar"] {
+    stroke: var(--theme-accent) !important;
+    opacity: .26;
+  }
+
+  & .tkk-conn path[data-ornament] {
+    transition: opacity .18s ease;
+  }
+
+  &:has(.living-thread-highlight) .tkk-conn path[data-ornament] {
+    opacity: .35;
+  }
+
+  &:has(.living-thread-highlight) .tkk-conn path[data-ornament="solar"] {
+    opacity: .08;
+  }
+
+  & .tkk-conn path.living-thread-highlight {
+    stroke: var(--theme-accent-strong) !important;
+    stroke-width: 2.25 !important;
+  }
+
+  & .living-node .tkk-knot {
+    animation: none !important;
+    filter: drop-shadow(0 0 6px var(--living-knot-glow)) !important;
+    transition: transform .16s ease, filter .16s ease !important;
+  }
+
+  &:is(.theme-shamas, .theme-manu) .living-node .tkk-knot {
+    filter: brightness(.68) drop-shadow(0 0 3px var(--living-knot-glow)) !important;
+  }
+
+  & .living-node:has(.living-knot-link:is(:hover, :focus-visible)) .tkk-knot {
+    transform: translate(-50%, -50%) scale(1.045) !important;
+  }
+
+  & .living-node:has(.living-knot-link:active) .tkk-knot {
+    transform: translate(-50%, -50%) scale(.98) !important;
+  }
+
+  & .living-knot-link {
+    position: absolute;
+    z-index: 2;
+    width: max(72px, calc(48px / var(--living-scale)));
+    height: max(72px, calc(48px / var(--living-scale)));
+    border-radius: 10px;
+    transform: translate(-50%, -50%);
+    text-decoration: none;
+    color: var(--living-knot-ink);
+    pointer-events: auto;
+  }
+
+  & .living-center .living-knot-link {
+    width: 142px;
+    height: 142px;
+  }
+
+  & .living-knot-label {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 50%;
+    width: min(180px, calc(146px / var(--living-scale)));
+    padding: 3px 5px;
+    border-radius: 5px;
+    transform: translateX(-50%);
+    background: var(--theme-canvas);
+    color: var(--living-knot-ink);
+    font: 600 calc(.875rem / var(--living-scale))/1.22 var(--ds-sans);
+    text-align: center;
+    text-wrap: balance;
+  }
+
+  & .living-center .living-knot-label {
+    font-family: var(--ds-serif);
+    font-size: calc(1.25rem / var(--living-scale));
+  }
+
+  & .living-knot-link:is(:hover, :focus-visible, [data-navigating]) .living-knot-label {
+    color: var(--theme-accent-strong);
+    background: var(--theme-interactive);
+  }
+
+  & :is(.living-knot-link, .living-mobile-link)[data-selected] {
+    box-shadow: inset 0 0 0 1px var(--theme-border-strong);
+  }
+
+  & .living-knot-link[data-navigating] {
+    box-shadow: inset 0 0 0 1px var(--theme-accent-strong);
+  }
+
+  & .living-mobile-link[data-navigating] {
+    background: var(--theme-selected);
+  }
+
+  & .living-motion-setting {
+    display: grid;
+    gap: 6px;
+    margin-top: var(--ds-space-4);
+    color: var(--theme-text);
+    font: var(--ds-type-interface);
+  }
+
+  & .living-motion-setting select {
+    min-height: var(--ds-control-size);
+    min-width: 0;
+    border: 1px solid var(--theme-border-strong);
+    border-radius: 8px;
+    padding: 4px 8px;
+    background: var(--theme-interactive);
+    color: var(--theme-text);
+  }
+
+  @media (max-width: 760px) {
+    & .living-mobile-link {
+      display: grid;
+      grid-template-columns: 40px minmax(0, 1fr) 20px;
+      align-items: center;
+      gap: 10px;
+      min-height: 52px;
+      padding: 6px 12px;
+      border-top: 1px solid var(--theme-border);
+      background: var(--theme-interactive);
+      color: var(--theme-text);
+      text-decoration: none;
+      font: var(--ds-type-interface);
+    }
+
+    & .living-mobile-link:is(:hover, :focus-visible) {
+      background: var(--theme-hover);
+    }
+
+    & .living-mobile-link:focus-visible {
+      outline-offset: -3px;
+    }
+
+    & .living-mobile-link > .tkk-ui-icon {
+      color: var(--theme-accent-strong);
+    }
+
+    & .tkk-mobile {
+      height: 100dvh;
+      overscroll-behavior-y: contain;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    & .tkk-conn, & .tkk-conn path[data-thread], & .living-node .tkk-knot {
+      transition: none !important;
+    }
+  }
+}

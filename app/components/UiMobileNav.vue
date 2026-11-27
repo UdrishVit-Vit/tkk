@@ -4,6 +4,7 @@ const props = defineProps({
   panelsInHub: { type: Boolean, default: false },
   inlineSearch: { type: Boolean, default: false },
   hubPath: { type: String, default: '/' },
+  homeLink: { type: Boolean, default: false },
 })
 const emit = defineEmits(['select'])
 const actions = [
@@ -23,7 +24,7 @@ function destination(id) {
   <nav class="ds-mobile-nav" aria-label="Основная навигация">
     <template v-for="action in actions" :key="action.id">
       <NuxtLink
-        v-if="panelsInHub && !(inlineSearch && action.id === 'search')"
+        v-if="(homeLink && action.id === 'home') || (panelsInHub && !(inlineSearch && action.id === 'search'))"
         :to="destination(action.id)"
         class="ds-control ds-mobile-nav__item"
         :aria-current="current === action.id ? 'location' : undefined"

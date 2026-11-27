@@ -1,0 +1,1032 @@
+{
+  "mode": "pilot",
+  "origin": "http://127.0.0.1:3100",
+  "browser": "Chrome/158.0.8127.37",
+  "environment": "development",
+  "screenshots": [
+    {
+      "theme": "void",
+      "width": 390,
+      "height": 844,
+      "file": "lore-void-390.png",
+      "status": 200,
+      "state": {
+        "routes": [
+          "/lore/calendar",
+          "/lore/factions",
+          "/lore/geography",
+          "/lore/glossary",
+          "/lore/guilds",
+          "/lore/history",
+          "/lore/pantheon",
+          "/lore/shards",
+          "/lore/tales",
+          "/lore/uzly"
+        ],
+        "minTarget": 52,
+        "labelCollisions": 0,
+        "clippedLabels": 0,
+        "documentOverflow": 0,
+        "mobileOverflow": 0,
+        "duplicateSvgIds": [],
+        "theme": "void",
+        "scheme": "dark"
+      },
+      "passed": true,
+      "errors": [],
+      "missingAssets": []
+    },
+    {
+      "theme": "void",
+      "width": 768,
+      "height": 1024,
+      "file": "lore-void-768.png",
+      "status": 200,
+      "state": {
+        "routes": [
+          "/lore/calendar",
+          "/lore/factions",
+          "/lore/geography",
+          "/lore/glossary",
+          "/lore/guilds",
+          "/lore/history",
+          "/lore/pantheon",
+          "/lore/shards",
+          "/lore/tales",
+          "/lore/uzly"
+        ],
+        "minTarget": 47.990478515625,
+        "labelCollisions": 0,
+        "clippedLabels": 0,
+        "documentOverflow": 0,
+        "mobileOverflow": 0,
+        "duplicateSvgIds": [],
+        "theme": "void",
+        "scheme": "dark"
+      },
+      "passed": true,
+      "errors": [],
+      "missingAssets": []
+    },
+    {
+      "theme": "void",
+      "width": 1440,
+      "height": 900,
+      "file": "lore-void-1440.png",
+      "status": 200,
+      "state": {
+        "routes": [
+          "/lore/calendar",
+          "/lore/factions",
+          "/lore/geography",
+          "/lore/glossary",
+          "/lore/guilds",
+          "/lore/history",
+          "/lore/pantheon",
+          "/lore/shards",
+          "/lore/tales",
+          "/lore/uzly"
+        ],
+        "minTarget": 70.43475341796875,
+        "labelCollisions": 0,
+        "clippedLabels": 0,
+        "documentOverflow": 0,
+        "mobileOverflow": 0,
+        "duplicateSvgIds": [],
+        "theme": "void",
+        "scheme": "dark"
+      },
+      "passed": true,
+      "errors": [],
+      "missingAssets": []
+    },
+    {
+      "theme": "void",
+      "width": 1920,
+      "height": 900,
+      "file": "lore-void-1920.png",
+      "status": 200,
+      "state": {
+        "routes": [
+          "/lore/calendar",
+          "/lore/factions",
+          "/lore/geography",
+          "/lore/glossary",
+          "/lore/guilds",
+          "/lore/history",
+          "/lore/pantheon",
+          "/lore/shards",
+          "/lore/tales",
+          "/lore/uzly"
+        ],
+        "minTarget": 70.43475341796875,
+        "labelCollisions": 0,
+        "clippedLabels": 0,
+        "documentOverflow": 0,
+        "mobileOverflow": 0,
+        "duplicateSvgIds": [],
+        "theme": "void",
+        "scheme": "dark"
+      },
+      "passed": true,
+      "errors": [],
+      "missingAssets": []
+    },
+    {
+      "theme": "shamas",
+      "width": 390,
+      "height": 844,
+      "file": "lore-shamas-390.png",
+      "status": 200,
+      "state": {
+        "routes": [
+          "/lore/calendar",
+          "/lore/factions",
+          "/lore/geography",
+          "/lore/glossary",
+          "/lore/guilds",
+          "/lore/history",
+          "/lore/pantheon",
+          "/lore/shards",
+          "/lore/tales",
+          "/lore/uzly"
+        ],
+        "minTarget": 52,
+        "labelCollisions": 0,
+        "clippedLabels": 0,
+        "documentOverflow": 0,
+        "mobileOverflow": 0,
+        "duplicateSvgIds": [],
+        "theme": "shamas",
+        "scheme": "light"
+      },
+      "passed": true,
+      "errors": [],
+      "missingAssets": []
+    },
+    {
+      "theme": "shamas",
+      "width": 768,
+      "height": 1024,
+      "file": "lore-shamas-768.png",
+      "status": 200,
+      "state": {
+        "routes": [
+          "/lore/calendar",
+          "/lore/factions",
+          "/lore/geography",
+          "/lore/glossary",
+          "/lore/guilds",
+          "/lore/history",
+          "/lore/pantheon",
+          "/lore/shards",
+          "/lore/tales",
+          "/lore/uzly"
+        ],
+        "minTarget": 47.990478515625,
+        "labelCollisions": 0,
+        "clippedLabels": 0,
+        "documentOverflow": 0,
+        "mobileOverflow": 0,
+        "duplicateSvgIds": [],
+        "theme": "shamas",
+        "scheme": "light"
+      },
+      "passed": true,
+      "errors": [],
+      "missingAssets": []
+    },
+    {
+      "theme": "shamas",
+      "width": 1440,
+      "height": 900,
+      "file": "lore-shamas-1440.png",
+      "status": 200,
+      "state": {
+        "routes": [
+          "/lore/calendar",
+          "/lore/factions",
+          "/lore/geography",
+          "/lore/glossary",
+          "/lore/guilds",
+          "/lore/history",
+          "/lore/pantheon",
+          "/lore/shards",
+          "/lore/tales",
+          "/lore/uzly"
+        ],
+        "minTarget": 70.43475341796875,
+        "labelCollisions": 0,
+        "clippedLabels": 0,
+        "documentOverflow": 0,
+        "mobileOverflow": 0,
+        "duplicateSvgIds": [],
+        "theme": "shamas",
+        "scheme": "light"
+      },
+      "passed": true,
+      "errors": [],
+      "missingAssets": []
+    },
+    {
+      "theme": "shamas",
+      "width": 1920,
+      "height": 900,
+      "file": "lore-shamas-1920.png",
+      "status": 200,
+      "state": {
+        "routes": [
+          "/lore/calendar",
+          "/lore/factions",
+          "/lore/geography",
+          "/lore/glossary",
+          "/lore/guilds",
+          "/lore/history",
+          "/lore/pantheon",
+          "/lore/shards",
+          "/lore/tales",
+          "/lore/uzly"
+        ],
+        "minTarget": 70.43475341796875,
+        "labelCollisions": 0,
+        "clippedLabels": 0,
+        "documentOverflow": 0,
+        "mobileOverflow": 0,
+        "duplicateSvgIds": [],
+        "theme": "shamas",
+        "scheme": "light"
+      },
+      "passed": true,
+      "errors": [],
+      "missingAssets": []
+    },
+    {
+      "theme": "manu",
+      "width": 390,
+      "height": 844,
+      "file": "lore-manu-390.png",
+      "status": 200,
+      "state": {
+        "routes": [
+          "/lore/calendar",
+          "/lore/factions",
+          "/lore/geography",
+          "/lore/glossary",
+          "/lore/guilds",
+          "/lore/history",
+          "/lore/pantheon",
+          "/lore/shards",
+          "/lore/tales",
+          "/lore/uzly"
+        ],
+        "minTarget": 52,
+        "labelCollisions": 0,
+        "clippedLabels": 0,
+        "documentOverflow": 0,
+        "mobileOverflow": 0,
+        "duplicateSvgIds": [],
+        "theme": "manu",
+        "scheme": "light"
+      },
+      "passed": true,
+      "errors": [],
+      "missingAssets": []
+    },
+    {
+      "theme": "manu",
+      "width": 768,
+      "height": 1024,
+      "file": "lore-manu-768.png",
+      "status": 200,
+      "state": {
+        "routes": [
+          "/lore/calendar",
+          "/lore/factions",
+          "/lore/geography",
+          "/lore/glossary",
+          "/lore/guilds",
+          "/lore/history",
+          "/lore/pantheon",
+          "/lore/shards",
+          "/lore/tales",
+          "/lore/uzly"
+        ],
+        "minTarget": 47.990478515625,
+        "labelCollisions": 0,
+        "clippedLabels": 0,
+        "documentOverflow": 0,
+        "mobileOverflow": 0,
+        "duplicateSvgIds": [],
+        "theme": "manu",
+        "scheme": "light"
+      },
+      "passed": true,
+      "errors": [],
+      "missingAssets": []
+    },
+    {
+      "theme": "manu",
+      "width": 1440,
+      "height": 900,
+      "file": "lore-manu-1440.png",
+      "status": 200,
+      "state": {
+        "routes": [
+          "/lore/calendar",
+          "/lore/factions",
+          "/lore/geography",
+          "/lore/glossary",
+          "/lore/guilds",
+          "/lore/history",
+          "/lore/pantheon",
+          "/lore/shards",
+          "/lore/tales",
+          "/lore/uzly"
+        ],
+        "minTarget": 70.43475341796875,
+        "labelCollisions": 0,
+        "clippedLabels": 0,
+        "documentOverflow": 0,
+        "mobileOverflow": 0,
+        "duplicateSvgIds": [],
+        "theme": "manu",
+        "scheme": "light"
+      },
+      "passed": true,
+      "errors": [],
+      "missingAssets": []
+    },
+    {
+      "theme": "manu",
+      "width": 1920,
+      "height": 900,
+      "file": "lore-manu-1920.png",
+      "status": 200,
+      "state": {
+        "routes": [
+          "/lore/calendar",
+          "/lore/factions",
+          "/lore/geography",
+          "/lore/glossary",
+          "/lore/guilds",
+          "/lore/history",
+          "/lore/pantheon",
+          "/lore/shards",
+          "/lore/tales",
+          "/lore/uzly"
+        ],
+        "minTarget": 70.43475341796875,
+        "labelCollisions": 0,
+        "clippedLabels": 0,
+        "documentOverflow": 0,
+        "mobileOverflow": 0,
+        "duplicateSvgIds": [],
+        "theme": "manu",
+        "scheme": "light"
+      },
+      "passed": true,
+      "errors": [],
+      "missingAssets": []
+    },
+    {
+      "theme": "madness",
+      "width": 390,
+      "height": 844,
+      "file": "lore-madness-390.png",
+      "status": 200,
+      "state": {
+        "routes": [
+          "/lore/calendar",
+          "/lore/factions",
+          "/lore/geography",
+          "/lore/glossary",
+          "/lore/guilds",
+          "/lore/history",
+          "/lore/pantheon",
+          "/lore/shards",
+          "/lore/tales",
+          "/lore/uzly"
+        ],
+        "minTarget": 52,
+        "labelCollisions": 0,
+        "clippedLabels": 0,
+        "documentOverflow": 0,
+        "mobileOverflow": 0,
+        "duplicateSvgIds": [],
+        "theme": "madness",
+        "scheme": "dark"
+      },
+      "passed": true,
+      "errors": [],
+      "missingAssets": []
+    },
+    {
+      "theme": "madness",
+      "width": 768,
+      "height": 1024,
+      "file": "lore-madness-768.png",
+      "status": 200,
+      "state": {
+        "routes": [
+          "/lore/calendar",
+          "/lore/factions",
+          "/lore/geography",
+          "/lore/glossary",
+          "/lore/guilds",
+          "/lore/history",
+          "/lore/pantheon",
+          "/lore/shards",
+          "/lore/tales",
+          "/lore/uzly"
+        ],
+        "minTarget": 47.990478515625,
+        "labelCollisions": 0,
+        "clippedLabels": 0,
+        "documentOverflow": 0,
+        "mobileOverflow": 0,
+        "duplicateSvgIds": [],
+        "theme": "madness",
+        "scheme": "dark"
+      },
+      "passed": true,
+      "errors": [],
+      "missingAssets": []
+    },
+    {
+      "theme": "madness",
+      "width": 1440,
+      "height": 900,
+      "file": "lore-madness-1440.png",
+      "status": 200,
+      "state": {
+        "routes": [
+          "/lore/calendar",
+          "/lore/factions",
+          "/lore/geography",
+          "/lore/glossary",
+          "/lore/guilds",
+          "/lore/history",
+          "/lore/pantheon",
+          "/lore/shards",
+          "/lore/tales",
+          "/lore/uzly"
+        ],
+        "minTarget": 70.43475341796875,
+        "labelCollisions": 0,
+        "clippedLabels": 0,
+        "documentOverflow": 0,
+        "mobileOverflow": 0,
+        "duplicateSvgIds": [],
+        "theme": "madness",
+        "scheme": "dark"
+      },
+      "passed": true,
+      "errors": [],
+      "missingAssets": []
+    },
+    {
+      "theme": "madness",
+      "width": 1920,
+      "height": 900,
+      "file": "lore-madness-1920.png",
+      "status": 200,
+      "state": {
+        "routes": [
+          "/lore/calendar",
+          "/lore/factions",
+          "/lore/geography",
+          "/lore/glossary",
+          "/lore/guilds",
+          "/lore/history",
+          "/lore/pantheon",
+          "/lore/shards",
+          "/lore/tales",
+          "/lore/uzly"
+        ],
+        "minTarget": 70.43475341796875,
+        "labelCollisions": 0,
+        "clippedLabels": 0,
+        "documentOverflow": 0,
+        "mobileOverflow": 0,
+        "duplicateSvgIds": [],
+        "theme": "madness",
+        "scheme": "dark"
+      },
+      "passed": true,
+      "errors": [],
+      "missingAssets": []
+    }
+  ],
+  "ssr": [
+    {
+      "theme": "void",
+      "status": 200,
+      "links": 10,
+      "passed": true
+    },
+    {
+      "theme": "shamas",
+      "status": 200,
+      "links": 10,
+      "passed": true
+    },
+    {
+      "theme": "manu",
+      "status": 200,
+      "links": 10,
+      "passed": true
+    },
+    {
+      "theme": "madness",
+      "status": 200,
+      "links": 10,
+      "passed": true
+    },
+    {
+      "theme": "sepia",
+      "status": 200,
+      "links": 10,
+      "passed": true
+    }
+  ],
+  "tests": [
+    {
+      "name": "void idle / hover / focus-visible / reduced motion",
+      "status": "passed",
+      "details": {
+        "hoverThread": "/lore/history",
+        "focusVisible": true,
+        "reducedMotionStable": true
+      }
+    },
+    {
+      "name": "shamas idle / hover / focus-visible / reduced motion",
+      "status": "passed",
+      "details": {
+        "hoverThread": "/lore/history",
+        "focusVisible": true,
+        "reducedMotionStable": true
+      }
+    },
+    {
+      "name": "manu idle / hover / focus-visible / reduced motion",
+      "status": "passed",
+      "details": {
+        "hoverThread": "/lore/history",
+        "focusVisible": true,
+        "reducedMotionStable": true
+      }
+    },
+    {
+      "name": "madness idle / hover / focus-visible / reduced motion",
+      "status": "passed",
+      "details": {
+        "hoverThread": "/lore/history",
+        "focusVisible": true,
+        "reducedMotionStable": true
+      }
+    },
+    {
+      "name": "SSR links, palette and original assets",
+      "status": "passed",
+      "details": {
+        "assets": [
+          "/assets/knot-lore.png",
+          "/assets/nodes/calendar-lore-tibetan.webp?v=1",
+          "/assets/nodes/pantheon-lore.webp",
+          "/assets/nodes/geography-lore.webp",
+          "/assets/nodes/shards-lore.svg?v=2",
+          "/assets/nodes/factions-lore.webp",
+          "/assets/nodes/guilds-lore.webp",
+          "/assets/nodes/tales-lore.webp",
+          "/assets/nodes/uzly-lore.webp",
+          "/assets/nodes/glossary-lore.webp",
+          "/assets/nodes/historia.webp"
+        ],
+        "links": [
+          "/lore/calendar",
+          "/lore/factions",
+          "/lore/geography",
+          "/lore/glossary",
+          "/lore/guilds",
+          "/lore/history",
+          "/lore/pantheon",
+          "/lore/shards",
+          "/lore/tales",
+          "/lore/uzly"
+        ]
+      }
+    },
+    {
+      "name": "Canvas visibility, resize, DPR and navigation cleanup",
+      "status": "passed",
+      "details": {
+        "visibilitySimulation": true,
+        "hidAt": 17,
+        "stoppedAt": 24,
+        "dpr": 1.5,
+        "keyboardRoute": "/lore/history",
+        "previousStored": true
+      }
+    },
+    {
+      "name": "Theme and intensity switching with persistence",
+      "status": "passed",
+      "details": {
+        "persistedTheme": "shamas",
+        "offStopped": true,
+        "lowStarted": true
+      }
+    }
+  ],
+  "legacy": [
+    {
+      "route": "/lore/calendar",
+      "status": 200,
+      "noHub": true,
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "route": "/lore/factions",
+      "status": 200,
+      "noHub": true,
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "route": "/lore/geography",
+      "status": 200,
+      "noHub": true,
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "route": "/lore/glossary",
+      "status": 200,
+      "noHub": true,
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "route": "/lore/guilds",
+      "status": 200,
+      "noHub": true,
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "route": "/lore/history",
+      "status": 200,
+      "noHub": true,
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "route": "/lore/pantheon",
+      "status": 200,
+      "noHub": true,
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "route": "/lore/shards",
+      "status": 200,
+      "noHub": true,
+      "passed": true,
+      "errors": [],
+      "warnings": [
+        "[Vue warn]: Failed setting prop \"transform\" on <g>: value rotate(45) scale(0.8) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"transform\" on <g>: value scale(1) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"y\" on <text>: value 78 is invalid. TypeError: Cannot set property y of #<SVGTextPositioningElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"href\" on <a>: value /lore/shards?node=shamas is invalid. TypeError: Cannot set property href of #<SVGAElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"transform\" on <a>: value translate(500 100) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"transform\" on <g>: value scale(1.5) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"transform\" on <g>: value scale(1.10349) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"href\" on <a>: value /lore/shards?node=manu is invalid. TypeError: Cannot set property href of #<SVGAElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"transform\" on <a>: value translate(410 310) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"transform\" on <path>: value rotate(0) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"transform\" on <path>: value rotate(90) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"transform\" on <path>: value rotate(180) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"transform\" on <path>: value rotate(270) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"transform\" on <g>: value scale(2.65) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"x\" on <text>: value 168 is invalid. TypeError: Cannot set property x of #<SVGTextPositioningElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"y\" on <text>: value 93 is invalid. TypeError: Cannot set property y of #<SVGTextPositioningElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"transform\" on <g>: value scale(2.1) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"x\" on <text>: value -164 is invalid. TypeError: Cannot set property x of #<SVGTextPositioningElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"y\" on <text>: value 36 is invalid. TypeError: Cannot set property y of #<SVGTextPositioningElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"transform\" on <g>: value scale(1.55) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"x\" on <text>: value -118 is invalid. TypeError: Cannot set property x of #<SVGTextPositioningElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"y\" on <text>: value -86 is invalid. TypeError: Cannot set property y of #<SVGTextPositioningElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"x\" on <text>: value 140.6 is invalid. TypeError: Cannot set property x of #<SVGTextPositioningElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"href\" on <a>: value /lore/shards?node=spark is invalid. TypeError: Cannot set property href of #<SVGAElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"transform\" on <a>: value translate(500 560) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"x\" on <text>: value 76 is invalid. TypeError: Cannot set property x of #<SVGTextPositioningElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"href\" on <a>: value /lore/shards?node=daskar&shard=daskar is invalid. TypeError: Cannot set property href of #<SVGAElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"transform\" on <a>: value translate(500 760) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"transform\" on <g>: value rotate(45) scale(0.65) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"transform\" on <g>: value scale(0.6) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"y\" on <text>: value 53 is invalid. TypeError: Cannot set property y of #<SVGTextPositioningElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"href\" on <a>: value /lore/shards?node=ish-kashim is invalid. TypeError: Cannot set property href of #<SVGAElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"transform\" on <a>: value translate(335 880) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"href\" on <a>: value /lore/shards?node=azar&shard=azar is invalid. TypeError: Cannot set property href of #<SVGAElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"transform\" on <a>: value translate(550 940) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"href\" on <a>: value /lore/shards?node=var-elor&shard=var-elor is invalid. TypeError: Cannot set property href of #<SVGAElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"transform\" on <a>: value translate(500 1190) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"transform\" on <g>: value scale(0.55) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"href\" on <a>: value /lore/shards?node=dalnie-chertogi is invalid. TypeError: Cannot set property href of #<SVGAElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"transform\" on <a>: value translate(900 -130) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"transform\" on <g>: value scale(0.8) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"href\" on <a>: value /lore/shards?node=spirit-pockets is invalid. TypeError: Cannot set property href of #<SVGAElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"transform\" on <a>: value translate(170 560) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"transform\" on <g>: value scale(0.7) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"href\" on <a>: value /lore/shards?node=choku is invalid. TypeError: Cannot set property href of #<SVGAElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"transform\" on <a>: value translate(150 210) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"y\" on <text>: value 1308 is invalid. TypeError: Cannot set property y of #<SVGTextPositioningElement> which has only a getter",
+        "[Vue warn]: Failed setting prop \"viewBox\" on <svg>: value -60 -200 1120 1520 is invalid. TypeError: Cannot set property viewBox of #<SVGSVGElement> which has only a getter"
+      ]
+    },
+    {
+      "route": "/lore/tales",
+      "status": 200,
+      "noHub": true,
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "route": "/lore/uzly",
+      "status": 200,
+      "noHub": true,
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "route": "/dnd5e",
+      "status": 200,
+      "noHub": true,
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "route": "/dnd55e",
+      "status": 200,
+      "noHub": true,
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "route": "/pf2e",
+      "status": 200,
+      "noHub": true,
+      "passed": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "scope": {
+    "branch": "design/fractal-weave",
+    "initialCommit": "3dc92339331faec609c139196d737b4a2ecfdac5",
+    "page": "/lore",
+    "workingTreeIncludesPriorFoundations": true
+  },
+  "extraSmallViewport": [
+    {
+      "theme": "shamas",
+      "status": 200,
+      "mobile": {
+        "viewport": 530,
+        "mainHeight": 530,
+        "links": 10,
+        "lastVisible": true,
+        "height": 52,
+        "overflow": 0
+      },
+      "labelContrast": 10.59,
+      "errors": []
+    },
+    {
+      "theme": "manu",
+      "status": 200,
+      "mobile": {
+        "viewport": 530,
+        "mainHeight": 530,
+        "links": 10,
+        "lastVisible": true,
+        "height": 52,
+        "overflow": 0
+      },
+      "labelContrast": 11.03,
+      "errors": []
+    }
+  ],
+  "artifacts": {
+    "matrix": 16,
+    "interactionStates": 16,
+    "baseline": 4,
+    "recordings": [
+      {
+        "theme": "void",
+        "file": "recordings/lore-void.webm",
+        "bytes": 365180,
+        "viewport": [
+          1440,
+          900
+        ],
+        "recordedSize": [
+          960,
+          600
+        ],
+        "durationApproxSeconds": 4
+      },
+      {
+        "theme": "shamas",
+        "file": "recordings/lore-shamas.webm",
+        "bytes": 330052,
+        "viewport": [
+          1440,
+          900
+        ],
+        "recordedSize": [
+          960,
+          600
+        ],
+        "durationApproxSeconds": 4
+      },
+      {
+        "theme": "manu",
+        "file": "recordings/lore-manu.webm",
+        "bytes": 308273,
+        "viewport": [
+          1440,
+          900
+        ],
+        "recordedSize": [
+          960,
+          600
+        ],
+        "durationApproxSeconds": 4
+      },
+      {
+        "theme": "madness",
+        "file": "recordings/lore-madness.webm",
+        "bytes": 357834,
+        "viewport": [
+          1440,
+          900
+        ],
+        "recordedSize": [
+          960,
+          600
+        ],
+        "durationApproxSeconds": 4
+      }
+    ],
+    "decodedInChromium": [
+      {
+        "theme": "void",
+        "width": 960,
+        "height": 600,
+        "time": 1.0544,
+        "decodedFrames": 17
+      },
+      {
+        "theme": "shamas",
+        "width": 960,
+        "height": 600,
+        "time": 1.0619,
+        "decodedFrames": 17
+      },
+      {
+        "theme": "manu",
+        "width": 960,
+        "height": 600,
+        "time": 1.0552,
+        "decodedFrames": 17
+      },
+      {
+        "theme": "madness",
+        "width": 960,
+        "height": 600,
+        "time": 1.0612,
+        "decodedFrames": 17
+      }
+    ]
+  },
+  "nodeTests": {
+    "exitCode": 0,
+    "passed": 10,
+    "testFiles": [
+      "scripts/test-fractal-weave.mjs",
+      "scripts/test-lore-glossary.mjs",
+      "scripts/test-reference-search.mjs"
+    ]
+  },
+  "build": {
+    "command": "pnpm build",
+    "telemetryDisabled": true,
+    "node": "v24.13.1",
+    "exitCode": 0,
+    "status": "passed",
+    "warnings": [
+      "Vite output contains chunks larger than 500 kB",
+      "Nitro cache driver marked as an external dependency",
+      "Dependencies use deprecated trailing slash export mappings"
+    ]
+  },
+  "production": {
+    "origin": "http://127.0.0.1:3101",
+    "status": "passed",
+    "ssr": [
+      {
+        "theme": "void",
+        "status": 200,
+        "links": 10
+      },
+      {
+        "theme": "shamas",
+        "status": 200,
+        "links": 10
+      },
+      {
+        "theme": "manu",
+        "status": 200,
+        "links": 10
+      },
+      {
+        "theme": "madness",
+        "status": 200,
+        "links": 10
+      }
+    ],
+    "routes": [
+      {
+        "route": "/lore/history",
+        "status": 200
+      },
+      {
+        "route": "/lore/glossary",
+        "status": 200
+      },
+      {
+        "route": "/lore/shards",
+        "status": 200
+      },
+      {
+        "route": "/dnd5e",
+        "status": 200
+      },
+      {
+        "route": "/dnd55e",
+        "status": 200
+      },
+      {
+        "route": "/pf2e",
+        "status": 200
+      }
+    ],
+    "hydration": {
+      "theme": "manu",
+      "links": 11,
+      "canvas": 1440,
+      "overflow": 0,
+      "errors": []
+    },
+    "serverStderr": ""
+  },
+  "knownLimitations": [
+    {
+      "area": "/lore/shards",
+      "type": "pre-existing Vue SVG warnings",
+      "evidence": "QA-RESULTS.json from Foundations 07.2 and 07.3",
+      "warnings": 48
+    },
+    {
+      "area": "screen reader and touch",
+      "type": "not tested on physical devices",
+      "evidence": "Chromium viewport emulation only"
+    },
+    {
+      "area": "visibility",
+      "type": "hidden state emulated",
+      "evidence": "document.hidden override and visibilitychange event in browser"
+    },
+    {
+      "area": "Git worktree metadata",
+      "type": "index lock denied",
+      "code": "EPERM",
+      "path": "C:/Projects/ENOA/tkk/.git/worktrees/tkk-fractal-weave/index.lock",
+      "artifact": "Foundation-07.4.bundle"
+    }
+  ]
+}

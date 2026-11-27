@@ -1,10 +1,82 @@
 import { colorChannels } from '../data/fractalWeave.js'
 
+const TURN = 2 * Math.PI
+const MAX_DELTA = .05
+const THREAD_COUNT = 16
+
+// A single path renderer, with a different direction and cadence per theme.
+const LIVING_MOTION = {
+  void: { heading: 'radial', direction: -1, cadence: .76, bend: .32, drift: .04, fade: .42, opacity: .26 },
+  shamas: { heading: 'rays', direction: 1, cadence: 1, bend: .09, drift: 0, fade: .28, opacity: .30 },
+  manu: { heading: 'mirror', direction: 1, cadence: .72, bend: .25, drift: .025, fade: .36, opacity: .32 },
+  madness: { heading: 'varied', direction: 1, cadence: 1.1, bend: .57, drift: .13, fade: .31, opacity: .29 },
+}
+
+const smooth = t => t * t * (3 - 2 * t)
+const clamp01 = t => Math.max(0, Math.min(1, t))
+
 // Ambient thread particles used by the hub maps.
-export function useKnotCanvas(canvasRef, density = 46, themeRef = null, paletteRef = null) {
-  let raf = null, onResize = null
-  let motionQuery, updateMotion, stopWatching
-  let W = 0, H = 0, arcs = [], orbits = [], stars = []
+export function useKnotCanvas(canvasRef, density = 46, themeRef = null, paletteRef = null, livingRef = null, intensityRef = null) {
+  let raf = null, detach = null
+  let W = 0, H = 0, arcs = [], orbits = [], stars = [], threads = []
+
+  function spawnThread(index, config, born) {
+    const pair = Math.floor(index / 2)
+    const side = index % 2 ? -1 : 1
+    const seed = Math.random()
+    let angle = index * TURN / THREAD_COUNT + seed * .48
+    let mirror = 1
+    if (config.heading === 'rays') angle = pair * TURN / 8
+    if (config.heading === 'mirror') {
+      angle = (pair + .5) * Math.PI / 8
+      mirror = side
+    }
+    const direction = config.heading === 'varied' ? side : config.direction
+    const variation = config.heading === 'mirror' ? (pair + 1) / 9 : seed
+    return { angle, mirror, direction, born,
+      lifetime: (11 + variation * 7) / config.cadence,
+      phase: variation * TURN, range: .34 + variation * .29,
+      bend: config.bend * (.65 + variation * .5),
+    }
+  }
+
+  function drawLivingThreads(ctx, time, config, threadInk, highlightInk, intensity) {
+    const span = Math.min(W, H)
+    const centerX = W / 2 + 34
+    const centerY = H / 2
+    for (let index = 0; index < threads.length; index++) {
+      let thread = threads[index]
+      if (time - thread.born >= thread.lifetime) {
+        thread = spawnThread(index, config, thread.born + thread.lifetime)
+        threads[index] = thread
+      }
+      const age = clamp01((time - thread.born) / thread.lifetime)
+      const reveal = smooth(clamp01(age / .24))
+      const fade = smooth(clamp01((1 - age) / config.fade))
+      const envelope = reveal * fade
+      const head = smooth(age)
+      const tail = Math.max(0, head - .42 * reveal)
+      ctx.beginPath()
+      let x = 0, y = 0
+      for (let step = 0; step <= 9; step++) {
+        const point = tail + (head - tail) * step / 9
+        const distance = thread.direction === 1 ? point : 1 - point
+        const angle = thread.angle + thread.bend * Math.sin(distance * Math.PI + thread.phase)
+          + config.drift * Math.sin(time * .36 + thread.phase)
+        const radius = span * (.10 + distance * thread.range)
+        x = centerX + Math.cos(angle) * radius * thread.mirror
+        y = centerY + Math.sin(angle) * radius
+        if (step === 0) ctx.moveTo(x, y)
+        else ctx.lineTo(x, y)
+      }
+      ctx.lineWidth = 1
+      ctx.lineCap = "round"
+      ctx.strokeStyle = threadInk + (config.opacity * envelope * intensity).toFixed(3) + ")"
+      ctx.stroke()
+      ctx.fillStyle = highlightInk + (.65 * envelope * intensity).toFixed(3) + ")"
+      drawSpark(ctx, "round", x, y, 2.1, 0)
+    }
+  }
 
   function spawnOrbit(dirHint) {
     const R = Math.random
@@ -61,8 +133,8 @@ export function useKnotCanvas(canvasRef, density = 46, themeRef = null, paletteR
     ctx.restore()
   }
 
-  function build() {
-    const N = Math.round(density)
+  function build(living, config, time) {
+    const N = living ? 0 : Math.round(density)
     const R = () => Math.random()
     arcs = Array.from({length:N+14}, () => {
       const big = R()<0.34
@@ -74,12 +146,17 @@ export function useKnotCanvas(canvasRef, density = 46, themeRef = null, paletteR
         w:0.55+R()*(big?1.1:0.5)
       }
     })
-    orbits = Array.from({length:16}, (_, i) => {
+    orbits = Array.from({length:living ? 0 : THREAD_COUNT}, (_, i) => {
       const o = spawnOrbit(i/16*6.283)
       o.born = -Math.random()*o.life
       return o
     })
-    stars = Array.from({length:48}, () => ({ x:R()*W, y:R()*H, r:0.3+R()*0.9, ph:R()*6.283, sp:0.3+R()*0.8 }))
+    threads = living ? Array.from({ length: THREAD_COUNT }, (_, index) => {
+      const thread = spawnThread(index, config, time)
+      thread.born -= thread.lifetime * ((Math.floor(index / 2) + .5) / (THREAD_COUNT / 2))
+      return thread
+    }) : []
+    stars = Array.from({length:living ? 26 : 48}, () => ({ x:R()*W, y:R()*H, r:0.3+R()*0.9, ph:R()*6.283, sp:0.3+R()*0.8 }))
   }
 
   function start() {
@@ -87,20 +164,36 @@ export function useKnotCanvas(canvasRef, density = 46, themeRef = null, paletteR
     if (!cv) return
     const ctx = cv.getContext('2d')
     if (!ctx) return
-    const dpr = Math.min(window.devicePixelRatio || 1, 2)
-    const resize = () => {
-      W = window.innerWidth; H = window.innerHeight
-      cv.width = W*dpr; cv.height = H*dpr
-      ctx.setTransform(dpr,0,0,dpr,0,0)
+    if (detach) return
+    const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)")
+    let dpr = 0
+    let time = 0, previous = null
+    let palette, theme, living, config, intensity, threadInk, highlightInk
+
+    function refresh() {
+      palette = paletteRef?.value
+      theme = themeRef?.value || "void"
+      living = Boolean(livingRef?.value)
+      config = LIVING_MOTION[theme] || LIVING_MOTION.void
+      intensity = intensityRef?.value === "low" ? .5 : 1
+      if (living && palette) {
+        threadInk = "rgba(" + colorChannels(palette.thread) + ","
+        highlightInk = "rgba(" + colorChannels(theme === "shamas" ? palette.accent : palette.accentStrong) + ","
+      }
     }
-    onResize = resize
-    window.addEventListener('resize', resize)
-    resize()
-    build()
-    const loop = (now, animate = true) => {
-      const t = now/1000
-      const theme = themeRef?.value || 'void'
-      const palette = paletteRef?.value
+
+    function resize() {
+      const width = cv.clientWidth
+      const height = cv.clientHeight
+      const ratio = Math.min(window.devicePixelRatio || 1, 2)
+      if (width === W && height === H && ratio === dpr) return
+      W = width; H = height; dpr = ratio
+      cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr)
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
+      build(living, config, time)
+    }
+
+    function draw(t) {
       const gold = palette ? 'rgba(' + colorChannels(palette.thread) + ',' : theme === 'manu'
         ? 'rgba(148,169,196,'
         : theme === 'madness'
@@ -116,12 +209,13 @@ export function useKnotCanvas(canvasRef, density = 46, themeRef = null, paletteR
       }
       ctx.setLineDash([])
       for (const a of arcs){
-        if (animate) a.a0 += a.rot
-        const al = a.base * (0.55 + 0.45*Math.sin(t*a.shsp + a.sh))
+        const angle = a.a0 + t * 60 * a.rot
+        const al = a.base * (living ? .48 : 1) * (0.55 + 0.45*Math.sin(t*a.shsp + a.sh))
         ctx.strokeStyle = gold + Math.max(0,al).toFixed(3) + ')'
         ctx.lineWidth = a.w || 0.8
-        ctx.beginPath(); ctx.arc(a.cx, a.cy, a.r, a.a0, a.a0+a.len); ctx.stroke()
+        ctx.beginPath(); ctx.arc(a.cx, a.cy, a.r, angle, angle+a.len); ctx.stroke()
       }
+      if (living && palette) drawLivingThreads(ctx, t, config, threadInk, highlightInk, intensity)
       for (let oi=0; oi<orbits.length; oi++){
         const o = orbits[oi]
         const age = t - o.born
@@ -180,39 +274,65 @@ export function useKnotCanvas(canvasRef, density = 46, themeRef = null, paletteR
           drawSpark(ctx, o.shape, px, py, o.sz, o.rot + t*0.3*o.dirn)
         }
       }
-      if (animate) raf = requestAnimationFrame(loop)
     }
-    if (!paletteRef) {
-      raf = requestAnimationFrame(loop)
-      return
+
+    function isStatic() {
+      return motionQuery.matches || (living && intensityRef?.value === "off")
     }
-    motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)')
-    const reduced = () => paletteRef.value && motionQuery.matches
-    updateMotion = () => {
-      cancelAnimationFrame(raf)
+
+    function frame(now) {
       raf = null
-      if (reduced()) loop(1000, false)
-      else raf = requestAnimationFrame(loop)
+      if (document.hidden || isStatic()) return
+      if (Math.min(window.devicePixelRatio || 1, 2) !== dpr) resize()
+      if (!W || !H) return
+      if (previous !== null) time += Math.min(MAX_DELTA, Math.max(0, (now - previous) / 1000)) * (living ? intensity : 1)
+      previous = now
+      draw(time)
+      raf = requestAnimationFrame(frame)
     }
-    onResize = () => {
+
+    function sync() {
+      if (raf !== null) cancelAnimationFrame(raf)
+      raf = null
+      previous = null
+      if (!W || !H || document.hidden) return
+      if (isStatic()) draw(time)
+      else raf = requestAnimationFrame(frame)
+    }
+
+    function onResize() {
       resize()
-      if (reduced()) {
-        build()
-        loop(1000, false)
-      }
+      sync()
     }
-    window.removeEventListener('resize', resize)
-    window.addEventListener('resize', onResize)
-    motionQuery.addEventListener('change', updateMotion)
-    stopWatching = watch(paletteRef, updateMotion)
-    updateMotion()
+
+    refresh()
+    resize()
+    window.addEventListener("resize", onResize)
+    document.addEventListener("visibilitychange", sync)
+    motionQuery.addEventListener("change", sync)
+    const stopPalette = watch([themeRef, paletteRef, livingRef].filter(Boolean), () => {
+      refresh()
+      build(living, config, time)
+      sync()
+    })
+    const stopIntensity = intensityRef ? watch(intensityRef, () => { refresh(); sync() }) : null
+    detach = () => {
+      window.removeEventListener("resize", onResize)
+      document.removeEventListener("visibilitychange", sync)
+      motionQuery.removeEventListener("change", sync)
+      stopPalette()
+      stopIntensity?.()
+    }
+    sync()
   }
 
   function stop() {
-    if (raf) cancelAnimationFrame(raf)
-    if (onResize) window.removeEventListener('resize', onResize)
-    motionQuery?.removeEventListener('change', updateMotion)
-    stopWatching?.()
+    if (raf !== null) cancelAnimationFrame(raf)
+    raf = null
+    detach?.()
+    detach = null
+    W = 0; H = 0
+    arcs = []; orbits = []; stars = []; threads = []
   }
 
   return { start, stop }

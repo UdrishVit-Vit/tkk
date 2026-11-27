@@ -1,0 +1,106 @@
+{
+  "method": "CanvasRenderingContext2D.clearRect time intervals on the real /lore canvas, warm browser page, same machine and settings",
+  "environment": {
+    "browser": "Chrome/158.0.8127.37",
+    "cpu": "Intel64 Family 6 Model 60 Stepping 3, GenuineIntel",
+    "headless": true,
+    "gpu": false,
+    "windowMs": 2400,
+    "viewport": [
+      1440,
+      900
+    ],
+    "devicePixelRatio": 1
+  },
+  "samples": [
+    {
+      "theme": "void",
+      "before": {
+        "draws": 86,
+        "sampledSpanMs": 2137.3,
+        "medianIntervalMs": 16.7,
+        "p95IntervalMs": 30.5,
+        "maxIntervalMs": 318.1,
+        "status": 200,
+        "errors": []
+      },
+      "after": {
+        "draws": 78,
+        "sampledSpanMs": 2180.4,
+        "medianIntervalMs": 16.7,
+        "p95IntervalMs": 18.2,
+        "maxIntervalMs": 599.5,
+        "status": 200,
+        "errors": []
+      }
+    },
+    {
+      "theme": "shamas",
+      "before": {
+        "draws": 78,
+        "sampledSpanMs": 2092.2,
+        "medianIntervalMs": 27.2,
+        "p95IntervalMs": 43.1,
+        "maxIntervalMs": 78,
+        "status": 200,
+        "errors": []
+      },
+      "after": {
+        "draws": 94,
+        "sampledSpanMs": 2024.1,
+        "medianIntervalMs": 16.8,
+        "p95IntervalMs": 18.2,
+        "maxIntervalMs": 498.9,
+        "status": 200,
+        "errors": []
+      }
+    },
+    {
+      "theme": "manu",
+      "before": {
+        "draws": 74,
+        "sampledSpanMs": 2160,
+        "medianIntervalMs": 25,
+        "p95IntervalMs": 33.5,
+        "maxIntervalMs": 369.5,
+        "status": 200,
+        "errors": []
+      },
+      "after": {
+        "draws": 101,
+        "sampledSpanMs": 2352.4,
+        "medianIntervalMs": 16.8,
+        "p95IntervalMs": 18.3,
+        "maxIntervalMs": 438,
+        "status": 200,
+        "errors": []
+      }
+    },
+    {
+      "theme": "madness",
+      "before": {
+        "draws": 67,
+        "sampledSpanMs": 2337.3,
+        "medianIntervalMs": 25.7,
+        "p95IntervalMs": 40.9,
+        "maxIntervalMs": 317.3,
+        "status": 200,
+        "errors": []
+      },
+      "after": {
+        "draws": 100,
+        "sampledSpanMs": 2133,
+        "medianIntervalMs": 16.8,
+        "p95IntervalMs": 18.1,
+        "maxIntervalMs": 500.4,
+        "status": 200,
+        "errors": []
+      }
+    }
+  ],
+  "limitations": [
+    "One short sample per theme. Measures intervals between canvas redraws, not CPU time, display refresh stability or power use.",
+    "Disabling GPU corresponds to the headless QA environment. Physical device and accelerated graphics are outside this sample.",
+    "Other processes were active during the measurements. Large maxima remain visible in the raw sample statistics."
+  ]
+}

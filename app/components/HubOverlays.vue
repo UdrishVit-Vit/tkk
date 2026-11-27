@@ -1,7 +1,8 @@
 <script setup>
 import { DND55E_SPELL_BOOKMARK_STORE, useThreadBookmarks } from '~/composables/useThreadBookmarks.js'
 import { fractalWeavePreview } from '~/data/fractalWeave.js'
-const props = defineProps(['vm', 'state', 'pilot'])
+const props = defineProps(['vm', 'state', 'pilot', 'livingHub'])
+const motion = defineModel('motion', { type: String })
 const emit = defineEmits(['close', 'stop'])
 const { themes, setTheme } = useKnotTheme()
 const searchOpen = computed({
@@ -131,6 +132,14 @@ function stop(e) { e?.stopPropagation?.() }
         <div class="swatch-label">{{ theme.name }}</div>
       </component>
     </div>
+    <label v-if="livingHub" class="living-motion-setting">
+      <span>Движение нитей</span>
+      <select v-model="motion" class="ds-control">
+        <option value="full">Обычное</option>
+        <option value="low">Слабое</option>
+        <option value="off">Статичное</option>
+      </select>
+    </label>
   </div>
 
   <div v-if="state.overlay === 'systems'" class="pop" style="top:268px" @click="stop">
