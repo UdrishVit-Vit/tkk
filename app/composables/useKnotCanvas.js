@@ -1,6 +1,9 @@
-// Ambient gold-thread particle background, ported from the Claude Design prototype's canvas loop.
-export function useKnotCanvas(canvasRef, density = 46, themeRef = null) {
+import { colorChannels } from '../data/fractalWeave.js'
+
+// Ambient thread particles used by the hub maps.
+export function useKnotCanvas(canvasRef, density = 46, themeRef = null, paletteRef = null) {
   let raf = null, onResize = null
+  let motionQuery, updateMotion, stopWatching
   let W = 0, H = 0, arcs = [], orbits = [], stars = []
 
   function spawnOrbit(dirHint) {
@@ -83,6 +86,7 @@ export function useKnotCanvas(canvasRef, density = 46, themeRef = null) {
     const cv = canvasRef.value
     if (!cv) return
     const ctx = cv.getContext('2d')
+    if (!ctx) return
     const dpr = Math.min(window.devicePixelRatio || 1, 2)
     const resize = () => {
       W = window.innerWidth; H = window.innerHeight
@@ -93,16 +97,17 @@ export function useKnotCanvas(canvasRef, density = 46, themeRef = null) {
     window.addEventListener('resize', resize)
     resize()
     build()
-    const loop = (now) => {
+    const loop = (now, animate = true) => {
       const t = now/1000
       const theme = themeRef?.value || 'void'
-      const gold = theme === 'manu'
+      const palette = paletteRef?.value
+      const gold = palette ? 'rgba(' + colorChannels(palette.thread) + ',' : theme === 'manu'
         ? 'rgba(148,169,196,'
         : theme === 'madness'
           ? 'rgba(164,121,245,'
           : 'rgba(216,178,108,'
-      const starTone = theme === 'madness' ? 'rgba(211,174,255,' : gold
-      const orbitTone = theme === 'madness' ? 'rgba(116,119,232,' : gold
+      const starTone = palette ? 'rgba(' + colorChannels(palette.accentStrong) + ',' : theme === 'madness' ? 'rgba(211,174,255,' : gold
+      const orbitTone = !palette && theme === 'madness' ? 'rgba(116,119,232,' : gold
       ctx.clearRect(0,0,W,H)
       for (const s of stars){
         const a = 0.10 + 0.4*(0.5+0.5*Math.sin(t*s.sp + s.ph))
@@ -111,7 +116,7 @@ export function useKnotCanvas(canvasRef, density = 46, themeRef = null) {
       }
       ctx.setLineDash([])
       for (const a of arcs){
-        a.a0 += a.rot
+        if (animate) a.a0 += a.rot
         const al = a.base * (0.55 + 0.45*Math.sin(t*a.shsp + a.sh))
         ctx.strokeStyle = gold + Math.max(0,al).toFixed(3) + ')'
         ctx.lineWidth = a.w || 0.8
@@ -163,8 +168,8 @@ export function useKnotCanvas(canvasRef, density = 46, themeRef = null) {
         if (sparkOn){
           const ang = o.ang0 + o.dirn * sparkProg * 6.283
           const px = o.cx + Math.cos(ang)*o.r, py = o.cy + Math.sin(ang)*o.r
-          const core = theme === 'manu' ? 'rgba(246,247,248,' : o.glow.core
-          const halo = theme === 'manu' ? 'rgba(54,64,82,' : o.glow.halo
+          const core = palette ? starTone : theme === 'manu' ? 'rgba(246,247,248,' : o.glow.core
+          const halo = palette ? gold : theme === 'manu' ? 'rgba(54,64,82,' : o.glow.halo
           const rad = o.sz + 3.0
           const g = ctx.createRadialGradient(px,py,0,px,py,rad)
           g.addColorStop(0, core + (0.98*env).toFixed(3) + ')')
@@ -175,14 +180,39 @@ export function useKnotCanvas(canvasRef, density = 46, themeRef = null) {
           drawSpark(ctx, o.shape, px, py, o.sz, o.rot + t*0.3*o.dirn)
         }
       }
-      raf = requestAnimationFrame(loop)
+      if (animate) raf = requestAnimationFrame(loop)
     }
-    raf = requestAnimationFrame(loop)
+    if (!paletteRef) {
+      raf = requestAnimationFrame(loop)
+      return
+    }
+    motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)')
+    const reduced = () => paletteRef.value && motionQuery.matches
+    updateMotion = () => {
+      cancelAnimationFrame(raf)
+      raf = null
+      if (reduced()) loop(1000, false)
+      else raf = requestAnimationFrame(loop)
+    }
+    onResize = () => {
+      resize()
+      if (reduced()) {
+        build()
+        loop(1000, false)
+      }
+    }
+    window.removeEventListener('resize', resize)
+    window.addEventListener('resize', onResize)
+    motionQuery.addEventListener('change', updateMotion)
+    stopWatching = watch(paletteRef, updateMotion)
+    updateMotion()
   }
 
   function stop() {
     if (raf) cancelAnimationFrame(raf)
     if (onResize) window.removeEventListener('resize', onResize)
+    motionQuery?.removeEventListener('change', updateMotion)
+    stopWatching?.()
   }
 
   return { start, stop }

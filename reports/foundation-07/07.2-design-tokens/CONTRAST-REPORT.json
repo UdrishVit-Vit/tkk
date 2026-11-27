@@ -1,0 +1,4074 @@
+{
+  "standard": "WCAG 2.2 AA",
+  "scope": "Opaque semantic token pairs used by the pilot. This does not measure images, antialiasing or composited legacy styles.",
+  "source": "https://www.w3.org/TR/WCAG22/",
+  "adjustments": [
+    {
+      "theme": "manu",
+      "role": "muted",
+      "design": "#526780",
+      "implemented": "#50657E",
+      "reason": "Reach 4.5:1 against Elevated."
+    },
+    {
+      "theme": "shamas",
+      "role": "accentStrong",
+      "implemented": "#9D3823",
+      "reason": "Use Accent Strong for text links and Nuxt UI primary because Accent can fall below 4.5:1 on darker paper surfaces."
+    }
+  ],
+  "themes": {
+    "void": {
+      "passed": true,
+      "checks": [
+        {
+          "foreground": "text",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#E8E8EF",
+            "#0B0C12"
+          ],
+          "ratio": 16.0106,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#D0D2DE",
+            "#0B0C12"
+          ],
+          "ratio": 12.9751,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#B8BBC9",
+            "#0B0C12"
+          ],
+          "ratio": 10.2176,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#F4E0AA",
+            "#0B0C12"
+          ],
+          "ratio": 14.9591,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#A6D7AC",
+            "#0B0C12"
+          ],
+          "ratio": 12.0285,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#F4CE75",
+            "#0B0C12"
+          ],
+          "ratio": 12.9534,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#FFB4AF",
+            "#0B0C12"
+          ],
+          "ratio": 11.5285,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "canvas",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#E8E8EF",
+            "#0B0C12"
+          ],
+          "ratio": 16.0106,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "canvas",
+          "minimum": 3,
+          "colors": [
+            "#F4D185",
+            "#0B0C12"
+          ],
+          "ratio": 13.3006,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "canvas",
+          "minimum": 3,
+          "colors": [
+            "#828A9E",
+            "#0B0C12"
+          ],
+          "ratio": 5.6513,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "canvas",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#D6AA60",
+            "#0B0C12"
+          ],
+          "ratio": 9.0912,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#E8E8EF",
+            "#161923"
+          ],
+          "ratio": 14.3809,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#D0D2DE",
+            "#161923"
+          ],
+          "ratio": 11.6544,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#B8BBC9",
+            "#161923"
+          ],
+          "ratio": 9.1776,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#F4E0AA",
+            "#161923"
+          ],
+          "ratio": 13.4365,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#A6D7AC",
+            "#161923"
+          ],
+          "ratio": 10.8041,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#F4CE75",
+            "#161923"
+          ],
+          "ratio": 11.6349,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#FFB4AF",
+            "#161923"
+          ],
+          "ratio": 10.3551,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "surface",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#E8E8EF",
+            "#161923"
+          ],
+          "ratio": 14.3809,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "surface",
+          "minimum": 3,
+          "colors": [
+            "#F4D185",
+            "#161923"
+          ],
+          "ratio": 11.9468,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "surface",
+          "minimum": 3,
+          "colors": [
+            "#828A9E",
+            "#161923"
+          ],
+          "ratio": 5.0761,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "surface",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#D6AA60",
+            "#161923"
+          ],
+          "ratio": 8.1658,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#E8E8EF",
+            "#292D39"
+          ],
+          "ratio": 11.2645,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#D0D2DE",
+            "#292D39"
+          ],
+          "ratio": 9.1288,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#B8BBC9",
+            "#292D39"
+          ],
+          "ratio": 7.1888,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#F4E0AA",
+            "#292D39"
+          ],
+          "ratio": 10.5247,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#A6D7AC",
+            "#292D39"
+          ],
+          "ratio": 8.4628,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#F4CE75",
+            "#292D39"
+          ],
+          "ratio": 9.1135,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#FFB4AF",
+            "#292D39"
+          ],
+          "ratio": 8.1111,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "elevated",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#E8E8EF",
+            "#292D39"
+          ],
+          "ratio": 11.2645,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "elevated",
+          "minimum": 3,
+          "colors": [
+            "#F4D185",
+            "#292D39"
+          ],
+          "ratio": 9.3578,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "elevated",
+          "minimum": 3,
+          "colors": [
+            "#828A9E",
+            "#292D39"
+          ],
+          "ratio": 3.9761,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "elevated",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#D6AA60",
+            "#292D39"
+          ],
+          "ratio": 6.3962,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#E8E8EF",
+            "#1D202C"
+          ],
+          "ratio": 13.2952,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#D0D2DE",
+            "#1D202C"
+          ],
+          "ratio": 10.7746,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#B8BBC9",
+            "#1D202C"
+          ],
+          "ratio": 8.4848,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#F4E0AA",
+            "#1D202C"
+          ],
+          "ratio": 12.4221,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#A6D7AC",
+            "#1D202C"
+          ],
+          "ratio": 9.9885,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#F4CE75",
+            "#1D202C"
+          ],
+          "ratio": 10.7565,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#FFB4AF",
+            "#1D202C"
+          ],
+          "ratio": 9.5733,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "interactive",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#E8E8EF",
+            "#1D202C"
+          ],
+          "ratio": 13.2952,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "interactive",
+          "minimum": 3,
+          "colors": [
+            "#F4D185",
+            "#1D202C"
+          ],
+          "ratio": 11.0449,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "interactive",
+          "minimum": 3,
+          "colors": [
+            "#828A9E",
+            "#1D202C"
+          ],
+          "ratio": 4.6929,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "interactive",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#D6AA60",
+            "#1D202C"
+          ],
+          "ratio": 7.5493,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#E8E8EF",
+            "#222633"
+          ],
+          "ratio": 12.3614,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#D0D2DE",
+            "#222633"
+          ],
+          "ratio": 10.0178,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#B8BBC9",
+            "#222633"
+          ],
+          "ratio": 7.8888,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#F4E0AA",
+            "#222633"
+          ],
+          "ratio": 11.5496,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#A6D7AC",
+            "#222633"
+          ],
+          "ratio": 9.2869,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#F4CE75",
+            "#222633"
+          ],
+          "ratio": 10.001,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#FFB4AF",
+            "#222633"
+          ],
+          "ratio": 8.9009,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "overlay",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#E8E8EF",
+            "#222633"
+          ],
+          "ratio": 12.3614,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "overlay",
+          "minimum": 3,
+          "colors": [
+            "#F4D185",
+            "#222633"
+          ],
+          "ratio": 10.2691,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "overlay",
+          "minimum": 3,
+          "colors": [
+            "#828A9E",
+            "#222633"
+          ],
+          "ratio": 4.3632,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "overlay",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#D6AA60",
+            "#222633"
+          ],
+          "ratio": 7.0191,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#E8E8EF",
+            "#2C3040"
+          ],
+          "ratio": 10.7364,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#D0D2DE",
+            "#2C3040"
+          ],
+          "ratio": 8.7009,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#B8BBC9",
+            "#2C3040"
+          ],
+          "ratio": 6.8518,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#F4E0AA",
+            "#2C3040"
+          ],
+          "ratio": 10.0313,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#A6D7AC",
+            "#2C3040"
+          ],
+          "ratio": 8.0661,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#F4CE75",
+            "#2C3040"
+          ],
+          "ratio": 8.6863,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#FFB4AF",
+            "#2C3040"
+          ],
+          "ratio": 7.7308,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "hover",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#E8E8EF",
+            "#2C3040"
+          ],
+          "ratio": 10.7364,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "hover",
+          "minimum": 3,
+          "colors": [
+            "#F4D185",
+            "#2C3040"
+          ],
+          "ratio": 8.9191,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "hover",
+          "minimum": 3,
+          "colors": [
+            "#828A9E",
+            "#2C3040"
+          ],
+          "ratio": 3.7897,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "hover",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#D6AA60",
+            "#2C3040"
+          ],
+          "ratio": 6.0964,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#E8E8EF",
+            "#373C4D"
+          ],
+          "ratio": 8.9878,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#D0D2DE",
+            "#373C4D"
+          ],
+          "ratio": 7.2838,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#B8BBC9",
+            "#373C4D"
+          ],
+          "ratio": 5.7358,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#F4E0AA",
+            "#373C4D"
+          ],
+          "ratio": 8.3976,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#A6D7AC",
+            "#373C4D"
+          ],
+          "ratio": 6.7524,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#F4CE75",
+            "#373C4D"
+          ],
+          "ratio": 7.2716,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#FFB4AF",
+            "#373C4D"
+          ],
+          "ratio": 6.4717,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "active",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#E8E8EF",
+            "#373C4D"
+          ],
+          "ratio": 8.9878,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "active",
+          "minimum": 3,
+          "colors": [
+            "#F4D185",
+            "#373C4D"
+          ],
+          "ratio": 7.4665,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "active",
+          "minimum": 3,
+          "colors": [
+            "#828A9E",
+            "#373C4D"
+          ],
+          "ratio": 3.1725,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "active",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#D6AA60",
+            "#373C4D"
+          ],
+          "ratio": 5.1035,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#E8E8EF",
+            "#373143"
+          ],
+          "ratio": 10.2329,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#D0D2DE",
+            "#373143"
+          ],
+          "ratio": 8.2929,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#B8BBC9",
+            "#373143"
+          ],
+          "ratio": 6.5305,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#F4E0AA",
+            "#373143"
+          ],
+          "ratio": 9.5609,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#A6D7AC",
+            "#373143"
+          ],
+          "ratio": 7.6879,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#F4CE75",
+            "#373143"
+          ],
+          "ratio": 8.279,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#FFB4AF",
+            "#373143"
+          ],
+          "ratio": 7.3683,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "selected",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#E8E8EF",
+            "#373143"
+          ],
+          "ratio": 10.2329,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "selected",
+          "minimum": 3,
+          "colors": [
+            "#F4D185",
+            "#373143"
+          ],
+          "ratio": 8.5009,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "selected",
+          "minimum": 3,
+          "colors": [
+            "#828A9E",
+            "#373143"
+          ],
+          "ratio": 3.612,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "selected",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#D6AA60",
+            "#373143"
+          ],
+          "ratio": 5.8105,
+          "passed": true
+        },
+        {
+          "foreground": "accentContrast",
+          "background": "accent",
+          "minimum": 4.5,
+          "use": "filled control label",
+          "colors": [
+            "#0B0C12",
+            "#D6AA60"
+          ],
+          "ratio": 9.0912,
+          "passed": true
+        },
+        {
+          "foreground": "canvas",
+          "background": "accentStrong",
+          "minimum": 4.5,
+          "use": "Nuxt UI primary label",
+          "colors": [
+            "#0B0C12",
+            "#F4E0AA"
+          ],
+          "ratio": 14.9591,
+          "passed": true
+        }
+      ]
+    },
+    "shamas": {
+      "passed": true,
+      "checks": [
+        {
+          "foreground": "text",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#422A1C",
+            "#F3E4C6"
+          ],
+          "ratio": 10.5873,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#5C3B27",
+            "#F3E4C6"
+          ],
+          "ratio": 7.9262,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#795137",
+            "#F3E4C6"
+          ],
+          "ratio": 5.492,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#9D3823",
+            "#F3E4C6"
+          ],
+          "ratio": 5.5311,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#34582F",
+            "#F3E4C6"
+          ],
+          "ratio": 6.4747,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#67430F",
+            "#F3E4C6"
+          ],
+          "ratio": 7.0077,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#8A3024",
+            "#F3E4C6"
+          ],
+          "ratio": 6.613,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "canvas",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#422A1C",
+            "#F3E4C6"
+          ],
+          "ratio": 10.5873,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "canvas",
+          "minimum": 3,
+          "colors": [
+            "#773918",
+            "#F3E4C6"
+          ],
+          "ratio": 7.0184,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "canvas",
+          "minimum": 3,
+          "colors": [
+            "#88653F",
+            "#F3E4C6"
+          ],
+          "ratio": 4.2018,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "canvas",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#99501F",
+            "#F3E4C6"
+          ],
+          "ratio": 4.7488,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#422A1C",
+            "#FFF6E2"
+          ],
+          "ratio": 12.3654,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#5C3B27",
+            "#FFF6E2"
+          ],
+          "ratio": 9.2574,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#795137",
+            "#FFF6E2"
+          ],
+          "ratio": 6.4143,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#9D3823",
+            "#FFF6E2"
+          ],
+          "ratio": 6.4601,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#34582F",
+            "#FFF6E2"
+          ],
+          "ratio": 7.5621,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#67430F",
+            "#FFF6E2"
+          ],
+          "ratio": 8.1847,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#8A3024",
+            "#FFF6E2"
+          ],
+          "ratio": 7.7237,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "surface",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#422A1C",
+            "#FFF6E2"
+          ],
+          "ratio": 12.3654,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "surface",
+          "minimum": 3,
+          "colors": [
+            "#773918",
+            "#FFF6E2"
+          ],
+          "ratio": 8.1972,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "surface",
+          "minimum": 3,
+          "colors": [
+            "#88653F",
+            "#FFF6E2"
+          ],
+          "ratio": 4.9075,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "surface",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#99501F",
+            "#FFF6E2"
+          ],
+          "ratio": 5.5463,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#422A1C",
+            "#E9D0A2"
+          ],
+          "ratio": 8.8686,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#5C3B27",
+            "#E9D0A2"
+          ],
+          "ratio": 6.6394,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#795137",
+            "#E9D0A2"
+          ],
+          "ratio": 4.6004,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#9D3823",
+            "#E9D0A2"
+          ],
+          "ratio": 4.6332,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#34582F",
+            "#E9D0A2"
+          ],
+          "ratio": 5.4236,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#67430F",
+            "#E9D0A2"
+          ],
+          "ratio": 5.8701,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#8A3024",
+            "#E9D0A2"
+          ],
+          "ratio": 5.5395,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "elevated",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#422A1C",
+            "#E9D0A2"
+          ],
+          "ratio": 8.8686,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "elevated",
+          "minimum": 3,
+          "colors": [
+            "#773918",
+            "#E9D0A2"
+          ],
+          "ratio": 5.8791,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "elevated",
+          "minimum": 3,
+          "colors": [
+            "#88653F",
+            "#E9D0A2"
+          ],
+          "ratio": 3.5197,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "elevated",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#99501F",
+            "#E9D0A2"
+          ],
+          "ratio": 3.9778,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#422A1C",
+            "#FFFAEE"
+          ],
+          "ratio": 12.7632,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#5C3B27",
+            "#FFFAEE"
+          ],
+          "ratio": 9.5552,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#795137",
+            "#FFFAEE"
+          ],
+          "ratio": 6.6207,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#9D3823",
+            "#FFFAEE"
+          ],
+          "ratio": 6.6679,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#34582F",
+            "#FFFAEE"
+          ],
+          "ratio": 7.8054,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#67430F",
+            "#FFFAEE"
+          ],
+          "ratio": 8.448,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#8A3024",
+            "#FFFAEE"
+          ],
+          "ratio": 7.9721,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "interactive",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#422A1C",
+            "#FFFAEE"
+          ],
+          "ratio": 12.7632,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "interactive",
+          "minimum": 3,
+          "colors": [
+            "#773918",
+            "#FFFAEE"
+          ],
+          "ratio": 8.4609,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "interactive",
+          "minimum": 3,
+          "colors": [
+            "#88653F",
+            "#FFFAEE"
+          ],
+          "ratio": 5.0654,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "interactive",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#99501F",
+            "#FFFAEE"
+          ],
+          "ratio": 5.7247,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#422A1C",
+            "#FFFAEF"
+          ],
+          "ratio": 12.7707,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#5C3B27",
+            "#FFFAEF"
+          ],
+          "ratio": 9.5607,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#795137",
+            "#FFFAEF"
+          ],
+          "ratio": 6.6246,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#9D3823",
+            "#FFFAEF"
+          ],
+          "ratio": 6.6718,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#34582F",
+            "#FFFAEF"
+          ],
+          "ratio": 7.8099,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#67430F",
+            "#FFFAEF"
+          ],
+          "ratio": 8.4529,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#8A3024",
+            "#FFFAEF"
+          ],
+          "ratio": 7.9768,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "overlay",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#422A1C",
+            "#FFFAEF"
+          ],
+          "ratio": 12.7707,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "overlay",
+          "minimum": 3,
+          "colors": [
+            "#773918",
+            "#FFFAEF"
+          ],
+          "ratio": 8.4658,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "overlay",
+          "minimum": 3,
+          "colors": [
+            "#88653F",
+            "#FFFAEF"
+          ],
+          "ratio": 5.0684,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "overlay",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#99501F",
+            "#FFFAEF"
+          ],
+          "ratio": 5.7281,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#422A1C",
+            "#F4E3C4"
+          ],
+          "ratio": 10.5288,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#5C3B27",
+            "#F4E3C4"
+          ],
+          "ratio": 7.8824,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#795137",
+            "#F4E3C4"
+          ],
+          "ratio": 5.4616,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#9D3823",
+            "#F4E3C4"
+          ],
+          "ratio": 5.5006,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#34582F",
+            "#F4E3C4"
+          ],
+          "ratio": 6.4389,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#67430F",
+            "#F4E3C4"
+          ],
+          "ratio": 6.969,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#8A3024",
+            "#F4E3C4"
+          ],
+          "ratio": 6.5765,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "hover",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#422A1C",
+            "#F4E3C4"
+          ],
+          "ratio": 10.5288,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "hover",
+          "minimum": 3,
+          "colors": [
+            "#773918",
+            "#F4E3C4"
+          ],
+          "ratio": 6.9797,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "hover",
+          "minimum": 3,
+          "colors": [
+            "#88653F",
+            "#F4E3C4"
+          ],
+          "ratio": 4.1786,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "hover",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#99501F",
+            "#F4E3C4"
+          ],
+          "ratio": 4.7225,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#422A1C",
+            "#EED9B3"
+          ],
+          "ratio": 9.6299,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#5C3B27",
+            "#EED9B3"
+          ],
+          "ratio": 7.2094,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#795137",
+            "#EED9B3"
+          ],
+          "ratio": 4.9954,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#9D3823",
+            "#EED9B3"
+          ],
+          "ratio": 5.031,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#34582F",
+            "#EED9B3"
+          ],
+          "ratio": 5.8892,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#67430F",
+            "#EED9B3"
+          ],
+          "ratio": 6.3741,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#8A3024",
+            "#EED9B3"
+          ],
+          "ratio": 6.015,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "active",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#422A1C",
+            "#EED9B3"
+          ],
+          "ratio": 9.6299,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "active",
+          "minimum": 3,
+          "colors": [
+            "#773918",
+            "#EED9B3"
+          ],
+          "ratio": 6.3838,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "active",
+          "minimum": 3,
+          "colors": [
+            "#88653F",
+            "#EED9B3"
+          ],
+          "ratio": 3.8219,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "active",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#99501F",
+            "#EED9B3"
+          ],
+          "ratio": 4.3194,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#422A1C",
+            "#ECD6AE"
+          ],
+          "ratio": 9.3672,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#5C3B27",
+            "#ECD6AE"
+          ],
+          "ratio": 7.0127,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#795137",
+            "#ECD6AE"
+          ],
+          "ratio": 4.859,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#9D3823",
+            "#ECD6AE"
+          ],
+          "ratio": 4.8937,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#34582F",
+            "#ECD6AE"
+          ],
+          "ratio": 5.7285,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#67430F",
+            "#ECD6AE"
+          ],
+          "ratio": 6.2001,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#8A3024",
+            "#ECD6AE"
+          ],
+          "ratio": 5.8509,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "selected",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#422A1C",
+            "#ECD6AE"
+          ],
+          "ratio": 9.3672,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "selected",
+          "minimum": 3,
+          "colors": [
+            "#773918",
+            "#ECD6AE"
+          ],
+          "ratio": 6.2096,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "selected",
+          "minimum": 3,
+          "colors": [
+            "#88653F",
+            "#ECD6AE"
+          ],
+          "ratio": 3.7176,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "selected",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#99501F",
+            "#ECD6AE"
+          ],
+          "ratio": 4.2015,
+          "passed": true
+        },
+        {
+          "foreground": "accentContrast",
+          "background": "accent",
+          "minimum": 4.5,
+          "use": "filled control label",
+          "colors": [
+            "#FFFFFF",
+            "#99501F"
+          ],
+          "ratio": 5.963,
+          "passed": true
+        },
+        {
+          "foreground": "canvas",
+          "background": "accentStrong",
+          "minimum": 4.5,
+          "use": "Nuxt UI primary label",
+          "colors": [
+            "#F3E4C6",
+            "#9D3823"
+          ],
+          "ratio": 5.5311,
+          "passed": true
+        }
+      ]
+    },
+    "manu": {
+      "passed": true,
+      "checks": [
+        {
+          "foreground": "text",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#283649",
+            "#F1F3F7"
+          ],
+          "ratio": 11.0282,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#3F526A",
+            "#F1F3F7"
+          ],
+          "ratio": 7.1975,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#50657E",
+            "#F1F3F7"
+          ],
+          "ratio": 5.3951,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#34455D",
+            "#F1F3F7"
+          ],
+          "ratio": 8.7706,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#2E5744",
+            "#F1F3F7"
+          ],
+          "ratio": 7.3758,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#665013",
+            "#F1F3F7"
+          ],
+          "ratio": 6.9451,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#8C3541",
+            "#F1F3F7"
+          ],
+          "ratio": 6.9996,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "canvas",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#283649",
+            "#F1F3F7"
+          ],
+          "ratio": 11.0282,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "canvas",
+          "minimum": 3,
+          "colors": [
+            "#385779",
+            "#F1F3F7"
+          ],
+          "ratio": 6.7331,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "canvas",
+          "minimum": 3,
+          "colors": [
+            "#6B7E95",
+            "#F1F3F7"
+          ],
+          "ratio": 3.7481,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "canvas",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#465F7B",
+            "#F1F3F7"
+          ],
+          "ratio": 5.9383,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#283649",
+            "#FFFFFF"
+          ],
+          "ratio": 12.2513,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#3F526A",
+            "#FFFFFF"
+          ],
+          "ratio": 7.9958,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#50657E",
+            "#FFFFFF"
+          ],
+          "ratio": 5.9934,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#34455D",
+            "#FFFFFF"
+          ],
+          "ratio": 9.7433,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#2E5744",
+            "#FFFFFF"
+          ],
+          "ratio": 8.1938,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#665013",
+            "#FFFFFF"
+          ],
+          "ratio": 7.7154,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#8C3541",
+            "#FFFFFF"
+          ],
+          "ratio": 7.7759,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "surface",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#283649",
+            "#FFFFFF"
+          ],
+          "ratio": 12.2513,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "surface",
+          "minimum": 3,
+          "colors": [
+            "#385779",
+            "#FFFFFF"
+          ],
+          "ratio": 7.4799,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "surface",
+          "minimum": 3,
+          "colors": [
+            "#6B7E95",
+            "#FFFFFF"
+          ],
+          "ratio": 4.1638,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "surface",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#465F7B",
+            "#FFFFFF"
+          ],
+          "ratio": 6.5969,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#283649",
+            "#DCE3ED"
+          ],
+          "ratio": 9.4823,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#3F526A",
+            "#DCE3ED"
+          ],
+          "ratio": 6.1886,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#50657E",
+            "#DCE3ED"
+          ],
+          "ratio": 4.6388,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#34455D",
+            "#DCE3ED"
+          ],
+          "ratio": 7.5412,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#2E5744",
+            "#DCE3ED"
+          ],
+          "ratio": 6.3419,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#665013",
+            "#DCE3ED"
+          ],
+          "ratio": 5.9716,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#8C3541",
+            "#DCE3ED"
+          ],
+          "ratio": 6.0184,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "elevated",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#283649",
+            "#DCE3ED"
+          ],
+          "ratio": 9.4823,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "elevated",
+          "minimum": 3,
+          "colors": [
+            "#385779",
+            "#DCE3ED"
+          ],
+          "ratio": 5.7893,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "elevated",
+          "minimum": 3,
+          "colors": [
+            "#6B7E95",
+            "#DCE3ED"
+          ],
+          "ratio": 3.2227,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "elevated",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#465F7B",
+            "#DCE3ED"
+          ],
+          "ratio": 5.1059,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#283649",
+            "#F8FAFD"
+          ],
+          "ratio": 11.7169,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#3F526A",
+            "#F8FAFD"
+          ],
+          "ratio": 7.647,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#50657E",
+            "#F8FAFD"
+          ],
+          "ratio": 5.732,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#34455D",
+            "#F8FAFD"
+          ],
+          "ratio": 9.3183,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#2E5744",
+            "#F8FAFD"
+          ],
+          "ratio": 7.8363,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#665013",
+            "#F8FAFD"
+          ],
+          "ratio": 7.3788,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#8C3541",
+            "#F8FAFD"
+          ],
+          "ratio": 7.4367,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "interactive",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#283649",
+            "#F8FAFD"
+          ],
+          "ratio": 11.7169,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "interactive",
+          "minimum": 3,
+          "colors": [
+            "#385779",
+            "#F8FAFD"
+          ],
+          "ratio": 7.1536,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "interactive",
+          "minimum": 3,
+          "colors": [
+            "#6B7E95",
+            "#F8FAFD"
+          ],
+          "ratio": 3.9821,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "interactive",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#465F7B",
+            "#F8FAFD"
+          ],
+          "ratio": 6.3091,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#283649",
+            "#FCFDFF"
+          ],
+          "ratio": 12.0374,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#3F526A",
+            "#FCFDFF"
+          ],
+          "ratio": 7.8561,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#50657E",
+            "#FCFDFF"
+          ],
+          "ratio": 5.8887,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#34455D",
+            "#FCFDFF"
+          ],
+          "ratio": 9.5731,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#2E5744",
+            "#FCFDFF"
+          ],
+          "ratio": 8.0507,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#665013",
+            "#FCFDFF"
+          ],
+          "ratio": 7.5807,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#8C3541",
+            "#FCFDFF"
+          ],
+          "ratio": 7.6401,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "overlay",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#283649",
+            "#FCFDFF"
+          ],
+          "ratio": 12.0374,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "overlay",
+          "minimum": 3,
+          "colors": [
+            "#385779",
+            "#FCFDFF"
+          ],
+          "ratio": 7.3493,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "overlay",
+          "minimum": 3,
+          "colors": [
+            "#6B7E95",
+            "#FCFDFF"
+          ],
+          "ratio": 4.0911,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "overlay",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#465F7B",
+            "#FCFDFF"
+          ],
+          "ratio": 6.4817,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#283649",
+            "#E9EEF5"
+          ],
+          "ratio": 10.5088,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#3F526A",
+            "#E9EEF5"
+          ],
+          "ratio": 6.8585,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#50657E",
+            "#E9EEF5"
+          ],
+          "ratio": 5.1409,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#34455D",
+            "#E9EEF5"
+          ],
+          "ratio": 8.3575,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#2E5744",
+            "#E9EEF5"
+          ],
+          "ratio": 7.0283,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#665013",
+            "#E9EEF5"
+          ],
+          "ratio": 6.618,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#8C3541",
+            "#E9EEF5"
+          ],
+          "ratio": 6.6699,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "hover",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#283649",
+            "#E9EEF5"
+          ],
+          "ratio": 10.5088,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "hover",
+          "minimum": 3,
+          "colors": [
+            "#385779",
+            "#E9EEF5"
+          ],
+          "ratio": 6.416,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "hover",
+          "minimum": 3,
+          "colors": [
+            "#6B7E95",
+            "#E9EEF5"
+          ],
+          "ratio": 3.5715,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "hover",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#465F7B",
+            "#E9EEF5"
+          ],
+          "ratio": 5.6586,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#283649",
+            "#DCE5F0"
+          ],
+          "ratio": 9.6314,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#3F526A",
+            "#DCE5F0"
+          ],
+          "ratio": 6.2859,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#50657E",
+            "#DCE5F0"
+          ],
+          "ratio": 4.7117,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#34455D",
+            "#DCE5F0"
+          ],
+          "ratio": 7.6597,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#2E5744",
+            "#DCE5F0"
+          ],
+          "ratio": 6.4415,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#665013",
+            "#DCE5F0"
+          ],
+          "ratio": 6.0655,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#8C3541",
+            "#DCE5F0"
+          ],
+          "ratio": 6.113,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "active",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#283649",
+            "#DCE5F0"
+          ],
+          "ratio": 9.6314,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "active",
+          "minimum": 3,
+          "colors": [
+            "#385779",
+            "#DCE5F0"
+          ],
+          "ratio": 5.8803,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "active",
+          "minimum": 3,
+          "colors": [
+            "#6B7E95",
+            "#DCE5F0"
+          ],
+          "ratio": 3.2734,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "active",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#465F7B",
+            "#DCE5F0"
+          ],
+          "ratio": 5.1861,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#283649",
+            "#DCE6F2"
+          ],
+          "ratio": 9.7101,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#3F526A",
+            "#DCE6F2"
+          ],
+          "ratio": 6.3372,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#50657E",
+            "#DCE6F2"
+          ],
+          "ratio": 4.7502,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#34455D",
+            "#DCE6F2"
+          ],
+          "ratio": 7.7223,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#2E5744",
+            "#DCE6F2"
+          ],
+          "ratio": 6.4942,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#665013",
+            "#DCE6F2"
+          ],
+          "ratio": 6.115,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#8C3541",
+            "#DCE6F2"
+          ],
+          "ratio": 6.1629,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "selected",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#283649",
+            "#DCE6F2"
+          ],
+          "ratio": 9.7101,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "selected",
+          "minimum": 3,
+          "colors": [
+            "#385779",
+            "#DCE6F2"
+          ],
+          "ratio": 5.9284,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "selected",
+          "minimum": 3,
+          "colors": [
+            "#6B7E95",
+            "#DCE6F2"
+          ],
+          "ratio": 3.3001,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "selected",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#465F7B",
+            "#DCE6F2"
+          ],
+          "ratio": 5.2285,
+          "passed": true
+        },
+        {
+          "foreground": "accentContrast",
+          "background": "accent",
+          "minimum": 4.5,
+          "use": "filled control label",
+          "colors": [
+            "#FFFFFF",
+            "#465F7B"
+          ],
+          "ratio": 6.5969,
+          "passed": true
+        },
+        {
+          "foreground": "canvas",
+          "background": "accentStrong",
+          "minimum": 4.5,
+          "use": "Nuxt UI primary label",
+          "colors": [
+            "#F1F3F7",
+            "#34455D"
+          ],
+          "ratio": 8.7706,
+          "passed": true
+        }
+      ]
+    },
+    "madness": {
+      "passed": true,
+      "checks": [
+        {
+          "foreground": "text",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#F1EAFB",
+            "#181329"
+          ],
+          "ratio": 15.3799,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#DCCEEB",
+            "#181329"
+          ],
+          "ratio": 12.0887,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#C4B4DD",
+            "#181329"
+          ],
+          "ratio": 9.3812,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#D5C1F8",
+            "#181329"
+          ],
+          "ratio": 11.0074,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#A6D9B9",
+            "#181329"
+          ],
+          "ratio": 11.3806,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#F2D188",
+            "#181329"
+          ],
+          "ratio": 12.2432,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "canvas",
+          "minimum": 4.5,
+          "colors": [
+            "#FFB5CE",
+            "#181329"
+          ],
+          "ratio": 10.956,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "canvas",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#F1EAFB",
+            "#181329"
+          ],
+          "ratio": 15.3799,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "canvas",
+          "minimum": 3,
+          "colors": [
+            "#E2C4FD",
+            "#181329"
+          ],
+          "ratio": 11.6392,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "canvas",
+          "minimum": 3,
+          "colors": [
+            "#9B86B5",
+            "#181329"
+          ],
+          "ratio": 5.5592,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "canvas",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#B89AF4",
+            "#181329"
+          ],
+          "ratio": 7.7033,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#F1EAFB",
+            "#251E3B"
+          ],
+          "ratio": 13.4855,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#DCCEEB",
+            "#251E3B"
+          ],
+          "ratio": 10.5996,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#C4B4DD",
+            "#251E3B"
+          ],
+          "ratio": 8.2256,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#D5C1F8",
+            "#251E3B"
+          ],
+          "ratio": 9.6515,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#A6D9B9",
+            "#251E3B"
+          ],
+          "ratio": 9.9788,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#F2D188",
+            "#251E3B"
+          ],
+          "ratio": 10.7351,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "surface",
+          "minimum": 4.5,
+          "colors": [
+            "#FFB5CE",
+            "#251E3B"
+          ],
+          "ratio": 9.6064,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "surface",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#F1EAFB",
+            "#251E3B"
+          ],
+          "ratio": 13.4855,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "surface",
+          "minimum": 3,
+          "colors": [
+            "#E2C4FD",
+            "#251E3B"
+          ],
+          "ratio": 10.2055,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "surface",
+          "minimum": 3,
+          "colors": [
+            "#9B86B5",
+            "#251E3B"
+          ],
+          "ratio": 4.8745,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "surface",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#B89AF4",
+            "#251E3B"
+          ],
+          "ratio": 6.7544,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#F1EAFB",
+            "#382C51"
+          ],
+          "ratio": 10.8681,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#DCCEEB",
+            "#382C51"
+          ],
+          "ratio": 8.5423,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#C4B4DD",
+            "#382C51"
+          ],
+          "ratio": 6.6291,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#D5C1F8",
+            "#382C51"
+          ],
+          "ratio": 7.7783,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#A6D9B9",
+            "#382C51"
+          ],
+          "ratio": 8.042,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#F2D188",
+            "#382C51"
+          ],
+          "ratio": 8.6515,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "elevated",
+          "minimum": 4.5,
+          "colors": [
+            "#FFB5CE",
+            "#382C51"
+          ],
+          "ratio": 7.7419,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "elevated",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#F1EAFB",
+            "#382C51"
+          ],
+          "ratio": 10.8681,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "elevated",
+          "minimum": 3,
+          "colors": [
+            "#E2C4FD",
+            "#382C51"
+          ],
+          "ratio": 8.2247,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "elevated",
+          "minimum": 3,
+          "colors": [
+            "#9B86B5",
+            "#382C51"
+          ],
+          "ratio": 3.9284,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "elevated",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#B89AF4",
+            "#382C51"
+          ],
+          "ratio": 5.4434,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#F1EAFB",
+            "#2C2345"
+          ],
+          "ratio": 12.489,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#DCCEEB",
+            "#2C2345"
+          ],
+          "ratio": 9.8164,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#C4B4DD",
+            "#2C2345"
+          ],
+          "ratio": 7.6179,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#D5C1F8",
+            "#2C2345"
+          ],
+          "ratio": 8.9384,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#A6D9B9",
+            "#2C2345"
+          ],
+          "ratio": 9.2415,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#F2D188",
+            "#2C2345"
+          ],
+          "ratio": 9.9419,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "interactive",
+          "minimum": 4.5,
+          "colors": [
+            "#FFB5CE",
+            "#2C2345"
+          ],
+          "ratio": 8.8966,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "interactive",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#F1EAFB",
+            "#2C2345"
+          ],
+          "ratio": 12.489,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "interactive",
+          "minimum": 3,
+          "colors": [
+            "#E2C4FD",
+            "#2C2345"
+          ],
+          "ratio": 9.4514,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "interactive",
+          "minimum": 3,
+          "colors": [
+            "#9B86B5",
+            "#2C2345"
+          ],
+          "ratio": 4.5143,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "interactive",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#B89AF4",
+            "#2C2345"
+          ],
+          "ratio": 6.2553,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#F1EAFB",
+            "#302645"
+          ],
+          "ratio": 12.0242,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#DCCEEB",
+            "#302645"
+          ],
+          "ratio": 9.4511,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#C4B4DD",
+            "#302645"
+          ],
+          "ratio": 7.3343,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#D5C1F8",
+            "#302645"
+          ],
+          "ratio": 8.6057,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#A6D9B9",
+            "#302645"
+          ],
+          "ratio": 8.8975,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#F2D188",
+            "#302645"
+          ],
+          "ratio": 9.5719,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "overlay",
+          "minimum": 4.5,
+          "colors": [
+            "#FFB5CE",
+            "#302645"
+          ],
+          "ratio": 8.5655,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "overlay",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#F1EAFB",
+            "#302645"
+          ],
+          "ratio": 12.0242,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "overlay",
+          "minimum": 3,
+          "colors": [
+            "#E2C4FD",
+            "#302645"
+          ],
+          "ratio": 9.0997,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "overlay",
+          "minimum": 3,
+          "colors": [
+            "#9B86B5",
+            "#302645"
+          ],
+          "ratio": 4.3463,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "overlay",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#B89AF4",
+            "#302645"
+          ],
+          "ratio": 6.0225,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#F1EAFB",
+            "#392D53"
+          ],
+          "ratio": 10.6928,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#DCCEEB",
+            "#392D53"
+          ],
+          "ratio": 8.4046,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#C4B4DD",
+            "#392D53"
+          ],
+          "ratio": 6.5222,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#D5C1F8",
+            "#392D53"
+          ],
+          "ratio": 7.6529,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#A6D9B9",
+            "#392D53"
+          ],
+          "ratio": 7.9123,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#F2D188",
+            "#392D53"
+          ],
+          "ratio": 8.512,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "hover",
+          "minimum": 4.5,
+          "colors": [
+            "#FFB5CE",
+            "#392D53"
+          ],
+          "ratio": 7.6171,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "hover",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#F1EAFB",
+            "#392D53"
+          ],
+          "ratio": 10.6928,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "hover",
+          "minimum": 3,
+          "colors": [
+            "#E2C4FD",
+            "#392D53"
+          ],
+          "ratio": 8.0921,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "hover",
+          "minimum": 3,
+          "colors": [
+            "#9B86B5",
+            "#392D53"
+          ],
+          "ratio": 3.865,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "hover",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#B89AF4",
+            "#392D53"
+          ],
+          "ratio": 5.3557,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#F1EAFB",
+            "#443661"
+          ],
+          "ratio": 9.1992,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#DCCEEB",
+            "#443661"
+          ],
+          "ratio": 7.2306,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#C4B4DD",
+            "#443661"
+          ],
+          "ratio": 5.6112,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#D5C1F8",
+            "#443661"
+          ],
+          "ratio": 6.5839,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#A6D9B9",
+            "#443661"
+          ],
+          "ratio": 6.8071,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#F2D188",
+            "#443661"
+          ],
+          "ratio": 7.323,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "active",
+          "minimum": 4.5,
+          "colors": [
+            "#FFB5CE",
+            "#443661"
+          ],
+          "ratio": 6.5531,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "active",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#F1EAFB",
+            "#443661"
+          ],
+          "ratio": 9.1992,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "active",
+          "minimum": 3,
+          "colors": [
+            "#E2C4FD",
+            "#443661"
+          ],
+          "ratio": 6.9618,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "active",
+          "minimum": 3,
+          "colors": [
+            "#9B86B5",
+            "#443661"
+          ],
+          "ratio": 3.3252,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "active",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#B89AF4",
+            "#443661"
+          ],
+          "ratio": 4.6076,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#F1EAFB",
+            "#41315F"
+          ],
+          "ratio": 9.7862,
+          "passed": true
+        },
+        {
+          "foreground": "secondary",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#DCCEEB",
+            "#41315F"
+          ],
+          "ratio": 7.692,
+          "passed": true
+        },
+        {
+          "foreground": "muted",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#C4B4DD",
+            "#41315F"
+          ],
+          "ratio": 5.9692,
+          "passed": true
+        },
+        {
+          "foreground": "accentStrong",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#D5C1F8",
+            "#41315F"
+          ],
+          "ratio": 7.004,
+          "passed": true
+        },
+        {
+          "foreground": "success",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#A6D9B9",
+            "#41315F"
+          ],
+          "ratio": 7.2415,
+          "passed": true
+        },
+        {
+          "foreground": "warning",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#F2D188",
+            "#41315F"
+          ],
+          "ratio": 7.7904,
+          "passed": true
+        },
+        {
+          "foreground": "danger",
+          "background": "selected",
+          "minimum": 4.5,
+          "colors": [
+            "#FFB5CE",
+            "#41315F"
+          ],
+          "ratio": 6.9713,
+          "passed": true
+        },
+        {
+          "foreground": "text",
+          "background": "selected",
+          "minimum": 3,
+          "use": "large text",
+          "colors": [
+            "#F1EAFB",
+            "#41315F"
+          ],
+          "ratio": 9.7862,
+          "passed": true
+        },
+        {
+          "foreground": "focus",
+          "background": "selected",
+          "minimum": 3,
+          "colors": [
+            "#E2C4FD",
+            "#41315F"
+          ],
+          "ratio": 7.406,
+          "passed": true
+        },
+        {
+          "foreground": "borderStrong",
+          "background": "selected",
+          "minimum": 3,
+          "colors": [
+            "#9B86B5",
+            "#41315F"
+          ],
+          "ratio": 3.5373,
+          "passed": true
+        },
+        {
+          "foreground": "accent",
+          "background": "selected",
+          "minimum": 3,
+          "use": "non-text control indicator",
+          "colors": [
+            "#B89AF4",
+            "#41315F"
+          ],
+          "ratio": 4.9016,
+          "passed": true
+        },
+        {
+          "foreground": "accentContrast",
+          "background": "accent",
+          "minimum": 4.5,
+          "use": "filled control label",
+          "colors": [
+            "#181329",
+            "#B89AF4"
+          ],
+          "ratio": 7.7033,
+          "passed": true
+        },
+        {
+          "foreground": "canvas",
+          "background": "accentStrong",
+          "minimum": 4.5,
+          "use": "Nuxt UI primary label",
+          "colors": [
+            "#181329",
+            "#D5C1F8"
+          ],
+          "ratio": 11.0074,
+          "passed": true
+        }
+      ]
+    }
+  }
+}

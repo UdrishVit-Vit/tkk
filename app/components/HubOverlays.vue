@@ -1,8 +1,22 @@
 <script setup>
 import { DND55E_SPELL_BOOKMARK_STORE, useThreadBookmarks } from '~/composables/useThreadBookmarks.js'
-const props = defineProps(['vm', 'state'])
+import { fractalWeavePreview } from '~/data/fractalWeave.js'
+const props = defineProps(['vm', 'state', 'pilot'])
 const emit = defineEmits(['close', 'stop'])
-const { themes } = useKnotTheme()
+const { themes, setTheme } = useKnotTheme()
+const searchOpen = computed({
+  get: () => props.pilot && props.state.overlay === 'search',
+  set: open => { if (!open) emit('close') },
+})
+const themeOptions = ref(null)
+function chooseTheme(id) {
+  if (props.pilot) {
+    setTheme(id)
+    emit('close')
+  } else {
+    props.state.theme = id
+  }
+}
 const { bookmarks, load: loadSpellBookmarks } = useThreadBookmarks(DND55E_SPELL_BOOKMARK_STORE)
 const { bookmarks: rules2014, load: loadRules2014 } = useRuleBookmarks5e()
 const searchInput = ref(null)
@@ -18,11 +32,12 @@ const spellLinks = computed(() => bookmarks.value.flatMap((item) => {
 
 watch(() => props.state.overlay, (overlay) => {
   if (overlay === 'bookmarks') loadReferenceBookmarks()
-  if (overlay === 'search') searchInput.value?.focus()
+  if (overlay === 'search' && !props.pilot) searchInput.value?.focus()
+  if (overlay === 'theme' && props.pilot) themeOptions.value?.querySelector('[aria-pressed="true"]')?.focus()
 }, { flush: 'post' })
 onMounted(() => {
   if (props.state.overlay === 'bookmarks') loadReferenceBookmarks()
-  if (props.state.overlay === 'search') searchInput.value?.focus()
+  if (props.state.overlay === 'search' && !props.pilot) searchInput.value?.focus()
 })
 
 function stop(e) { e?.stopPropagation?.() }
@@ -31,7 +46,33 @@ function stop(e) { e?.stopPropagation?.() }
 <template>
   <div v-if="state.overlay && state.overlay !== 'search'" class="overlay-backdrop" @click="emit('close')" />
 
-  <div v-if="state.overlay === 'search'" class="search-backdrop" @click="emit('close')">
+  <UModal
+    v-if="pilot"
+    v-model:open="searchOpen"
+    title="Поиск по Узлу Узлов"
+    :close="{ 'aria-label': 'Закрыть поиск' }"
+    :ui="{ content: 'tkk-search-dialog', overlay: 'tkk-search-scrim', body: 'p-3 sm:p-4' }"
+  >
+    <template #body>
+      <UInput
+        v-model="state.query"
+        type="search"
+        aria-label="Поиск по Узлу Узлов"
+        placeholder="Искать нить, узел, фракцию…"
+        class="tkk-search-field w-full"
+        autofocus
+      />
+      <div class="search-results">
+        <button v-for="(result, index) in vm.results" :key="index" type="button" class="search-row ds-control" @click="result.onClick()">
+          <span class="search-label text-left">{{ result.label }}</span>
+          <span class="search-sys">{{ result.sys }}</span>
+        </button>
+        <div v-if="vm.noResults" class="search-empty ds-empty" role="status">Ничего не найдено</div>
+      </div>
+    </template>
+  </UModal>
+
+  <div v-else-if="state.overlay === 'search'" class="search-backdrop" @click="emit('close')">
     <div class="search-modal" @click="stop">
       <div class="search-head">
         <UiActionIcon name="search" />
@@ -84,11 +125,11 @@ function stop(e) { e?.stopPropagation?.() }
 
   <div v-if="state.overlay === 'theme'" class="pop" style="top:222px" @click="stop">
     <div class="pop-title">Оформление</div>
-    <div class="theme-grid">
-      <div v-for="theme in themes" :key="theme.id" class="swatch" @click="state.theme = theme.id">
-        <div class="swatch-preview" :style="{ background: theme.preview }" :class="{ active: state.theme === theme.id }" />
+    <div ref="themeOptions" class="theme-grid">
+      <component :is="pilot ? 'button' : 'div'" v-for="theme in themes" :key="theme.id" class="swatch" :type="pilot ? 'button' : undefined" :aria-pressed="pilot ? state.theme === theme.id : undefined" @click="chooseTheme(theme.id)">
+        <div class="swatch-preview" :style="{ background: pilot ? fractalWeavePreview(theme.id) : theme.preview }" :class="{ active: state.theme === theme.id }" />
         <div class="swatch-label">{{ theme.name }}</div>
-      </div>
+      </component>
     </div>
   </div>
 

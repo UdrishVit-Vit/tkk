@@ -1,6 +1,8 @@
 @import "tailwindcss";
 @import "@nuxt/ui";
 @import "./design-system.css";
+@import "./fractal-fonts.css";
+@import "./fractal-weave.css";
 
 * { box-sizing: border-box; }
 html {

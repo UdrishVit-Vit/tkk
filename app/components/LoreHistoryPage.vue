@@ -63,6 +63,10 @@ function tweenScroll(target) {
   const element = scroller.value
   if (!element) return
   cancelAnimationFrame(scrollAnimation)
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    element.scrollTop = Math.max(0, target)
+    return
+  }
   const start = element.scrollTop
   const distance = Math.max(0, target) - start
   const startedAt = performance.now()

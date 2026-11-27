@@ -1,0 +1,332 @@
+/* Foundation 07.2. The SSR route marker also covers UApp content teleported to body. */
+html[data-theme][data-design="fractal-weave"] {
+  --theme-bg: var(--theme-canvas);
+  --theme-bg-deep: var(--theme-canvas);
+  --theme-page-bg: var(--theme-canvas);
+  --theme-heading-rgb: var(--theme-text-rgb);
+  --theme-contrast-rgb: var(--theme-text-rgb);
+  --ds-ink: var(--theme-text);
+  --ds-muted-text: var(--theme-muted);
+  --ds-control-border: var(--theme-border-strong);
+  --ds-selected-fill: var(--theme-selected);
+  --ds-focus: var(--theme-focus);
+  --ds-space-1: 4px;
+  --ds-space-2: 8px;
+  --ds-space-3: 12px;
+  --ds-space-4: 16px;
+  --ds-space-6: 24px;
+  --ds-space-8: 32px;
+  --ds-space-12: 48px;
+  --ds-space-16: 64px;
+  --ds-space-24: 96px;
+  --ds-space-32: 128px;
+
+  --ds-serif: 'FW Cormorant Garamond', Georgia, serif;
+  --ds-sans: 'FW Golos Text', system-ui, 'Segoe UI', sans-serif;
+  --ds-type-display: 600 clamp(2.5rem, 5vw, 4.5rem)/1.06 var(--ds-serif);
+  --ds-type-h1: 600 clamp(2rem, 4.4vw, 3.5rem)/1.1 var(--ds-serif);
+  --ds-type-h2: 600 clamp(1.625rem, 3.2vw, 2.75rem)/1.14 var(--ds-serif);
+  --ds-type-h3: 600 clamp(1.25rem, 2vw, 1.625rem)/1.2 var(--ds-serif);
+  --ds-type-h4: 600 clamp(1rem, 1.5vw, 1.125rem)/1.35 var(--ds-sans);
+  --ds-type-editorial: 400 clamp(1rem, 1.35vw, 1.125rem)/1.65 'FW Literata', Georgia, serif;
+  --ds-type-interface: 500 .875rem/1.45 var(--ds-sans);
+  --ds-type-archive: 500 .9375rem/1.5 var(--ds-sans);
+  --ds-type-numerical: 600 .8125rem/1.4 var(--ds-sans);
+  --ds-type-caption: 500 .8125rem/1.45 var(--ds-sans);
+  --ds-type-metadata: 600 .75rem/1.4 var(--ds-sans);
+  --ds-reading-width: 66ch;
+
+  & body {
+    --font-sans: var(--ds-sans);
+    --ui-bg: var(--theme-canvas);
+    --ui-bg-muted: var(--theme-surface);
+    --ui-bg-elevated: var(--theme-elevated);
+    --ui-bg-accented: var(--theme-hover);
+    --ui-bg-inverted: var(--theme-text);
+    --ui-text: var(--theme-text);
+    --ui-text-toned: var(--theme-secondary);
+    --ui-text-dimmed: var(--theme-muted);
+    --ui-text-muted: var(--theme-muted);
+    --ui-text-highlighted: var(--theme-text);
+    --ui-text-inverted: var(--theme-canvas);
+    --ui-border: var(--theme-border);
+    --ui-border-muted: var(--theme-border);
+    --ui-border-accented: var(--theme-border-strong);
+    --ui-border-inverted: var(--theme-text);
+    --ui-primary: var(--theme-accent-strong);
+    --ui-success: var(--theme-success);
+    --ui-warning: var(--theme-warning);
+    --ui-error: var(--theme-danger);
+    color: var(--theme-text);
+    transition: none;
+    accent-color: var(--theme-accent);
+    scrollbar-color: var(--theme-border-strong) var(--theme-surface);
+  }
+
+  & :focus-visible {
+    outline: 2px solid var(--theme-focus) !important;
+    outline-offset: 2px;
+  }
+
+  & :is(input, textarea)::placeholder { color: var(--theme-muted); opacity: 1; }
+  & :is(button, input, select):disabled { color: var(--theme-muted); opacity: .7; cursor: not-allowed; }
+  & ::selection { color: var(--theme-text); background: var(--theme-selected); }
+  & :is(.tkk, .lore-history, .lore-glossary, .shards-page) {
+    font-family: var(--ds-sans);
+    color: var(--theme-text);
+    transition: none;
+  }
+
+  /* Map and shared navigation */
+  & .tkk.theme-madness::before, & .tkk.theme-madness::after { content: none; }
+  & :is(.tkk .tkk-sidebar, .tkk.theme-madness .tkk-sidebar, .ds-mobile-nav) {
+    background: var(--theme-surface);
+    border-color: var(--theme-border);
+    box-shadow: none;
+  }
+  & :is(.tkk-sidebar-btn, .tkk-mobile-search, .tkk-mobile-back, .tkk-crumb-link, .tkk-crumb-exit) {
+    color: var(--theme-secondary);
+  }
+  & :is(.tkk-sidebar-btn, .tkk.theme-madness .tkk-sidebar-btn, .ds-mobile-nav__item):hover {
+    color: var(--theme-text);
+    background: var(--theme-hover);
+    box-shadow: none;
+  }
+  & :is(.tkk-sidebar-btn[aria-expanded="true"], .ds-mobile-nav__item[aria-expanded="true"], .ds-mobile-nav__item[aria-current]) {
+    color: var(--theme-text);
+    background: var(--theme-selected);
+    border: 1px solid var(--theme-border-strong);
+  }
+  & .ds-button { color: var(--theme-text); background: var(--theme-interactive); }
+  & .ds-button:disabled { background: var(--theme-disabled); }
+  & .ds-button:hover:not(:disabled) { background: var(--theme-hover); }
+  & .ds-button:active:not(:disabled) { background: var(--theme-active); }
+  & .ds-button:is([aria-pressed="true"], [aria-expanded="true"]) {
+    color: var(--theme-text);
+    background: var(--theme-selected);
+    border-color: var(--theme-border-strong);
+  }
+  & :is(.tkk-wordmark-eyebrow, .tkk-crumb .tkk-crumb-link, .tkk-crumb .tkk-crumb-exit) {
+    color: var(--theme-secondary);
+    font: var(--ds-type-metadata);
+  }
+  & :is(.tkk-mobile-system-hero h1, .tkk-mobile-system-title) { font: var(--ds-type-display); color: var(--theme-text); }
+  & .tkk-mobile-catalogue .tkk-mobile-group > button {
+    min-height: var(--ds-control-size);
+    color: var(--theme-text);
+    background: var(--theme-interactive);
+    border-color: var(--theme-border);
+  }
+  & .tkk-mobile-group > button:hover { background: var(--theme-hover); }
+  & .tkk-mobile-group > button b { color: var(--theme-text); font: var(--ds-type-interface); }
+  & .tkk-mobile-group > button .tkk-ui-icon { color: var(--theme-accent-strong); }
+  & :is(.tkk-mobile-header, .tkk-mobile-system-hero) p { color: var(--theme-secondary); }
+  &:is([data-theme="shamas"], [data-theme="manu"]) :is(.tkk-mobile-system-orbit img, .tkk-mobile-section-knot img, .main-sigil img) {
+    filter: brightness(.6) saturate(1.15);
+  }
+  &:is([data-theme="shamas"], [data-theme="manu"]) .tkk.is-lore-map .tkk-knot {
+    filter: brightness(.68) drop-shadow(0 0 4px rgba(var(--theme-accent-rgb), .14)) !important;
+  }
+  & .tkk-node:focus-visible { outline: none !important; }
+  & .tkk-node:focus-visible .tkk-knot { outline: 3px solid var(--theme-focus); outline-offset: 4px; }
+
+  /* Dialogs and popovers, including the teleported Nuxt UI search. */
+  & .tkk-search-dialog, & :is(.tkk .pop, .tkk-mobile-more) {
+    background: var(--theme-overlay);
+    color: var(--theme-text);
+    border: 1px solid var(--theme-border);
+    box-shadow: 0 8px 32px rgb(0 0 0 / .18);
+  }
+  & .tkk-search-dialog { --ui-bg: var(--theme-overlay); }
+  & .tkk-search-dialog button[data-slot="close"] { min-width: 44px; min-height: 44px; justify-content: center; }
+  & .tkk-search-scrim, & .tkk-mobile-more-backdrop, & .overlay-backdrop {
+    background: rgb(8 7 13 / .42);
+  }
+  & .tkk-search-dialog .search-row { min-height: var(--ds-control-size); }
+  & .tkk-search-dialog .search-row:hover, & .tkk .pop-row:hover, & .tkk .pop-social-row:hover {
+    background: var(--theme-hover);
+  }
+  & :is(.tkk-search-dialog .search-label, .tkk .pop-title, .tkk .pop-handle, .tkk .swatch-label, .tkk-mobile-more b) {
+    color: var(--theme-text);
+    font: var(--ds-type-interface);
+    letter-spacing: normal;
+  }
+  & :is(.tkk-search-dialog .search-sys, .tkk .pop-empty, .tkk-mobile-more small) {
+    color: var(--theme-muted);
+    font: var(--ds-type-caption);
+    letter-spacing: normal;
+  }
+  & :is(.tkk-search-field input, .tkk .auth-input) {
+    min-height: var(--ds-control-size);
+    color: var(--theme-text);
+    background: var(--theme-interactive);
+    box-shadow: inset 0 0 0 1px var(--theme-border-strong);
+    font: var(--ds-type-interface);
+  }
+  & .tkk .swatch { border-color: var(--theme-border); }
+  & .tkk .swatch:hover { background: var(--theme-hover); }
+  & .tkk .swatch[aria-pressed="true"] { border-color: var(--theme-border-strong); background: var(--theme-selected); }
+  & .tkk .swatch-preview.active { outline-color: var(--theme-focus); }
+  & :is(.tkk .auth-submit, .lore-glossary .apply-control) {
+    color: var(--theme-accent-contrast);
+    background: var(--theme-accent);
+    min-height: var(--ds-control-size);
+  }
+
+  /* The history thread retains the established chronology and emblem geometry. */
+  & .lore-history { background: var(--theme-canvas) !important; }
+  & .lore-history .lore-viewport { background: var(--theme-canvas); }
+  & .lore-history .lore-rail {
+    width: 168px;
+    background: var(--theme-surface);
+    border-color: var(--theme-border);
+    box-shadow: none;
+  }
+  & .lore-rail :is(p, small, button), & .lore-rail__map { color: var(--theme-secondary) !important; }
+  & .lore-rail > p { font: var(--ds-type-metadata); letter-spacing: .08em; }
+  & .lore-rail button { min-height: var(--ds-control-size); column-gap: var(--ds-space-1); }
+  & .lore-rail button span { font: var(--ds-type-metadata); white-space: normal; overflow-wrap: anywhere; }
+  & .lore-rail button.is-active { background: var(--theme-selected); color: var(--theme-text) !important; }
+  & .lore-rail button small, & .history-entry__card small { font: var(--ds-type-numerical); font-variant-numeric: tabular-nums; }
+  & .history-intro h1 { color: var(--theme-text); font: var(--ds-type-display); }
+  & .history-era__title h2 { color: var(--theme-text); font: var(--ds-type-h2); }
+  & .history-era__title:is(:hover, :focus-visible) h2 { color: var(--theme-accent-strong); }
+  & .history-entry__card strong { color: var(--theme-text); font: var(--ds-type-h3); }
+  & :is(.history-intro__copy > p, .history-intro aside span, .history-end span) { color: var(--theme-secondary); font: var(--ds-type-metadata); }
+  & :is(.history-intro aside p, .history-era__title p, .history-entry__card p) {
+    max-width: var(--ds-reading-width);
+    color: var(--theme-secondary);
+    text-shadow: none;
+    font: var(--ds-type-editorial);
+  }
+  & .history-entry__card {
+    padding: var(--ds-space-8) var(--ds-space-6) var(--ds-space-4);
+    border-color: var(--theme-border);
+    background: var(--theme-surface);
+    box-shadow: none;
+  }
+  & .history-entry__card::after { content: none; }
+  & .history-entry__card:is(:hover, :focus-visible) { background: var(--theme-hover); border-color: var(--theme-border-strong); }
+  & :is(.history-thread > b, .history-end i, .history-entry__node i, .lore-rail button > i) {
+    background: var(--theme-canvas);
+    border-color: var(--theme-thread);
+    box-shadow: none;
+  }
+  & .history-thread > i:nth-child(1), & .history-entry__node::before { background: var(--theme-thread); box-shadow: none; }
+  & .history-node--era:not(.has-emblem) { background: var(--theme-interactive); border-color: var(--theme-border-strong); animation: none; box-shadow: none; }
+
+  /* The glossary index and its existing filter panel. */
+  & .lore-glossary { --gold: var(--theme-accent); --gold-bright: var(--theme-accent-strong); }
+  @media screen {
+    & .lore-glossary { background: var(--theme-canvas) !important; }
+    & .lore-glossary .detail-panel, & .lore-glossary.detail-expanded .detail-panel { background: var(--theme-canvas); }
+    & .lore-glossary .filters-panel { background: var(--theme-overlay); border-color: var(--theme-border); }
+  }
+  & .lore-glossary :is(.index-panel, .category-rail) {
+    background: var(--theme-surface);
+    border-color: var(--theme-border);
+    box-shadow: none;
+  }
+  & .lore-glossary :is(.results-bar, .category-rail header) { background: var(--theme-elevated); }
+  & .lore-glossary :is(.index-heading > span, .category-rail header span, .category-rail footer span, .category-rail footer small, .category-rail nav em) {
+    color: var(--theme-secondary);
+    font: var(--ds-type-caption);
+  }
+  & .lore-glossary .term-summary { color: var(--theme-secondary); font: var(--ds-type-editorial); }
+  & .lore-glossary :is(.detail-heading > p, .detail-heading > span, .detail-empty > span) { color: var(--theme-muted); font: var(--ds-type-caption); }
+  & .lore-glossary .detail-empty b { color: var(--theme-text); font: var(--ds-type-h3); }
+  & .lore-glossary .search-field, & .lore-glossary .source-search div {
+    background: var(--theme-interactive);
+    border-color: var(--theme-border-strong);
+  }
+  & .lore-glossary :is(.search-field input, .source-search input) { min-height: 30px; color: var(--theme-text); font: var(--ds-type-interface); }
+  & .lore-glossary :is(.index-heading > p, .detail-heading, .results-bar, .search-field label, .results-bar b, .results-bar span) {
+    color: var(--theme-secondary);
+    font: var(--ds-type-metadata);
+  }
+  & .lore-glossary .index-heading h1 { color: var(--theme-text); font: var(--ds-type-h1); }
+  & .lore-glossary :is(.filter-toggle, .search-field, .source-search > div) { min-height: var(--ds-control-size); }
+  & .lore-glossary :is(.term-list b, .category-rail b, .filter-section button b) { color: var(--theme-text); font: var(--ds-type-archive); }
+  & .lore-glossary :is(.term-list small, .term-list em, .category-rail small, .filters-panel small, .empty-state p, .detail-empty p, .chapter-hint) {
+    color: var(--theme-muted);
+    font: var(--ds-type-caption);
+  }
+  & .lore-glossary :is(.filters-panel button:not(.apply-control), .filters-panel label, .filters-panel > header span, .filter-section-title > span) {
+    color: var(--theme-text);
+    font: var(--ds-type-interface);
+  }
+  & .lore-glossary .filters-panel button { min-height: var(--ds-control-size); }
+  & .lore-glossary :is(.term-list > button, .category-rail button, .filters-panel button:not(.apply-control)):hover { background: var(--theme-hover); color: var(--theme-text); }
+  & .lore-glossary :is(.term-list, .category-rail, .filters-panel) button:is(.active, [aria-pressed="true"]) {
+    background: var(--theme-selected);
+    border-color: var(--theme-border-strong);
+    color: var(--theme-text);
+  }
+  & .lore-glossary .filters-panel input[type="range"] {
+    appearance: auto;
+    height: var(--ds-space-6);
+    background: transparent;
+    accent-color: var(--theme-accent);
+  }
+  & .lore-glossary .chapter-slider { background: var(--theme-surface); border-color: var(--theme-border); }
+  & .lore-glossary .definition { font: var(--ds-type-editorial); color: var(--theme-text); max-width: var(--ds-reading-width); }
+
+  /* Shards keeps the colours of lore objects in the drawing. UI text and controls use semantic ink. */
+  & .shards-page .lore-thread-copy h1 { font: var(--ds-type-h1); color: var(--theme-text); }
+  & .shards-page :is(.lore-thread-eyebrow, .epoch-bookmark, .epoch-period, .epoch-mobile-era small) {
+    font: var(--ds-type-metadata);
+    color: var(--theme-secondary);
+  }
+  & .shards-page :is(.epoch-world-caption, .epoch-mobile-era) h2 { font: var(--ds-type-h2); }
+  & .shards-page .epoch-node-heading h3 { font: var(--ds-type-h3); color: var(--theme-text); }
+  & .shards-page :is(.lore-thread-note, .epoch-story p, .epoch-node-reading > p, .epoch-node-timeline p, .epoch-node-more p) {
+    font: var(--ds-type-editorial);
+    color: var(--theme-secondary);
+    max-width: var(--ds-reading-width);
+  }
+  & .shards-page :is(.epoch-title, .epoch-node-picker button, .epoch-map-hint, summary) { color: var(--theme-text); font: var(--ds-type-interface); }
+  & .shards-page :is(.epoch-time, .epoch-map-frame) { border-color: var(--theme-border); }
+  & .shards-page :is(.epoch-map-frame, .epoch-map-controls, .epoch-map-hint) { background: var(--theme-surface); }
+  & .shards-page .epoch-map-controls output { color: var(--theme-text); font: var(--ds-type-numerical); }
+  & .shards-page :is(.epoch-story a, .shard-detail a, .lore-thread-note a) { color: var(--theme-accent-strong); font: var(--ds-type-interface); text-decoration: underline; }
+  & .shards-page :is(.epoch-node-picker button, .epoch-mobile-nav > button, summary) { min-height: var(--ds-control-size); }
+  & .shards-page :is(.epoch-mobile-nav > button, .epoch-node-picker button) { background: var(--theme-interactive); border-color: var(--theme-border-strong); }
+  & .shards-page .epoch-node-picker button[aria-pressed="true"] { color: var(--theme-text); background: var(--theme-selected); border-color: var(--theme-border-strong); }
+  & .shards-page .epoch-sky text {
+    fill: var(--theme-text);
+    stroke: var(--theme-surface);
+    stroke-width: 4px;
+    paint-order: stroke;
+    opacity: 1;
+  }
+  & .shards-page .epoch-sky .node-label:focus-visible { fill: var(--theme-focus); }
+  & .shards-page .lore-thread-axis i:nth-child(1) { background: var(--theme-thread); box-shadow: none; }
+  & .shards-page :is(h4, .epoch-story-label) { font: var(--ds-type-h4); color: var(--theme-text); }
+
+  @media (721px <= width <= 1000px) {
+    & .lore-glossary { --thread-x: 50%; }
+    & .lore-glossary .glossary-layout {
+      inset: var(--ds-space-4);
+      grid-template-columns: minmax(0, 1fr) 56px minmax(0, 1fr);
+      grid-template-rows: 128px minmax(0, 1fr);
+    }
+    & .lore-glossary .main-sigil { width: 44px; height: 44px; }
+    & .lore-glossary .main-sigil::before { inset: 6px; background: var(--theme-surface); box-shadow: none; }
+    & .lore-glossary .main-sigil img { width: 40px; height: 40px; }
+    & .lore-glossary .central-thread { top: 52px; }
+    & .lore-glossary .detail-heading { padding-inline: var(--ds-space-2); }
+    & .lore-glossary .search-field kbd { display: none; }
+    & .lore-glossary .filters-panel { right: var(--ds-space-3); left: calc(50% + 68px); width: auto; }
+  }
+
+  @media (max-width: 760px) {
+    & .lore-history { left: 0; bottom: var(--ds-mobile-nav-space); }
+    & .lore-glossary { left: 0; }
+    & .lore-history .history-entry__card { padding-inline: var(--ds-space-4); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    & *, & *::before, & *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    & animateMotion { display: none; }
+  }
+}

@@ -14,6 +14,7 @@ import {
 import { ogniChapterLink } from '~/data/loreOgniGlossary/index.js'
 import { LORE_DOSSIERS } from '~/data/loreDossiers.js'
 import { glossaryTermPath, glossaryThreadLinks } from '~/data/loreGlossaryThreads.js'
+import { isFractalWeaveRoute } from '~/data/fractalWeave.js'
 
 defineProps({ theme: { type: Object, default: () => ({}) } })
 defineEmits(['up'])
@@ -21,6 +22,8 @@ defineEmits(['up'])
 const route = useRoute()
 const router = useRouter()
 const searchInput = ref(null)
+const filterToggle = ref(null)
+const filterClose = ref(null)
 const listPanel = ref(null)
 const detailPanel = ref(null)
 const mobileDetailOpen = ref(false)
@@ -520,6 +523,7 @@ function clearSearch() {
 
 function setFiltersOpen(value) {
   filtersOpen.value = value
+  if (isFractalWeaveRoute(route.path)) nextTick(() => (value ? filterClose : filterToggle).value?.focus())
   const next = { ...route.query }
   if (value) next.panel = 'filters'
   else delete next.panel
@@ -878,6 +882,7 @@ onBeforeUnmount(() => {
             <kbd v-else aria-hidden="true">/</kbd>
           </div>
           <button
+            ref="filterToggle"
             class="filter-toggle ds-control ds-button"
             :class="{ active: filtersOpen || activeFilterCount }"
             type="button"
@@ -897,7 +902,7 @@ onBeforeUnmount(() => {
               <div class="filter-title-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M14 5v4M4 17h2M10 17h10M8 15v4M4 12h5M13 12h7M11 10v4" /></svg></div>
               <div><span>Рабочее пространство</span><b id="glossary-filter-title">Фильтрация архива</b></div>
               <em>{{ filteredTerms.length }} найдено</em>
-              <button type="button" aria-label="Закрыть фильтры" @click="setFiltersOpen(false)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg></button>
+              <button ref="filterClose" type="button" aria-label="Закрыть фильтры" @click="setFiltersOpen(false)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg></button>
             </header>
 
             <div class="filters-scroll">

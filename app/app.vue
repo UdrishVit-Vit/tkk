@@ -1,6 +1,8 @@
 <script setup>
+import { FRACTAL_WEAVE_THEMES, fractalWeaveStyle, isFractalWeaveRoute } from '~/data/fractalWeave.js'
 const route = useRoute()
 const { theme } = useKnotTheme()
+const pilot = computed(() => isFractalWeaveRoute(route.path))
 
 const hubRoute = computed(() => {
   if (route.path === '/' || route.path === '/dnd5e' || route.path === '/dnd55e' || /^\/lore(?:\/|$)/.test(route.path)) return true
@@ -17,10 +19,20 @@ const referenceHub = computed(() => referenceSystem.value === '5e' ? '/dnd5e' : 
 const referenceSearch = ref(null)
 function openReferenceSearch() { referenceSearch.value?.show() }
 
-useHead(() => ({
-  htmlAttrs: { 'data-theme': theme.value, style: 'color-scheme:dark' },
-  meta: [{ name: 'theme-color', content: theme.value === 'manu' ? '#252c35' : theme.value === 'madness' ? '#100a1b' : theme.value === 'shamas' ? '#0c0805' : '#070810' }]
-}))
+const legacyFonts = 'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@300;400;500;600&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap'
+const legacyCanvas = { void: '#070810', shamas: '#0c0805', manu: '#252c35', madness: '#100a1b' }
+useHead(() => {
+  const palette = pilot.value ? FRACTAL_WEAVE_THEMES[theme.value] : null
+  return {
+    htmlAttrs: {
+      'data-theme': theme.value,
+      'data-design': pilot.value ? 'fractal-weave' : undefined,
+      style: palette ? fractalWeaveStyle(palette) : 'color-scheme:dark',
+    },
+    link: palette ? [] : [{ rel: 'stylesheet', href: legacyFonts }],
+    meta: [{ name: 'theme-color', content: palette?.canvas ?? legacyCanvas[theme.value] }],
+  }
+})
 </script>
 
 <template>

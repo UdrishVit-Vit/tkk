@@ -3,6 +3,7 @@ import { DND55E_CLASSES } from '~/data/dnd55e/catalogues.js'
 import { mergeArchetypes2024 } from '~/data/dnd55e/classArchetypes2024.js'
 import { SYSTEMS, POOL, IMG, THEMES, nodeImg, classImg, layoutPoints, entriesFor } from '~/data/hub.js'
 import { useKnotCanvas } from '~/composables/useKnotCanvas.js'
+import { FRACTAL_WEAVE_THEMES, fractalWeaveMapColors, isFractalWeaveRoute } from '~/data/fractalWeave.js'
 import { SECTION_ROUTES_BY_SYSTEM } from '~/data/sectionRoutes.js'
 
 const props = defineProps({
@@ -16,6 +17,8 @@ const props = defineProps({
 const route = useRoute()
 const router = useRouter()
 const { theme: selectedTheme } = useKnotTheme()
+const pilot = computed(() => isFractalWeaveRoute(route.path))
+const pilotPalette = computed(() => pilot.value ? FRACTAL_WEAVE_THEMES[selectedTheme.value] : null)
 const sparkMaskId = `spark-occlusion-${useId().replace(/[^a-z0-9_-]/gi, '')}`
 const sparkFadeId = `spark-fade-${useId().replace(/[^a-z0-9_-]/gi, '')}`
 
@@ -52,8 +55,9 @@ function selectMobileNav(action) {
 }
 
 function openMobileOverlay(name) {
+  const trigger = pilot.value && mobileMoreOpen.value ? document.querySelector('.ds-mobile-nav__item[aria-expanded=true]') : null
   mobileMoreOpen.value = false
-  toggleOverlay(name)
+  toggleOverlay(name, trigger)
 }
 
 function mobileCentralBack() {
@@ -231,11 +235,21 @@ watch(() => state.active, (id) => {
 })
 
 const canvasEl = ref(null)
-const { start, stop } = useKnotCanvas(canvasEl, 46, selectedTheme)
+const { start, stop } = useKnotCanvas(canvasEl, 46, selectedTheme, pilotPalette)
 onMounted(start)
 onUnmounted(stop)
 
-function onKeydown(e) { if (e.key === 'Escape') { state.overlay = null; state.section = null } }
+function onKeydown(event) {
+  if (event.key !== 'Escape') return
+  if (pilot.value) {
+    // Reka UI handles Escape and focus trapping in its search dialog.
+    if (state.overlay !== 'search' && state.overlay) closeOverlay()
+    else if (mobileMoreOpen.value) mobileMoreOpen.value = false
+    return
+  }
+  state.overlay = null
+  state.section = null
+}
 onMounted(() => document.addEventListener('keydown', onKeydown))
 onUnmounted(() => document.removeEventListener('keydown', onKeydown))
 
@@ -345,7 +359,20 @@ function centreSectionClick() {
   }
   openSection(state.section)
 }
-function toggleOverlay(name) { state.overlay = state.overlay === name ? null : name }
+let overlayTrigger = null
+function toggleOverlay(name, trigger = null) {
+  if (state.overlay === name) { closeOverlay(); return }
+  if (pilot.value) overlayTrigger = trigger || document.activeElement
+  state.overlay = name
+}
+function closeOverlay() {
+  state.overlay = null
+  if (pilot.value) {
+    const trigger = overlayTrigger
+    overlayTrigger = null
+    nextTick(() => trigger?.isConnected && trigger.focus())
+  }
+}
 function stopClick(e) { e?.stopPropagation?.() }
 
 // ---- node / connector / marker builders (ported 1:1 from the prototype) ----
@@ -376,11 +403,11 @@ function mkNode(o, th) {
   const gap = Math.round(o.knot*0.12)+6
   const dc = th.disc || '7,8,12'
   const discScale = th.discScale || 1.16
-  const screenOpaqueAsset = selectedTheme.value === 'manu' && typeof src === 'string' && src.endsWith('/shaman.png')
+  const screenOpaqueAsset = !pilot.value && selectedTheme.value === 'manu' && typeof src === 'string' && src.endsWith('/shaman.png')
   const manuShadow = o.active
     ? 'brightness(1.26) contrast(1.08) drop-shadow(0 6px 10px rgba(3,7,13,.38)) drop-shadow(0 0 17px rgba(204,219,238,.32))'
     : 'brightness(1.14) contrast(1.06) drop-shadow(0 4px 7px rgba(3,7,13,.3)) drop-shadow(0 0 9px rgba(204,219,238,.18))'
-  const knotFilter = selectedTheme.value === 'manu'
+  const knotFilter = !pilot.value && selectedTheme.value === 'manu'
     ? manuShadow
     : 'drop-shadow(0 0 '+blur+'px '+th.glow+ga+'))'
   const mantraFrame = o.frame === 'mantra'
@@ -431,13 +458,13 @@ function mkNode(o, th) {
       transform: o.labelAbove
         ? ('translate(-50%, calc(-100% - '+(Math.round(o.knot/2)+gap)+'px))')
         : ('translate(-50%, '+(Math.round(o.knot/2)+gap)+'px)') },
-    labelStyle: { fontFamily:"'Cormorant Garamond',serif", fontSize:(o.lsize||16)+'px', fontWeight:500,
-      letterSpacing:o.dense?'.05em':'.2em', textTransform:'uppercase', color:o.color, opacity:o.active?1:0.85,
+    labelStyle: { fontFamily:pilot.value ? "var(--ds-serif)" : "'Cormorant Garamond',serif", fontSize:(o.lsize||16)+'px', fontWeight:pilot.value ? 600 : 500,
+      letterSpacing:o.dense?'.05em':'.2em', textTransform:'uppercase', color:o.color, opacity:pilot.value || o.active ? 1 : 0.85,
       whiteSpace:o.wrap?'normal':'nowrap', maxWidth:o.wrap?'160px':'none', textAlign:'center', lineHeight:1.18,
       textShadow:th.labelShadow || '0 0 7px rgba(5,6,10,.95), 0 0 16px rgba(5,6,10,.85), 0 1px 3px rgba(5,6,10,.95)',
       transition:'opacity .5s' },
-    subStyle: { fontFamily:"'Hanken Grotesk',sans-serif", fontSize:'9px', letterSpacing:'.32em',
-      textTransform:'uppercase', color:o.color, opacity:o.sub?0.55:0, textAlign:'center',
+    subStyle: { fontFamily:pilot.value ? 'var(--ds-sans)' : "'Hanken Grotesk',sans-serif", fontSize:pilot.value ? '12px' : '9px', letterSpacing:'.32em',
+      textTransform:'uppercase', color:o.color, opacity:o.sub ? (pilot.value ? 1 : 0.55) : 0, textAlign:'center',
       textShadow:th.subShadow || '0 0 6px rgba(5,6,10,.95), 0 0 13px rgba(5,6,10,.85)' },
   }
 }
@@ -551,7 +578,7 @@ const CX = 'calc(50% + 34px)'
 const vm = computed(() => {
   _ci = 0
   const S = state
-  const th = THEMES[S.theme] || THEMES.void
+  const th = pilotPalette.value ? fractalWeaveMapColors(pilotPalette.value) : THEMES[S.theme] || THEMES.void
   const ink = th.ink + '0.92)'
   const inkHi = th.ink + '1)'
   const nodes = [], connectors = [], markers = [], embers = [], sparks = []
@@ -1150,7 +1177,7 @@ if (initialClass) await loadClassData()
 
 <template>
   <div class="tkk" :class="[`theme-${state.theme}`, { 'is-lore-map': vm.isLoreMap, 'ds-atlas': !vm.isSystem || state.active === '2024' }]" :style="{ background: vm.th.bg }">
-    <canvas ref="canvasEl" class="tkk-canvas" />
+    <canvas ref="canvasEl" class="tkk-canvas" aria-hidden="true" />
     <div v-if="vm.isLoreMap" class="tkk-lore-carpet-bg" aria-hidden="true" />
 
     <main v-if="!vm.showClassPage && !vm.showCards && !vm.showLoreHistory && !vm.showLoreGlossary && !vm.showLorePantheon && !vm.showLoreGeography && !vm.showLoreShards && !vm.showLoreFactions && !vm.showLoreTales && !vm.showLoreUzly && !vm.showLoreCalendar && !vm.showLoreGuilds" class="tkk-mobile" aria-label="Мобильная навигация">
@@ -1249,7 +1276,7 @@ if (initialClass) await loadClassData()
     </div>
 
     <svg v-if="!vm.isLoreMap" class="tkk-rings" :style="{ color: vm.th.ring }">
-      <g :transform="`translate(${center.x},${center.y})`">
+      <g :transform.attr="`translate(${center.x},${center.y})`">
         <g style="animation:ringTurn 240s linear infinite">
           <circle r="318" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="1 13" opacity="0.5" />
           <circle r="210" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 22" opacity="0.35" />
@@ -1261,7 +1288,7 @@ if (initialClass) await loadClassData()
     </svg>
 
     <svg class="tkk-conn">
-      <g :transform="`translate(${center.x},${center.y}) scale(${fit})`">
+      <g :transform.attr="`translate(${center.x},${center.y}) scale(${fit})`">
         <defs>
           <radialGradient :id="sparkFadeId">
             <stop offset="0%" stop-color="black" />
@@ -1273,9 +1300,9 @@ if (initialClass) await loadClassData()
             <circle
               v-for="(node, i) in vm.nodes"
               :key="`spark-mask-${i}`"
-              :cx="node.sparkOccluder.x"
-              :cy="node.sparkOccluder.y"
-              :r="node.sparkOccluder.r"
+              :cx.attr="node.sparkOccluder.x"
+              :cy.attr="node.sparkOccluder.y"
+              :r.attr="node.sparkOccluder.r"
               :fill="`url(#${sparkFadeId})`"
             />
           </mask>
@@ -1288,20 +1315,26 @@ if (initialClass) await loadClassData()
           <path v-if="c.hasGlow" :d="c.d" :style="c.glow" />
           <path :d="c.d" :style="c.base" />
           <path :d="c.d" :style="c.flow" />
-          <circle v-if="c.hasSpark" :r="c.sparkR" :style="c.sparkStyle">
+          <circle v-if="c.hasSpark" :r.attr="c.sparkR" :style="c.sparkStyle">
             <animateMotion :dur="c.sparkDur" :begin="c.sparkBegin" repeatCount="indefinite" :path="c.d" />
           </circle>
         </g>
         <g :mask="`url(#${sparkMaskId})`">
           <path v-for="(m, i) in vm.markers" :key="'m'+i" :d="m.d" :style="m.style" />
           <path v-for="(e, i) in vm.embers" :key="'e'+i" :d="e.d" :style="e.style" />
-          <circle v-for="(s, i) in vm.sparks" :key="'s'+i" cx="0" cy="0" :r="s.r" :style="s.style" />
+          <circle v-for="(s, i) in vm.sparks" :key="'s'+i" cx="0" cy="0" :r.attr="s.r" :style="s.style" />
         </g>
       </g>
     </svg>
 
     <div class="tkk-nodes" :style="{ transform: `scale(${fit})` }">
-      <div v-for="(node, i) in vm.nodes" :key="'n'+i" class="tkk-node" :class="{ 'is-interactive': !!node.onClick }" :style="node.boxStyle" @click="node.onClick?.()">
+      <div v-for="(node, i) in vm.nodes" :key="'n'+i" class="tkk-node" :class="{ 'is-interactive': !!node.onClick }" :style="node.boxStyle" :role="pilot && node.onClick ? 'button' : undefined"
+        :tabindex="pilot && node.onClick ? (state.section ? -1 : 0) : undefined"
+        :aria-label="pilot && node.onClick ? node.label : undefined"
+        @click="node.onClick?.()"
+        @keydown.enter.self="pilot && node.onClick?.()"
+        @keydown.space.self="pilot && node.onClick && ($event.preventDefault(), node.onClick())"
+      >
         <div :style="node.discStyle" />
         <div v-if="node.hasMantraFrame" class="tkk-mantra-frame tkk-mantra-frame-outer" :style="node.frameOuterStyle" />
         <div v-if="node.hasFrame" :style="node.frameStyle" />
@@ -1364,19 +1397,19 @@ if (initialClass) await loadClassData()
       <button type="button" class="tkk-sidebar-btn ds-control" title="Закладки" aria-label="Закладки" :aria-expanded="state.overlay === 'bookmarks'" @click="toggleOverlay('bookmarks')">
         <UiActionIcon name="bookmark" />
       </button>
-      <div class="tkk-sidebar-btn" title="Сообщество" @click="toggleOverlay('social')">
+      <button type="button" class="tkk-sidebar-btn ds-control" title="Сообщество" aria-label="Сообщество" :aria-expanded="state.overlay === 'social'" @click="toggleOverlay('social')">
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="6" cy="12" r="2.4"/><circle cx="18" cy="6" r="2.4"/><circle cx="18" cy="18" r="2.4"/><line x1="8.1" y1="10.9" x2="15.9" y2="7.1"/><line x1="8.1" y1="13.1" x2="15.9" y2="16.9"/></svg>
-      </div>
-      <div class="tkk-sidebar-btn" title="Тема" @click="toggleOverlay('theme')">
+      </button>
+      <button type="button" class="tkk-sidebar-btn ds-control" title="Тема" aria-label="Оформление" :aria-expanded="state.overlay === 'theme'" @click="toggleOverlay('theme')">
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 12.7A8.2 8.2 0 1 1 11.3 3a6.4 6.4 0 0 0 9.7 9.7z"/></svg>
-      </div>
+      </button>
       <button type="button" class="tkk-sidebar-btn ds-control" title="Системы" aria-label="Системы" :aria-expanded="state.overlay === 'systems'" @click="toggleOverlay('systems')">
         <UiActionIcon name="systems" />
       </button>
       <div style="flex:1" />
-      <div class="tkk-sidebar-btn" title="Авторизация" @click="toggleOverlay('auth')">
+      <button type="button" class="tkk-sidebar-btn ds-control" title="Авторизация" aria-label="Авторизация" :aria-expanded="state.overlay === 'auth'" @click="toggleOverlay('auth')">
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8.5" r="3.6"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>
-      </div>
+      </button>
     </div>
 
     <UiMobileNav :current="mobileNavCurrent" @select="selectMobileNav" />
@@ -1403,7 +1436,7 @@ if (initialClass) await loadClassData()
     <LazyLoreUzlyPage v-if="vm.showLoreUzly" :theme="vm.th" @up="closeLoreHistory" />
     <SectionCards v-if="vm.showCards" :vm="vm" @up="goUp" @add-bookmark="addBookmark" v-model:query="state.cardQuery" />
 
-    <HubOverlays :vm="vm" :state="state" @close="state.overlay = null" @stop="stopClick" />
+    <HubOverlays :vm="vm" :state="state" :pilot="pilot" @close="closeOverlay" @stop="stopClick" />
   </div>
 </template>
 

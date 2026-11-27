@@ -11,12 +11,13 @@ export default defineNuxtConfig({
       }
     }
   },
-  app: { head: { link: [{ rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@300;400;500;600&display=swap' }] } },
   compatibilityDate: '2025-07-15',
   sourcemap: { server: false, client: false },
   // Vite already removes unused SSR code; avoid a second pass over large reference datasets.
   nitro: { rollupConfig: { treeshake: false } },
   devtools: { enabled: true },
+  // The Lore pilot serves declared local faces. Legacy pages keep their own font stylesheet.
+  ui: { fonts: false },
   modules: [
     '@nuxt/content',
     '@nuxt/ui',
