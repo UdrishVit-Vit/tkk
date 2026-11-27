@@ -1,0 +1,86 @@
+/* Graphic Identity uses the 07.2 roles and the original Lore sign silhouettes. */
+@media screen and (forced-colors: none) {
+  html[data-theme][data-design="fractal-weave"] {
+    --fw-field-light: rgba(var(--theme-accent-rgb), .07);
+    --fw-field-thread: rgba(var(--theme-thread-rgb), .035);
+    --fw-edge-ink: rgba(var(--theme-thread-rgb), .3);
+    --fw-sign-opacity: .12;
+    --fw-material:
+      radial-gradient(ellipse at 45% 17%, var(--fw-field-light), transparent 62%),
+      repeating-linear-gradient(0deg, var(--fw-field-thread) 0 1px, transparent 1px 5px),
+      repeating-linear-gradient(90deg, var(--fw-field-thread) 0 1px, transparent 1px 7px);
+
+    &[data-theme="shamas"] {
+      --fw-field-light: rgba(var(--theme-accent-rgb), .06);
+      --fw-field-thread: rgba(var(--theme-thread-rgb), .024);
+      --fw-sign-opacity: .064;
+      --fw-material:
+        radial-gradient(ellipse at 78% 2%, rgba(var(--theme-surface-rgb), .78), transparent 64%),
+        radial-gradient(ellipse at 2% 85%, var(--fw-field-light), transparent 60%),
+        repeating-linear-gradient(7deg, var(--fw-field-thread) 0 1px, transparent 1px 6px);
+    }
+
+    &[data-theme="manu"] {
+      --fw-field-light: rgba(var(--theme-thread-rgb), .045);
+      --fw-field-thread: rgba(var(--theme-thread-rgb), .025);
+      --fw-sign-opacity: .074;
+      --fw-material:
+        linear-gradient(120deg, rgba(var(--theme-surface-rgb), .54), transparent 48%),
+        linear-gradient(114deg, transparent 21%, var(--fw-field-light) 30%, transparent 40% 66%, var(--fw-field-light) 75%, transparent 83%),
+        linear-gradient(153deg, transparent 37%, var(--fw-field-thread) 50%, transparent 64%);
+    }
+
+    &[data-theme="madness"] {
+      --fw-field-light: rgba(var(--theme-accent-rgb), .1);
+      --fw-field-thread: rgba(var(--theme-thread-rgb), .04);
+      --fw-sign-opacity: .16;
+      --fw-material:
+        radial-gradient(ellipse at 72% 12%, var(--fw-field-light), transparent 58%),
+        radial-gradient(ellipse at 14% 91%, rgba(var(--theme-surface-rgb), .66), transparent 58%),
+        repeating-linear-gradient(132deg, var(--fw-field-thread) 0 1px, transparent 1px 11px);
+    }
+
+    /* The hub sets its canvas inline and the glossary sets it with !important. */
+    & .tkk.is-lore-map, & .lore-glossary {
+      background-image: var(--fw-material) !important;
+    }
+
+    & .lore-history .lore-viewport, & .shards-page .lore-thread-scroll {
+      background-image: var(--fw-material);
+    }
+
+    & :is(.lore-history__texture, .glossary-texture) { background: none; opacity: 1; }
+
+    & .tkk-lore-carpet-bg { --fw-sign: url('/assets/knot-lore.png'); }
+    & .lore-history__texture { --fw-sign: url('/assets/nodes/historia.webp'); }
+    & .glossary-texture { --fw-sign: url('/assets/nodes/glossary-lore.webp'); }
+    & .shards-page .lore-thread-intro { --fw-sign: url('/assets/nodes/shards-lore.svg'); }
+
+    & :is(.tkk-lore-carpet-bg, .lore-history__texture, .glossary-texture, .shards-page .lore-thread-intro)::after {
+      content: "";
+      position: absolute;
+      inset-block-start: clamp(28px, 8vw, 112px);
+      inset-inline-end: clamp(16px, 6vw, 96px);
+      width: clamp(64px, 16vw, 224px);
+      aspect-ratio: 1;
+      background: var(--theme-thread);
+      mask: var(--fw-sign) center / contain no-repeat;
+      opacity: var(--fw-sign-opacity);
+      pointer-events: none;
+    }
+
+    & .shards-page .lore-thread-intro::after { z-index: -1; }
+
+    & .tkk-ornate-frame { border-color: var(--fw-edge-ink); }
+    & .tkk-ornate-frame-inner { border-color: rgba(var(--theme-thread-rgb), .14); }
+
+    @media (max-width: 760px) {
+      & :is(.tkk-lore-carpet-bg, .lore-history__texture, .glossary-texture, .shards-page .lore-thread-intro)::after {
+        inset-block-start: 16px;
+        inset-inline-end: 12px;
+        width: 72px;
+        opacity: calc(var(--fw-sign-opacity) * .7);
+      }
+    }
+  }
+}

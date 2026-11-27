@@ -3,6 +3,7 @@
 @import "./design-system.css";
 @import "./fractal-fonts.css";
 @import "./fractal-weave.css";
+@import "./fractal-identity.css";
 
 * { box-sizing: border-box; }
 html {
