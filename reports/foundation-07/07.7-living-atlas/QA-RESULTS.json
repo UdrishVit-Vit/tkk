@@ -1,0 +1,2039 @@
+{
+  "browser": "Chrome/158.0.8127.37",
+  "origin": "http://127.0.0.1:3100",
+  "matrix": [
+    {
+      "theme": "void",
+      "width": 390,
+      "height": 844,
+      "file": "atlas-void-390.png",
+      "status": "PASS",
+      "data": {
+        "width": 390,
+        "overflow": 0,
+        "theme": "void",
+        "title": "Осколки",
+        "era": "Время Ветров",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Шамас",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 349,
+        "mapWidth": 349,
+        "mapHeight": 486,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "void",
+      "width": 768,
+      "height": 1024,
+      "file": "atlas-void-768.png",
+      "status": "PASS",
+      "data": {
+        "width": 768,
+        "overflow": 0,
+        "theme": "void",
+        "title": "Осколки",
+        "era": "Время Ветров",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Шамас",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 372.96875,
+        "mapWidth": 373,
+        "mapHeight": 666,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "void",
+      "width": 1440,
+      "height": 900,
+      "file": "atlas-void-1440.png",
+      "status": "PASS",
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "void",
+        "title": "Осколки",
+        "era": "Время Ветров",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Шамас",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "void",
+      "width": 1920,
+      "height": 1080,
+      "file": "atlas-void-1920.png",
+      "status": "PASS",
+      "data": {
+        "width": 1920,
+        "overflow": 0,
+        "theme": "void",
+        "title": "Осколки",
+        "era": "Время Ветров",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Шамас",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 1128,
+        "mapWidth": 1128,
+        "mapHeight": 702,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "shamas",
+      "width": 390,
+      "height": 844,
+      "file": "atlas-shamas-390.png",
+      "status": "PASS",
+      "data": {
+        "width": 390,
+        "overflow": 0,
+        "theme": "shamas",
+        "title": "Осколки",
+        "era": "Время Ветров",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Шамас",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 349,
+        "mapWidth": 349,
+        "mapHeight": 486,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "shamas",
+      "width": 768,
+      "height": 1024,
+      "file": "atlas-shamas-768.png",
+      "status": "PASS",
+      "data": {
+        "width": 768,
+        "overflow": 0,
+        "theme": "shamas",
+        "title": "Осколки",
+        "era": "Время Ветров",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Шамас",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 372.96875,
+        "mapWidth": 373,
+        "mapHeight": 666,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "shamas",
+      "width": 1440,
+      "height": 900,
+      "file": "atlas-shamas-1440.png",
+      "status": "PASS",
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "shamas",
+        "title": "Осколки",
+        "era": "Время Ветров",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Шамас",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "shamas",
+      "width": 1920,
+      "height": 1080,
+      "file": "atlas-shamas-1920.png",
+      "status": "PASS",
+      "data": {
+        "width": 1920,
+        "overflow": 0,
+        "theme": "shamas",
+        "title": "Осколки",
+        "era": "Время Ветров",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Шамас",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 1128,
+        "mapWidth": 1128,
+        "mapHeight": 702,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "manu",
+      "width": 390,
+      "height": 844,
+      "file": "atlas-manu-390.png",
+      "status": "PASS",
+      "data": {
+        "width": 390,
+        "overflow": 0,
+        "theme": "manu",
+        "title": "Осколки",
+        "era": "Время Ветров",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Шамас",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 349,
+        "mapWidth": 349,
+        "mapHeight": 486,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "manu",
+      "width": 768,
+      "height": 1024,
+      "file": "atlas-manu-768.png",
+      "status": "PASS",
+      "data": {
+        "width": 768,
+        "overflow": 0,
+        "theme": "manu",
+        "title": "Осколки",
+        "era": "Время Ветров",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Шамас",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 372.96875,
+        "mapWidth": 373,
+        "mapHeight": 666,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "manu",
+      "width": 1440,
+      "height": 900,
+      "file": "atlas-manu-1440.png",
+      "status": "PASS",
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "manu",
+        "title": "Осколки",
+        "era": "Время Ветров",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Шамас",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "manu",
+      "width": 1920,
+      "height": 1080,
+      "file": "atlas-manu-1920.png",
+      "status": "PASS",
+      "data": {
+        "width": 1920,
+        "overflow": 0,
+        "theme": "manu",
+        "title": "Осколки",
+        "era": "Время Ветров",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Шамас",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 1128,
+        "mapWidth": 1128,
+        "mapHeight": 702,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "madness",
+      "width": 390,
+      "height": 844,
+      "file": "atlas-madness-390.png",
+      "status": "PASS",
+      "data": {
+        "width": 390,
+        "overflow": 0,
+        "theme": "madness",
+        "title": "Осколки",
+        "era": "Время Ветров",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Шамас",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 349,
+        "mapWidth": 349,
+        "mapHeight": 486,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "madness",
+      "width": 768,
+      "height": 1024,
+      "file": "atlas-madness-768.png",
+      "status": "PASS",
+      "data": {
+        "width": 768,
+        "overflow": 0,
+        "theme": "madness",
+        "title": "Осколки",
+        "era": "Время Ветров",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Шамас",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 372.96875,
+        "mapWidth": 373,
+        "mapHeight": 666,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "madness",
+      "width": 1440,
+      "height": 900,
+      "file": "atlas-madness-1440.png",
+      "status": "PASS",
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "madness",
+        "title": "Осколки",
+        "era": "Время Ветров",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Шамас",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "madness",
+      "width": 1920,
+      "height": 1080,
+      "file": "atlas-madness-1920.png",
+      "status": "PASS",
+      "data": {
+        "width": 1920,
+        "overflow": 0,
+        "theme": "madness",
+        "title": "Осколки",
+        "era": "Время Ветров",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Шамас",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 1128,
+        "mapWidth": 1128,
+        "mapHeight": 702,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "eras": [
+    {
+      "theme": "void",
+      "id": "zhertva-purusha",
+      "file": "era-zhertva-purusha-void.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "void",
+        "title": "Осколки",
+        "era": "Жертва Пуруша",
+        "objects": [
+          "Искра",
+          "Ноа",
+          "Шамас",
+          "Дайя",
+          "Эри",
+          "Царство Чоку",
+          "Ману",
+          "Азрак",
+          "Ула"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "void",
+      "id": "epoha-rassveta",
+      "file": "era-epoha-rassveta-void.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "void",
+        "title": "Осколки",
+        "era": "Эпоха Рассвета",
+        "objects": [
+          "Искра",
+          "Ноа",
+          "Святилище",
+          "Шамас",
+          "Дайя",
+          "Эри",
+          "Дальние Чертоги",
+          "Царство Чоку",
+          "Ману",
+          "Азрак",
+          "Ула"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "void",
+      "id": "epoha-pererozhdeniya",
+      "file": "era-epoha-pererozhdeniya-void.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "void",
+        "title": "Осколки",
+        "era": "Эпоха Перерождения",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Эноа",
+          "Шамас",
+          "Дайя",
+          "Эри",
+          "Дальние Чертоги",
+          "Царство Чоку",
+          "Ману",
+          "Азрак",
+          "Ула"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "void",
+      "id": "epoha-sveta",
+      "file": "era-epoha-sveta-void.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "void",
+        "title": "Осколки",
+        "era": "Эпоха Света",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Эноа",
+          "Шамас",
+          "Ману",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри",
+          "Азрак",
+          "Ула"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "void",
+      "id": "epoha-lyudey",
+      "file": "era-epoha-lyudey-void.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "void",
+        "title": "Осколки",
+        "era": "Эпоха Людей",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Азрак",
+          "Шамас",
+          "Ула",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "void",
+      "id": "epoha-vosstanovleniya",
+      "file": "era-epoha-vosstanovleniya-void.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "void",
+        "title": "Осколки",
+        "era": "Эпоха Восстановления",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Шамас",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "void",
+      "id": "vremya-vetrov",
+      "file": "era-vremya-vetrov-void.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "void",
+        "title": "Осколки",
+        "era": "Время Ветров",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Шамас",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "shamas",
+      "id": "zhertva-purusha",
+      "file": "era-zhertva-purusha-shamas.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "shamas",
+        "title": "Осколки",
+        "era": "Жертва Пуруша",
+        "objects": [
+          "Искра",
+          "Ноа",
+          "Шамас",
+          "Дайя",
+          "Эри",
+          "Царство Чоку",
+          "Ману",
+          "Азрак",
+          "Ула"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "shamas",
+      "id": "epoha-rassveta",
+      "file": "era-epoha-rassveta-shamas.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "shamas",
+        "title": "Осколки",
+        "era": "Эпоха Рассвета",
+        "objects": [
+          "Искра",
+          "Ноа",
+          "Святилище",
+          "Шамас",
+          "Дайя",
+          "Эри",
+          "Дальние Чертоги",
+          "Царство Чоку",
+          "Ману",
+          "Азрак",
+          "Ула"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "shamas",
+      "id": "epoha-pererozhdeniya",
+      "file": "era-epoha-pererozhdeniya-shamas.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "shamas",
+        "title": "Осколки",
+        "era": "Эпоха Перерождения",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Эноа",
+          "Шамас",
+          "Дайя",
+          "Эри",
+          "Дальние Чертоги",
+          "Царство Чоку",
+          "Ману",
+          "Азрак",
+          "Ула"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "shamas",
+      "id": "epoha-sveta",
+      "file": "era-epoha-sveta-shamas.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "shamas",
+        "title": "Осколки",
+        "era": "Эпоха Света",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Эноа",
+          "Шамас",
+          "Ману",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри",
+          "Азрак",
+          "Ула"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "shamas",
+      "id": "epoha-lyudey",
+      "file": "era-epoha-lyudey-shamas.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "shamas",
+        "title": "Осколки",
+        "era": "Эпоха Людей",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Азрак",
+          "Шамас",
+          "Ула",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "shamas",
+      "id": "epoha-vosstanovleniya",
+      "file": "era-epoha-vosstanovleniya-shamas.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "shamas",
+        "title": "Осколки",
+        "era": "Эпоха Восстановления",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Шамас",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "shamas",
+      "id": "vremya-vetrov",
+      "file": "era-vremya-vetrov-shamas.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "shamas",
+        "title": "Осколки",
+        "era": "Время Ветров",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Шамас",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "manu",
+      "id": "zhertva-purusha",
+      "file": "era-zhertva-purusha-manu.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "manu",
+        "title": "Осколки",
+        "era": "Жертва Пуруша",
+        "objects": [
+          "Искра",
+          "Ноа",
+          "Шамас",
+          "Дайя",
+          "Эри",
+          "Царство Чоку",
+          "Ману",
+          "Азрак",
+          "Ула"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "manu",
+      "id": "epoha-rassveta",
+      "file": "era-epoha-rassveta-manu.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "manu",
+        "title": "Осколки",
+        "era": "Эпоха Рассвета",
+        "objects": [
+          "Искра",
+          "Ноа",
+          "Святилище",
+          "Шамас",
+          "Дайя",
+          "Эри",
+          "Дальние Чертоги",
+          "Царство Чоку",
+          "Ману",
+          "Азрак",
+          "Ула"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "manu",
+      "id": "epoha-pererozhdeniya",
+      "file": "era-epoha-pererozhdeniya-manu.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "manu",
+        "title": "Осколки",
+        "era": "Эпоха Перерождения",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Эноа",
+          "Шамас",
+          "Дайя",
+          "Эри",
+          "Дальние Чертоги",
+          "Царство Чоку",
+          "Ману",
+          "Азрак",
+          "Ула"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "manu",
+      "id": "epoha-sveta",
+      "file": "era-epoha-sveta-manu.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "manu",
+        "title": "Осколки",
+        "era": "Эпоха Света",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Эноа",
+          "Шамас",
+          "Ману",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри",
+          "Азрак",
+          "Ула"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "manu",
+      "id": "epoha-lyudey",
+      "file": "era-epoha-lyudey-manu.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "manu",
+        "title": "Осколки",
+        "era": "Эпоха Людей",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Азрак",
+          "Шамас",
+          "Ула",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "manu",
+      "id": "epoha-vosstanovleniya",
+      "file": "era-epoha-vosstanovleniya-manu.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "manu",
+        "title": "Осколки",
+        "era": "Эпоха Восстановления",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Шамас",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "manu",
+      "id": "vremya-vetrov",
+      "file": "era-vremya-vetrov-manu.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "manu",
+        "title": "Осколки",
+        "era": "Время Ветров",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Шамас",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "madness",
+      "id": "zhertva-purusha",
+      "file": "era-zhertva-purusha-madness.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "madness",
+        "title": "Осколки",
+        "era": "Жертва Пуруша",
+        "objects": [
+          "Искра",
+          "Ноа",
+          "Шамас",
+          "Дайя",
+          "Эри",
+          "Царство Чоку",
+          "Ману",
+          "Азрак",
+          "Ула"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "madness",
+      "id": "epoha-rassveta",
+      "file": "era-epoha-rassveta-madness.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "madness",
+        "title": "Осколки",
+        "era": "Эпоха Рассвета",
+        "objects": [
+          "Искра",
+          "Ноа",
+          "Святилище",
+          "Шамас",
+          "Дайя",
+          "Эри",
+          "Дальние Чертоги",
+          "Царство Чоку",
+          "Ману",
+          "Азрак",
+          "Ула"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "madness",
+      "id": "epoha-pererozhdeniya",
+      "file": "era-epoha-pererozhdeniya-madness.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "madness",
+        "title": "Осколки",
+        "era": "Эпоха Перерождения",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Эноа",
+          "Шамас",
+          "Дайя",
+          "Эри",
+          "Дальние Чертоги",
+          "Царство Чоку",
+          "Ману",
+          "Азрак",
+          "Ула"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "madness",
+      "id": "epoha-sveta",
+      "file": "era-epoha-sveta-madness.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "madness",
+        "title": "Осколки",
+        "era": "Эпоха Света",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Эноа",
+          "Шамас",
+          "Ману",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри",
+          "Азрак",
+          "Ула"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "madness",
+      "id": "epoha-lyudey",
+      "file": "era-epoha-lyudey-madness.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "madness",
+        "title": "Осколки",
+        "era": "Эпоха Людей",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Азрак",
+          "Шамас",
+          "Ула",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "madness",
+      "id": "epoha-vosstanovleniya",
+      "file": "era-epoha-vosstanovleniya-madness.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "madness",
+        "title": "Осколки",
+        "era": "Эпоха Восстановления",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Шамас",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "theme": "madness",
+      "id": "vremya-vetrov",
+      "file": "era-vremya-vetrov-madness.png",
+      "status": "PASS",
+      "sameGeometryAcrossThemes": true,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "theme": "madness",
+        "title": "Осколки",
+        "era": "Время Ветров",
+        "objects": [
+          "Искра",
+          "Тингир",
+          "Ноа",
+          "Лабиринт",
+          "Шамас",
+          "Ману",
+          "Даскар",
+          "Осколок Иш’Кашим",
+          "Азар",
+          "Вар’Элор",
+          "Дальние Чертоги",
+          "Карманы мира духов",
+          "Царство Чоку",
+          "Эри"
+        ],
+        "controls": 925,
+        "mapWidth": 925,
+        "mapHeight": 585,
+        "duplicateIds": [],
+        "missing": []
+      },
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "Desktop map controls, keyboard panning and Escape",
+      "status": "PASS",
+      "data": {
+        "file": "state-manu-zoom.png",
+        "keyboardPan": true,
+        "center": true,
+        "scaleReset": true
+      }
+    },
+    {
+      "name": "Mobile dossier, Escape focus restoration and touch",
+      "status": "PASS",
+      "data": {
+        "file": "state-manu-mobile-dossier.png",
+        "touch": true,
+        "focusRestored": true
+      }
+    },
+    {
+      "name": "Focus, reduced-motion, forced colors and print",
+      "status": "PASS",
+      "data": {
+        "files": [
+          "state-manu-focus.png",
+          "state-manu-reduced.png",
+          "state-manu-forced.png",
+          "state-manu-print.png"
+        ]
+      }
+    },
+    {
+      "name": "Temporal context, Back/Forward, atlas and glossary links",
+      "status": "PASS",
+      "data": {
+        "file": "state-manu-dossier.png",
+        "legacyAlias": true,
+        "retainedNode": true,
+        "historyRoundTrip": true,
+        "glossary": true
+      }
+    },
+    {
+      "name": "Four effective celestial materials and distinct thread rhythms",
+      "status": "PASS",
+      "data": [
+        {
+          "theme": "void",
+          "speed": "12s",
+          "material": "radial-gradient(at 50% 48%, rgba(214, 170, 96, 0.07), rgba(0, 0, 0, 0) 68%), radial-gradient(at 45% 17%, rgba(214, 170, 96, 0.07), rgba(0, 0, 0, 0) 62%), repeating-linear-gradient(0deg, rgba(117, 128, 151, 0.035) 0px, rgba(117, 128, 151, 0.035) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 5px), repeating-linear-gradient(90deg, rgba(117, 128, 151, 0.035) 0px, rgba(117, 128, 151, 0.035) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 7px)"
+        },
+        {
+          "theme": "shamas",
+          "speed": "8s",
+          "material": "radial-gradient(at 72% 15%, rgba(153, 80, 31, 0.06), rgba(0, 0, 0, 0) 68%), radial-gradient(at 78% 2%, rgba(255, 246, 226, 0.78), rgba(0, 0, 0, 0) 64%), radial-gradient(at 2% 85%, rgba(153, 80, 31, 0.06), rgba(0, 0, 0, 0) 60%), repeating-linear-gradient(7deg, rgba(166, 91, 37, 0.024) 0px, rgba(166, 91, 37, 0.024) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 6px)"
+        },
+        {
+          "theme": "manu",
+          "speed": "17s",
+          "material": "radial-gradient(at 25% 43%, rgba(96, 125, 154, 0.043), rgba(0, 0, 0, 0) 68%), linear-gradient(120deg, rgba(255, 255, 255, 0.54), rgba(0, 0, 0, 0) 48%), linear-gradient(114deg, rgba(0, 0, 0, 0) 21%, rgba(96, 125, 154, 0.043) 30%, rgba(0, 0, 0, 0) 40%, rgba(0, 0, 0, 0) 66%, rgba(96, 125, 154, 0.043) 75%, rgba(0, 0, 0, 0) 83%), linear-gradient(153deg, rgba(0, 0, 0, 0) 37%, rgba(96, 125, 154, 0.024) 50%, rgba(0, 0, 0, 0) 64%)"
+        },
+        {
+          "theme": "madness",
+          "speed": "11s",
+          "material": "radial-gradient(at 64% 62%, rgba(184, 154, 244, 0.1), rgba(0, 0, 0, 0) 68%), radial-gradient(at 72% 12%, rgba(184, 154, 244, 0.1), rgba(0, 0, 0, 0) 58%), radial-gradient(at 14% 91%, rgba(37, 30, 59, 0.66), rgba(0, 0, 0, 0) 58%), repeating-linear-gradient(132deg, rgba(155, 124, 214, 0.04) 0px, rgba(155, 124, 214, 0.04) 1px, rgba(0, 0, 0, 0) 1px, rgba(0, 0, 0, 0) 11px)"
+        }
+      ]
+    },
+    {
+      "name": "Pinch zoom and viewport resize preserve selected node",
+      "status": "PASS",
+      "data": {
+        "mobile": "211%",
+        "after": {
+          "zoom": "211%",
+          "node": "noa",
+          "overflow": 0
+        }
+      }
+    },
+    {
+      "name": "Theme selection and keyboard travel retain active research context",
+      "status": "PASS",
+      "data": {
+        "persistedTheme": true,
+        "retainedNode": true,
+        "keyboardEra": "epoha-rassveta"
+      }
+    }
+  ],
+  "ssr": [
+    {
+      "theme": "void",
+      "http": 200,
+      "status": "PASS"
+    },
+    {
+      "theme": "shamas",
+      "http": 200,
+      "status": "PASS"
+    },
+    {
+      "theme": "manu",
+      "http": 200,
+      "status": "PASS"
+    },
+    {
+      "theme": "madness",
+      "http": 200,
+      "status": "PASS"
+    }
+  ],
+  "smoke": [
+    {
+      "route": "/lore",
+      "http": 200,
+      "status": "PASS"
+    },
+    {
+      "route": "/lore/history",
+      "http": 200,
+      "status": "PASS"
+    },
+    {
+      "route": "/lore/glossary",
+      "http": 200,
+      "status": "PASS"
+    },
+    {
+      "route": "/lore/shards",
+      "http": 200,
+      "status": "PASS"
+    },
+    {
+      "route": "/lore/pantheon",
+      "http": 200,
+      "status": "PASS"
+    },
+    {
+      "route": "/lore/pantheon/sadhiyary",
+      "http": 200,
+      "status": "PASS"
+    },
+    {
+      "route": "/dnd5e",
+      "http": 200,
+      "status": "PASS"
+    },
+    {
+      "route": "/dnd55e",
+      "http": 200,
+      "status": "PASS"
+    },
+    {
+      "route": "/pf2e",
+      "http": 200,
+      "status": "PASS"
+    }
+  ],
+  "contrast": [
+    {
+      "theme": "void",
+      "foreground": "text",
+      "background": "surface",
+      "ratio": 14.38,
+      "minimum": 4.5,
+      "status": "PASS"
+    },
+    {
+      "theme": "void",
+      "foreground": "accentStrong",
+      "background": "interactive",
+      "ratio": 12.42,
+      "minimum": 4.5,
+      "status": "PASS"
+    },
+    {
+      "theme": "void",
+      "foreground": "focus",
+      "background": "surface",
+      "ratio": 11.95,
+      "minimum": 3,
+      "status": "PASS"
+    },
+    {
+      "theme": "void",
+      "foreground": "borderStrong",
+      "background": "surface",
+      "ratio": 5.08,
+      "minimum": 3,
+      "status": "PASS"
+    },
+    {
+      "theme": "shamas",
+      "foreground": "text",
+      "background": "surface",
+      "ratio": 12.37,
+      "minimum": 4.5,
+      "status": "PASS"
+    },
+    {
+      "theme": "shamas",
+      "foreground": "accentStrong",
+      "background": "interactive",
+      "ratio": 6.67,
+      "minimum": 4.5,
+      "status": "PASS"
+    },
+    {
+      "theme": "shamas",
+      "foreground": "focus",
+      "background": "surface",
+      "ratio": 8.2,
+      "minimum": 3,
+      "status": "PASS"
+    },
+    {
+      "theme": "shamas",
+      "foreground": "borderStrong",
+      "background": "surface",
+      "ratio": 4.91,
+      "minimum": 3,
+      "status": "PASS"
+    },
+    {
+      "theme": "manu",
+      "foreground": "text",
+      "background": "surface",
+      "ratio": 12.25,
+      "minimum": 4.5,
+      "status": "PASS"
+    },
+    {
+      "theme": "manu",
+      "foreground": "accentStrong",
+      "background": "interactive",
+      "ratio": 9.32,
+      "minimum": 4.5,
+      "status": "PASS"
+    },
+    {
+      "theme": "manu",
+      "foreground": "focus",
+      "background": "surface",
+      "ratio": 7.48,
+      "minimum": 3,
+      "status": "PASS"
+    },
+    {
+      "theme": "manu",
+      "foreground": "borderStrong",
+      "background": "surface",
+      "ratio": 4.16,
+      "minimum": 3,
+      "status": "PASS"
+    },
+    {
+      "theme": "madness",
+      "foreground": "text",
+      "background": "surface",
+      "ratio": 13.49,
+      "minimum": 4.5,
+      "status": "PASS"
+    },
+    {
+      "theme": "madness",
+      "foreground": "accentStrong",
+      "background": "interactive",
+      "ratio": 8.94,
+      "minimum": 4.5,
+      "status": "PASS"
+    },
+    {
+      "theme": "madness",
+      "foreground": "focus",
+      "background": "surface",
+      "ratio": 10.21,
+      "minimum": 3,
+      "status": "PASS"
+    },
+    {
+      "theme": "madness",
+      "foreground": "borderStrong",
+      "background": "surface",
+      "ratio": 4.87,
+      "minimum": 3,
+      "status": "PASS"
+    }
+  ],
+  "production": {
+    "build": "PASS",
+    "ssr": [
+      {
+        "theme": "void",
+        "http": 200,
+        "status": "PASS"
+      },
+      {
+        "theme": "shamas",
+        "http": 200,
+        "status": "PASS"
+      },
+      {
+        "theme": "manu",
+        "http": 200,
+        "status": "PASS"
+      },
+      {
+        "theme": "madness",
+        "http": 200,
+        "status": "PASS"
+      }
+    ],
+    "hydration": [
+      {
+        "theme": "void",
+        "http": 200,
+        "status": "PASS",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "theme": "shamas",
+        "http": 200,
+        "status": "PASS",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "theme": "manu",
+        "http": 200,
+        "status": "PASS",
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "theme": "madness",
+        "http": 200,
+        "status": "PASS",
+        "errors": [],
+        "warnings": []
+      }
+    ]
+  },
+  "recordings": [
+    {
+      "theme": "void",
+      "file": "atlas-void.webm",
+      "frames": 48,
+      "status": "PASS",
+      "encoding": "Chromium MediaRecorder",
+      "duration": 3.2
+    },
+    {
+      "theme": "shamas",
+      "file": "atlas-shamas.webm",
+      "frames": 45,
+      "status": "PASS",
+      "encoding": "Chromium MediaRecorder",
+      "duration": 3
+    },
+    {
+      "theme": "manu",
+      "file": "atlas-manu.webm",
+      "frames": 31,
+      "status": "PASS",
+      "encoding": "Chromium MediaRecorder",
+      "duration": 2.066666666666667
+    },
+    {
+      "theme": "madness",
+      "file": "atlas-madness.webm",
+      "frames": 35,
+      "status": "PASS",
+      "encoding": "Chromium MediaRecorder",
+      "duration": 2.3333333333333335
+    }
+  ],
+  "other": [
+    {
+      "name": "Unit contracts and focused Lore regression",
+      "status": "PASS",
+      "details": "20 tests, including 3 atlas contracts."
+    },
+    {
+      "name": "Canonical model, descriptions and routes",
+      "status": "PASS"
+    },
+    {
+      "name": "Original named graphics and rendered map geometry",
+      "status": "PASS"
+    },
+    {
+      "name": "Production build",
+      "status": "PASS"
+    },
+    {
+      "name": "Physical touch devices",
+      "status": "NOT_RUN",
+      "details": "Chromium provided mobile touch emulation."
+    },
+    {
+      "name": "Native OS print",
+      "status": "NOT_RUN",
+      "details": "Chromium print-media styles were tested."
+    },
+    {
+      "name": "Memory leak profiling and GPU paint attribution",
+      "status": "NOT_RUN",
+      "details": "Heap snapshots and frame intervals do not establish either."
+    },
+    {
+      "name": "Background Canvas baseline",
+      "status": "PASS",
+      "details": "Original engine unchanged. 07.8 verified suspension, resume, and detachment in four SPA transitions."
+    },
+    {
+      "name": "Historical D&D unit data integrity",
+      "status": "NOT_RUN",
+      "details": "In 07.8, baraskus-foot snapshot and the edition audit returned FAIL. Current phase reran D&D HTTP smoke checks."
+    },
+    {
+      "name": "Exact animation freeze off-screen SVG",
+      "status": "NOT_RUN",
+      "details": "No new Atlas JS frame loop was introduced. Background Canvas has its own 07.8 test."
+    }
+  ],
+  "totals": {
+    "PASS": 97,
+    "FAIL": 0,
+    "BLOCKED": 0,
+    "NOT_RUN": 5,
+    "NOT_APPLICABLE": 0
+  }
+}

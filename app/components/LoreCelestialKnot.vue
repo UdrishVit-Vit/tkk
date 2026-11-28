@@ -54,15 +54,15 @@ const weave = ['M-18-6H6V18H18V6H-6V-18H-18Z', 'M-6-18H18V-6H-18V18H6V-18Z']
   <g class="celestial-knot" fill="none" stroke-linejoin="round" stroke-linecap="round">
     <g v-if="id === 'labyrinth'" class="labyrinth-boundary" stroke="currentColor">
       <path d="M0-38 38 0 0 38-38 0Z M0-42 42 0 0 42-42 0Z" stroke-width="1.1"/>
-      <path v-for="angle in [0,90,180,270]" :key="angle" :transform="`rotate(${angle})`" d="M0-42 8-34 5-31 13-23 16-26 24-18 21-15 29-7 32-10 42 0" stroke-width="1.6"/>
+      <path v-for="angle in [0,90,180,270]" :key="angle" :transform.attr="`rotate(${angle})`" d="M0-42 8-34 5-31 13-23 16-26 24-18 21-15 29-7 32-10 42 0" stroke-width="1.6"/>
     </g>
     <g v-if="id === 'tingir'" class="tingir-boundary" stroke="currentColor">
       <path d="M0-41 41 0 0 41-41 0Z" stroke-width="1.2"/>
-      <path v-for="angle in [0,90,180,270]" :key="angle" :transform="`rotate(${angle})`" d="M0-41Q13-34 0-27Q-13-34 0-41 M0-37 5-32 0-27-5-32Z" stroke-width="2.5"/>
+      <path v-for="angle in [0,90,180,270]" :key="angle" :transform.attr="`rotate(${angle})`" d="M0-41Q13-34 0-27Q-13-34 0-41 M0-37 5-32 0-27-5-32Z" stroke-width="2.5"/>
     </g>
     <g v-if="['enoa','sanctuary'].includes(id)" class="world-boundary" stroke="currentColor">
       <path d="M0-38 38 0 0 38-38 0Z" stroke-width="1.8"/>
-      <g v-for="angle in [0,90,180,270]" :key="angle" :transform="`rotate(${angle})`">
+      <g v-for="angle in [0,90,180,270]" :key="angle" :transform.attr="`rotate(${angle})`">
         <path :d="worldBoundaryPattern" stroke="#08090f" stroke-width="3.4"/>
         <path :d="worldBoundaryPattern" stroke-width="1.25"/>
         <path :d="worldBoundaryPattern" stroke="#fff4d8" stroke-opacity=".4" stroke-width=".5"/>
@@ -70,14 +70,14 @@ const weave = ['M-18-6H6V18H18V6H-6V-18H-18Z', 'M-6-18H18V-6H-18V18H6V-18Z']
     </g>
     <g v-if="id === 'noa'" class="noa-boundary" stroke="currentColor">
       <path d="M0-38 38 0 0 38-38 0Z" stroke-width="1.2"/>
-      <path v-for="angle in [0,90,180,270]" :key="angle" :transform="`rotate(${angle})`" d="M0-42 6-31 12-30 18-19 24-18 30-7 36-6 42 0" stroke-width="1.9"/>
+      <path v-for="angle in [0,90,180,270]" :key="angle" :transform.attr="`rotate(${angle})`" d="M0-42 6-31 12-30 18-19 24-18 30-7 36-6 42 0" stroke-width="1.9"/>
     </g>
     <g v-for="(path,index) in (fittedKnot ? [] : loops)" :key="index">
       <path :d="path" stroke="#08090f" stroke-width="7.4"/>
       <path :d="path" stroke="currentColor" stroke-width="3.6"/>
       <path :d="path" stroke="#fff4d8" stroke-opacity=".45" stroke-width=".6"/>
     </g>
-    <g v-if="!fittedKnot" :transform="`rotate(45) scale(${coreScale})`">
+    <g v-if="!fittedKnot" :transform.attr="`rotate(45) scale(${coreScale})`">
       <g v-for="(path,index) in weave" :key="index">
         <path :d="path" stroke="#08090f" stroke-width="8.5"/>
         <path :d="path" stroke="currentColor" stroke-width="4.5"/>

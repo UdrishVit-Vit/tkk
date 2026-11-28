@@ -20,6 +20,8 @@ const futureCount = computed(() => SHARD_ERAS.length - eraIndex.value - 1)
 const mapZoom = ref(1)
 const expandedWorld = computed(() => mapZoom.value > 1)
 const drawing = ref(null)
+const dossierOpen = ref(false)
+const dossierToggle = ref(null)
 let touchOrigin = null
 let pinchOrigin = null
 let suppressClickUntil = 0
@@ -123,6 +125,37 @@ const selectedNode = computed(() => inspectionNodes.value.find(node=>node.id ===
 const selectedStory = computed(() => SHARD_NODE_STORIES[selectedNode.value?.id])
 const selectedReading = computed(() => shardEraReading(selectedNodeId.value, era.value))
 const selectedTimeline = computed(() => shardNodeTimeline(selectedNodeId.value))
+const selectedKind = computed(() => {
+  const node = selectedNode.value
+  if (!node) return ''
+  if (node.id in SHARD_CELESTIAL_BODIES) return SHARD_CELESTIAL_BODIES[node.id].sun ? 'Солнце' : 'Луна'
+  return node.kind
+})
+const relatedNodes = computed(() => {
+  const id = selectedNode.value?.id
+  const parents = {
+    ...era.value.bodyParents,
+    ...era.value.shardParents,
+    ...Object.fromEntries(worldNodes.value.filter(node => node.parentId).map(node => [node.id, node.parentId])),
+  }
+  return inspectionNodes.value.filter(node => node.id !== id && (parents[id] === node.id || parents[node.id] === id))
+})
+const chronicleLocation = computed(() => ({ path: '/lore/history', hash: '#' + era.value.history }))
+
+function closeDossier(event) {
+  if (!dossierOpen.value || !dossierToggle.value?.getClientRects().length) return
+  event.stopPropagation()
+  dossierOpen.value = false
+  dossierToggle.value.focus()
+}
+
+function panWithKeyboard(event) {
+  if (!expandedWorld.value || event.target !== drawing.value || event.ctrlKey || event.metaKey || event.altKey) return
+  const offset = { ArrowLeft: [-90, 0], ArrowRight: [90, 0], ArrowUp: [0, -90], ArrowDown: [0, 90] }[event.key]
+  if (!offset) return
+  event.preventDefault()
+  drawing.value.scrollBy(...offset)
+}
 const nodeUnavailable = computed(() => requestedNodeId.value && !inspectionNodes.value.some(node => node.id === requestedNodeId.value))
 const requestedTitle = computed(() => {
   for(const item of SHARD_ERAS) {
@@ -189,6 +222,7 @@ function timelineLink(id) {
 async function selectNode(node) {
   if(Date.now() < suppressClickUntil) return
   if(import.meta.client && !window.getSelection()?.isCollapsed) return
+  dossierOpen.value = true
   inspectedId.value = node.id
   animatedNodeId.value = node.id
   animationVersion.value++
@@ -217,6 +251,7 @@ function nodeLink(node) {
 }
 function isShard(node) { return era.value.split && ['daskar','var-elor','azar'].includes(node.id) }
 function selectWorldNode(node,event) {
+  if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
   event.preventDefault()
   selectNode(node)
 }
@@ -269,8 +304,8 @@ watch(() => era.value.split, split => emit('era-change', split), { immediate: tr
         <button type="button" aria-label="Показать всю схему" title="Вся схема" @click="resetMap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4V9M15 4H20V9M4 15V20H9M20 15V20H15M8 12H16M12 8V16"/></svg></button>
         <button type="button" aria-label="К центру Искры" title="К Искре" @click="centerSpark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3V7M12 17V21M3 12H7M17 12H21M12 6 18 12 12 18 6 12Z"/></svg></button>
       </div>
-      <div ref="drawing" class="epoch-drawing" @touchstart.passive="startSwipe" @touchmove="trackSwipe" @touchend.passive="endSwipe" @touchcancel="touchOrigin=null;pinchOrigin=null" :tabindex="expandedWorld ? 0 : -1" :aria-label="`Карта эпохи: ${era.title}`">
-      <svg class="epoch-sky" :class="{'epoch-sky--vertical':era.split,'epoch-sky--origin':isOrigin,'epoch-sky--stacked':era.verticalSky}" :viewBox="`-60 ${isOrigin ? 0 : -200} 1120 ${skyHeight+(isOrigin ? 0 : 200)}`" role="group" :aria-labelledby="`${uid}-title ${uid}-desc`">
+      <div ref="drawing" class="epoch-drawing" @touchstart.passive="startSwipe" @touchmove="trackSwipe" @touchend.passive="endSwipe" @touchcancel="touchOrigin=null;pinchOrigin=null" @keydown="panWithKeyboard" :tabindex="expandedWorld ? 0 : -1" :aria-label="`Карта эпохи: ${era.title}`">
+      <svg class="epoch-sky" :class="{'epoch-sky--vertical':era.split,'epoch-sky--origin':isOrigin,'epoch-sky--stacked':era.verticalSky}" :viewBox.attr="`-60 ${isOrigin ? 0 : -200} 1120 ${skyHeight+(isOrigin ? 0 : 200)}`" role="group" :aria-labelledby="`${uid}-title ${uid}-desc`">
         <title :id="`${uid}-title`">{{era.title}} — мандала узлов Эноа</title>
         <desc :id="`${uid}-desc`">{{eraStory}} {{hiddenSuns.length ? 'Азрак и Ула скрыты за Шамасом.' : ''}} {{hiddenMoons.length ? (era.hiddenMoons.includes('manu') ? 'Ману выглядывает из-за Эри.' : 'Эри скрыта за Ману.') : ''}} {{era.moons.includes('dayya') ? 'Над Искрой Дайя; выше неё оранжевая Эри; позади её ромба выглядывает Ману. Над лунами — три совмещённых солнца.' : ''}} {{hasCentralSpark ? `В центре Искра; за ней: ${[...centerLayers].reverse().map(layer=>layer.title).join(', ')}. Нити исходят из Искры.` : ''}} Связанные узлы: {{worldNodes.map(node=>node.title).join(', ')}}. Расположение условное.</desc>
         <g v-if="era.verticalSky" class="mandala-frame" fill="none" aria-hidden="true">
@@ -299,62 +334,110 @@ watch(() => era.value.split, split => emit('era-change', split), { immediate: tr
         </TransitionGroup>
         <g v-if="!hasCentralSpark && !era.centralNode" class="mandala-heart" transform="translate(500 320)" aria-hidden="true"><path d="M0-25 25 0 0 25-25 0Z M0-15 15 0 0 15-15 0Z"/><path d="M0-5 5 0 0 5-5 0Z" fill="#e0c291"/></g>
         <TransitionGroup name="celestial" tag="g" class="hidden-suns">
-          <g v-for="(sun,index) in hiddenSuns" :key="sun.id" :transform="`translate(${sun.x} ${sun.y})`" :style="{color:sun.color}" :aria-label="`${sun.title} скрыт за Шамасом`">
-            <g :transform="`scale(${sun.scale})`" class="hidden-sun__mark"><g :key="animationKey(sun.id)" :class="{'node-pulse':animatedNodeId === sun.id,'node-highlight':selectedNodeId === sun.id}"><path class="hidden-sun__surface" d="M0-44 44 0 0 44-44 0Z"/><LoreCelestialKnot :id="sun.id"/></g></g>
+          <g v-for="(sun,index) in hiddenSuns" :key="sun.id" :transform.attr="`translate(${sun.x} ${sun.y})`" :style="{color:sun.color}" :aria-label="`${sun.title} скрыт за Шамасом`">
+            <g :transform.attr="`scale(${sun.scale})`" class="hidden-sun__mark"><g :key="animationKey(sun.id)" :class="{'node-pulse':animatedNodeId === sun.id,'node-highlight':selectedNodeId === sun.id}"><path class="hidden-sun__surface" d="M0-44 44 0 0 44-44 0Z"/><LoreCelestialKnot :id="sun.id"/></g></g>
             <path class="hidden-sun__leader" :d="index ? 'M69 0H103' : 'M-94 0H-125'"/>
-            <text :x="index ? 115 : -137" y="6" :text-anchor="index ? 'start' : 'end'" class="node-label" role="button" tabindex="0" @click.stop="selectNode(sun)" @keydown.enter.prevent.stop="selectNode(sun)" @keydown.space.prevent.stop="selectNode(sun)">{{sun.title}}</text>
+            <text :x.attr="index ? 115 : -137" y="6" :text-anchor="index ? 'start' : 'end'" class="node-label" role="button" tabindex="0" @click.stop="selectNode(sun)" @keydown.enter.prevent.stop="selectNode(sun)" @keydown.space.prevent.stop="selectNode(sun)">{{sun.title}}</text>
           </g>
         </TransitionGroup>
 
         <TransitionGroup name="celestial" tag="g">
-          <a v-for="node in worldNodes" :key="node.id" :href="router.resolve(nodeLink(node)).href" :aria-label="`История узла ${node.title}`" :aria-current="selectedNodeId === node.id ? 'true' : undefined" :class="{'is-selectable':true,'is-selected':selectedNodeId === node.id,'distant-node':node.type === 'distant','has-layers':node.id === 'spark'}" @click="selectWorldNode(node,$event)" :transform="`translate(${node.x} ${node.y})`" :style="{color:node.color}" class="mandala-node">
+          <a v-for="node in worldNodes" :key="node.id" :href.attr="router.resolve(nodeLink(node)).href" :aria-label="`История узла ${node.title}`" :aria-current="selectedNodeId === node.id ? 'true' : undefined" :class="{'is-selectable':true,'is-selected':selectedNodeId === node.id,'distant-node':node.type === 'distant','has-layers':node.id === 'spark'}" @click="selectWorldNode(node,$event)" :transform.attr="`translate(${node.x} ${node.y})`" :style="{color:node.color}" class="mandala-node">
             <TransitionGroup v-if="node.id === (era.hiddenMoons?.includes('manu') ? 'eri' : 'manu') && hiddenMoons.length" name="celestial" tag="g" class="hidden-moons">
               <g v-for="moon in hiddenMoons" :key="moon.id" :style="{color:moon.color}" :aria-label="`${moon.title} ${moon.id === 'manu' ? 'скрыт' : 'скрыта'} за ${node.id === 'eri' ? 'Эри' : 'Ману'}`">
-                <g :transform="`scale(${moon.scale})`" class="hidden-moon__mark"><g :key="animationKey(moon.id)" :class="{'node-pulse':animatedNodeId === moon.id,'node-highlight':selectedNodeId === moon.id}"><path class="hidden-sun__surface" d="M0-44 44 0 0 44-44 0Z"/><LoreCelestialKnot :id="moon.id"/></g></g>
+                <g :transform.attr="`scale(${moon.scale})`" class="hidden-moon__mark"><g :key="animationKey(moon.id)" :class="{'node-pulse':animatedNodeId === moon.id,'node-highlight':selectedNodeId === moon.id}"><path class="hidden-sun__surface" d="M0-44 44 0 0 44-44 0Z"/><LoreCelestialKnot :id="moon.id"/></g></g>
                 <path class="hidden-sun__leader" d="M-68 0H-91"/>
                 <text x="-103" y="8" text-anchor="end" class="node-label" role="button" tabindex="0" @click.stop.prevent="selectNode(moon)" @keydown.enter.prevent.stop="selectNode(moon)" @keydown.space.prevent.stop="selectNode(moon)">{{moon.title}}</text>
               </g>
             </TransitionGroup>
             <TransitionGroup v-if="node.id === 'spark'" name="celestial" tag="g" class="origin-cradle">
               <g v-for="layer in centerLayers" :key="layer.id" :data-node-id="layer.id" :class="{'noa-layer':layer.id === 'noa','tingir-layer':layer.id === 'tingir','labyrinth-layer':layer.id === 'labyrinth','enoa-layer':layer.id === 'enoa','sanctuary-layer':layer.id === 'sanctuary','world-layer':['enoa','sanctuary'].includes(layer.id)}" :style="{color:layer.color,'--node-glow':layer.color}" :aria-label="`${layer.title} позади Искры`" @click.stop.prevent="selectNode(layer)">
-                <g :transform="`scale(${layer.scale})`"><LoreShardBoundary :id="layer.id" :color="layer.color" :active="selectedNodeId === layer.id" :pulse="animatedNodeId === layer.id ? animationVersion : 0"><path class="hidden-sun__surface" d="M0-44 44 0 0 44-44 0Z"/><LoreCelestialKnot :id="layer.id"/></LoreShardBoundary></g>
+                <g :transform.attr="`scale(${layer.scale})`"><LoreShardBoundary :id="layer.id" :color="layer.color" :active="selectedNodeId === layer.id" :pulse="animatedNodeId === layer.id ? animationVersion : 0"><path class="hidden-sun__surface" d="M0-44 44 0 0 44-44 0Z"/><LoreCelestialKnot :id="layer.id"/></LoreShardBoundary></g>
                 <path v-if="isOrigin" class="hidden-sun__leader" d="M-53-53-86-86H-95"/>
                 <path class="layer-label-leader" :d="layerLeader(layer)" aria-hidden="true"/>
-                <text :x="layer.labelX" :y="layer.labelY" :text-anchor="layer.anchor" class="node-label" :class="{'node-label--link':layer.id === 'noa'}" role="button" tabindex="0" @click.stop.prevent="selectNode(layer)" @keydown.enter.prevent.stop="selectNode(layer)" @keydown.space.prevent.stop="selectNode(layer)">{{layer.title}}</text>
+                <text :x.attr="layer.labelX" :y.attr="layer.labelY" :text-anchor="layer.anchor" class="node-label" :class="{'node-label--link':layer.id === 'noa'}" role="button" tabindex="0" @click.stop.prevent="selectNode(layer)" @keydown.enter.prevent.stop="selectNode(layer)" @keydown.space.prevent.stop="selectNode(layer)">{{layer.title}}</text>
               </g>
             </TransitionGroup>
-            <g :transform="`scale(${node.scale || 1})`"><LoreShardBoundary :id="node.id" :color="node.color" :active="selectedNodeId === node.id" :pulse="animatedNodeId === node.id ? animationVersion : 0"><path v-if="node.id !== 'spark'" class="mandala-node__halo" d="M0-58 58 0 0 58-58 0Z"/><path class="mandala-node__outer" d="M0-44 44 0 0 44-44 0Z"/><LoreCelestialKnot :id="node.id"/></LoreShardBoundary></g>
-            <text @click.stop.prevent="selectNode(node)" v-if="isOrigin && node.id === 'spark'" x="98" y="8" text-anchor="start">{{node.title}}</text>
-            <text @click.stop.prevent="selectNode(node)" v-else-if="((era.split && node.type === 'land' && !node.scale) || node.id === 'spark' || node.type === 'center')" :x="node.id === 'spark' ? Math.max(...centerLayers.map(layer=>layer.scale))*44+24 : 76" y="8" text-anchor="start">{{node.title}}</text>
-            <text @click.stop.prevent="selectNode(node)" v-else-if="node.id === 'shamas' && hiddenSuns.length" x="115" y="74" text-anchor="start">{{node.title}}</text>
-            <text @click.stop.prevent="selectNode(node)" v-else-if="era.verticalSky && node.type === 'moon'" x="104" y="8" text-anchor="start">{{node.title}}</text>
-            <text v-else-if="node.id === 'choku'" @click.stop.prevent="selectNode(node)" y="53" text-anchor="middle" class="mandala-node__minor-label">{{node.title}}</text>
-            <text @click.stop.prevent="selectNode(node)" v-else :class="{'mandala-node__minor-label':node.scale}" :y="node.id === 'shamas' && hiddenSuns.length ? 114 : node.id === 'manu' && hiddenMoons.length ? 104 : node.scale ? 53 : 78" text-anchor="middle">{{node.title}}</text>
+            <g :transform.attr="`scale(${node.scale || 1})`"><LoreShardBoundary :id="node.id" :color="node.color" :active="selectedNodeId === node.id" :pulse="animatedNodeId === node.id ? animationVersion : 0"><path v-if="node.id !== 'spark'" class="mandala-node__halo" d="M0-58 58 0 0 58-58 0Z"/><path class="mandala-node__outer" d="M0-44 44 0 0 44-44 0Z"/><LoreCelestialKnot :id="node.id"/></LoreShardBoundary></g>
+            <text v-if="isOrigin && node.id === 'spark'" x="98" y="8" text-anchor="start">{{node.title}}</text>
+            <text v-else-if="((era.split && node.type === 'land' && !node.scale) || node.id === 'spark' || node.type === 'center')" :x.attr="node.id === 'spark' ? Math.max(...centerLayers.map(layer=>layer.scale))*44+24 : 76" y="8" text-anchor="start">{{node.title}}</text>
+            <text v-else-if="node.id === 'shamas' && hiddenSuns.length" x="115" y="74" text-anchor="start">{{node.title}}</text>
+            <text v-else-if="era.verticalSky && node.type === 'moon'" x="104" y="8" text-anchor="start">{{node.title}}</text>
+            <text v-else-if="node.id === 'choku'" y="53" text-anchor="middle" class="mandala-node__minor-label">{{node.title}}</text>
+            <text v-else :class="{'mandala-node__minor-label':node.scale}" :y.attr="node.id === 'shamas' && hiddenSuns.length ? 114 : node.id === 'manu' && hiddenMoons.length ? 104 : node.scale ? 53 : 78" text-anchor="middle">{{node.title}}</text>
           </a>
         </TransitionGroup>
-        <text x="500" :y="skyHeight-12" text-anchor="middle" class="mandala-note">РАСПОЛОЖЕНИЕ УСЛОВНОЕ</text>
+        <text x="500" :y.attr="skyHeight-12" text-anchor="middle" class="mandala-note">РАСПОЛОЖЕНИЕ УСЛОВНОЕ</text>
       </svg>
       </div>
       <p class="epoch-map-hint">{{expandedWorld ? 'Перемещайте карту пальцем · Нажмите узел' : 'Свайп — другая эпоха · Два пальца — масштаб'}}</p>
       </div>
+      <details class="atlas-legend">
+        <summary>Легенда карты</summary>
+        <dl>
+          <div><dt>Светила</dt><dd>{{ sunCount }} — солнца, {{ moonCount }} — луны. Подписи называют светило, даже если его знак перекрыт.</dd></div>
+          <div><dt>Нити</dt><dd>Линии показывают связи на схеме. Положение узлов условное.</dd></div>
+          <div><dt>Исследование</dt><dd>Выберите знак или имя. После увеличения перемещайте карту прокруткой, пальцем или стрелками при фокусе на карте.</dd></div>
+        </dl>
+      </details>
     </div>
 
     <div class="epoch-story" aria-live="polite"><div class="epoch-story-copy"><span class="epoch-story-label">Об эпохе</span><p>{{eraStory}}</p></div><NuxtLink :to="`/lore/history/${era.history}`">Читать летопись ↗</NuxtLink></div>
     <p v-if="era.id === 'epoha-pererozhdeniya'" class="epoch-draft-note">Дайя ещё в небе. К переходу в Эпоху Света она погибает, а Эри становится Кровавой Луной и скрывается за Ману.</p>
     <section v-if="selectedStory" :id="`${uid}-node-story`" tabindex="-1" class="epoch-node-story" aria-label="Истории узлов эпохи">
-      <p class="epoch-node-hint">Истории узлов</p>
-      <p v-if="nodeUnavailable" class="epoch-unavailable" role="status">{{requestedTitle}} не показан в этой эпохе. Сейчас выделена Искра. Ваш выбор сохранён.</p>
+      <h3 class="epoch-node-hint">Узлы мироздания</h3>
+      <p v-if="nodeUnavailable" class="epoch-unavailable" role="status">{{requestedTitle}} не показан в этой эпохе. Открыто досье «{{ selectedNode.title }}». Ваш выбор сохранён.</p>
       <nav class="epoch-node-picker" aria-label="Выберите узел, чтобы прочитать его историю">
         <button v-for="node in inspectionNodes" :key="node.id" type="button" :aria-pressed="selectedNodeId === node.id" :style="{'--node-color':node.color}" @click="selectNode(node)">{{node.title}}</button>
       </nav>
-      <div class="epoch-node-reading" aria-live="polite" aria-atomic="true">
-        <div class="epoch-node-heading"><h3><button type="button" :aria-label="`Подсветить узел «${selectedNode.title}»`" @click="selectNode(selectedNode)">{{selectedNode.title}}</button></h3><NuxtLink v-if="selectedStory.glossaryId" :to="`/lore/glossary/${selectedStory.glossaryId}`">Статья ↗</NuxtLink><NuxtLink v-if="selectedStory.geographyId" :to="`/lore/geography?shard=${selectedStory.geographyId}`">Карта ↗</NuxtLink></div>
-        <p class="epoch-node-current"><span>{{era.title}}</span>{{selectedReading}}</p>
-        <details v-if="selectedReading !== selectedStory.text" class="epoch-node-more"><summary>Происхождение узла</summary><p>{{selectedStory.text}}</p></details>
-        <details v-if="selectedTimeline.length > 1" class="epoch-node-more"><summary>Как менялся узел</summary><ol class="epoch-node-timeline"><li v-for="moment in selectedTimeline" :key="moment.id"><NuxtLink :to="timelineLink(moment.id)" :aria-current="moment.id === era.id ? 'date' : undefined">{{moment.title}}</NuxtLink><p>{{moment.text}}</p></li></ol></details>
+      <button
+        ref="dossierToggle"
+        class="atlas-dossier-toggle"
+        type="button"
+        :aria-expanded="dossierOpen"
+        :aria-controls="uid + '-dossier'"
+        @click="dossierOpen = !dossierOpen"
+      >
+        {{ dossierOpen ? 'Свернуть досье' : 'Досье · ' + selectedNode.title }}
+      </button>
+      <div :id="uid + '-dossier'" class="epoch-node-reading atlas-dossier" :class="{ 'is-open': dossierOpen }" @keydown.esc="closeDossier">
+        <div class="atlas-dossier-heading">
+          <svg class="atlas-dossier-seal" viewBox="-48 -48 96 96" aria-hidden="true">
+            <LoreCelestialKnot :id="selectedNode.id" />
+          </svg>
+          <div class="epoch-node-heading">
+            <h4><button type="button" :aria-label="`Подсветить узел «${selectedNode.title}»`" @click="selectNode(selectedNode)">{{ selectedNode.title }}</button></h4>
+            <p v-if="selectedKind" class="atlas-node-kind">{{ selectedKind }}</p>
+          </div>
+        </div>
+        <p class="epoch-node-current" aria-live="polite"><span>{{ era.title }}</span>{{ selectedReading }}</p>
+        <details v-if="selectedReading !== selectedStory.text" class="epoch-node-more">
+          <summary>Происхождение узла</summary>
+          <p>{{ selectedStory.text }}</p>
+        </details>
+        <details v-if="selectedTimeline.length > 1" class="epoch-node-more">
+          <summary>Как менялся узел</summary>
+          <ol class="epoch-node-timeline">
+            <li v-for="moment in selectedTimeline" :key="moment.id">
+              <NuxtLink :to="timelineLink(moment.id)" :aria-current="moment.id === era.id ? 'date' : undefined">{{ moment.title }}</NuxtLink>
+              <p>{{ moment.text }}</p>
+            </li>
+          </ol>
+        </details>
+        <nav class="atlas-related" aria-label="Связанные знания">
+          <NuxtLink :to="chronicleLocation">Эпоха в Нити Башни Мафраш</NuxtLink>
+          <NuxtLink v-if="selectedStory.glossaryId" :to="`/lore/glossary/${selectedStory.glossaryId}`">Статья Глоссария</NuxtLink>
+          <NuxtLink v-if="selectedStory.geographyId" :to="`/lore/geography?shard=${selectedStory.geographyId}`">Карта осколка</NuxtLink>
+          <NuxtLink v-if="selectedNode.id === 'choku'" to="/lore/pantheon/sadhiyary">Чоку в Пантеоне</NuxtLink>
+          <NuxtLink v-for="node in relatedNodes" :key="node.id" :to="nodeLink(node)">{{ node.title }}</NuxtLink>
+        </nav>
+        <details v-if="selectedStory.sourceParagraphs?.length" class="epoch-node-more">
+          <summary>Источник</summary>
+          <p>«Эноа Lore 0.31 — Open(6)», абзацы {{ selectedStory.sourceParagraphs.join(', ') }}.</p>
+        </details>
+        <div class="epoch-detail"><slot :node-id="selectedNodeId" /></div>
       </div>
     </section>
-    <div class="epoch-detail"><slot :node-id="selectedNodeId"/></div>
   </section>
 </template>
 
@@ -469,3 +552,5 @@ a:focus-visible{outline:1px solid #d5b589;outline-offset:5px}.mandala-node:focus
   .epoch-mobile-nav{margin-top:16px;padding-top:0;border-top:0}
 }
 </style>
+
+<style scoped src="../assets/css/living-atlas.css"></style>

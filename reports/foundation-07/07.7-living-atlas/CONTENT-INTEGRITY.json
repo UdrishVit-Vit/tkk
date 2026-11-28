@@ -1,0 +1,758 @@
+{
+  "status": "PASS",
+  "head": "463cb76",
+  "original": "3dc9233",
+  "files": [
+    {
+      "path": "app/data/loreShardEras.js",
+      "sha256": "1abd1a240e99176e18c441c790f7fe8d8e5a82f466d90c2b8aa8b2d312a7ef2a",
+      "unchanged": true,
+      "originalSha256": "1abd1a240e99176e18c441c790f7fe8d8e5a82f466d90c2b8aa8b2d312a7ef2a"
+    },
+    {
+      "path": "app/data/loreShardStories.js",
+      "sha256": "0d51279fd7b72afd7b8d415c8dd23eaf560288a6fe104a5f1bfc7fd0e62dbbe3",
+      "unchanged": true,
+      "originalSha256": "0d51279fd7b72afd7b8d415c8dd23eaf560288a6fe104a5f1bfc7fd0e62dbbe3"
+    },
+    {
+      "path": "app/data/loreShardExperience.js",
+      "sha256": "d63723c48b4847971e2598d98d8786a0c3fa2d04fbfd1fee61f40b7b424a478a",
+      "unchanged": true,
+      "originalSha256": "d63723c48b4847971e2598d98d8786a0c3fa2d04fbfd1fee61f40b7b424a478a"
+    },
+    {
+      "path": "app/data/loreHistory.js",
+      "sha256": "ad5a41da75f34a4846a4b8981b58a7a5f44718fe91f737c1d5b4957960673861",
+      "unchanged": true,
+      "originalSha256": "ad5a41da75f34a4846a4b8981b58a7a5f44718fe91f737c1d5b4957960673861"
+    },
+    {
+      "path": "app/data/loreGeography.js",
+      "sha256": "ba0ae930f1fd9e224d521981944fe164e5da7cff880eb0e6ef9fbd9b52f2894d",
+      "unchanged": true,
+      "originalSha256": "ba0ae930f1fd9e224d521981944fe164e5da7cff880eb0e6ef9fbd9b52f2894d"
+    },
+    {
+      "path": "app/data/lorePantheon.js",
+      "sha256": "2acdb1133b95cbcebc530623c7234b317ebfdbf7f56fa0a86704926cfa71dc1b",
+      "unchanged": true,
+      "originalSha256": "2acdb1133b95cbcebc530623c7234b317ebfdbf7f56fa0a86704926cfa71dc1b"
+    },
+    {
+      "path": "app/utils/loreShardThreads.js",
+      "sha256": "bc08bb559fcc3a1745bf7a1b7027dc9e2d11662eee268c08502e9b3d6b5df62f",
+      "unchanged": true,
+      "originalSha256": "bc08bb559fcc3a1745bf7a1b7027dc9e2d11662eee268c08502e9b3d6b5df62f"
+    }
+  ],
+  "eras": [
+    {
+      "id": "zhertva-purusha",
+      "history": "zhertva-purusha",
+      "title": "Жертва Пуруша",
+      "bodyPositions": {
+        "dayya": [
+          500,
+          440
+        ],
+        "eri": [
+          300,
+          300
+        ],
+        "manu": [
+          700,
+          340
+        ],
+        "shamas": [
+          500,
+          100
+        ]
+      },
+      "bodyParents": {
+        "manu": "dayya",
+        "eri": "dayya"
+      },
+      "centerLayers": [
+        {
+          "id": "noa",
+          "title": "Ноа",
+          "scale": 1.7,
+          "color": "#e59a58",
+          "labelX": -102,
+          "labelY": -85,
+          "anchor": "end"
+        }
+      ],
+      "suns": [
+        "shamas"
+      ],
+      "moons": [
+        "dayya",
+        "eri"
+      ],
+      "hiddenSuns": [
+        "azrak",
+        "ula"
+      ],
+      "hiddenMoons": [
+        "manu"
+      ]
+    },
+    {
+      "id": "epoha-rassveta",
+      "history": "epoha-rassveta",
+      "title": "Эпоха Рассвета",
+      "bodyPositions": {
+        "dayya": [
+          500,
+          360
+        ],
+        "manu": [
+          700,
+          250
+        ],
+        "eri": [
+          300,
+          250
+        ],
+        "shamas": [
+          500,
+          100
+        ]
+      },
+      "bodyParents": {
+        "manu": "dayya",
+        "eri": "dayya"
+      },
+      "centerLayers": [
+        {
+          "id": "sanctuary",
+          "title": "Святилище",
+          "scale": 2.4,
+          "color": "#bca783",
+          "labelX": 0,
+          "labelY": 125,
+          "anchor": "middle"
+        },
+        {
+          "id": "noa",
+          "title": "Ноа",
+          "scale": 1.7,
+          "color": "#e59a58",
+          "labelX": -94,
+          "labelY": 32,
+          "anchor": "end"
+        }
+      ],
+      "suns": [
+        "shamas"
+      ],
+      "moons": [
+        "dayya",
+        "eri"
+      ],
+      "hiddenSuns": [
+        "azrak",
+        "ula"
+      ],
+      "hiddenMoons": [
+        "manu"
+      ]
+    },
+    {
+      "id": "epoha-pererozhdeniya",
+      "history": "epoha-pererozhdeniya",
+      "title": "Эпоха Перерождения",
+      "bodyPositions": {
+        "dayya": [
+          500,
+          360
+        ],
+        "manu": [
+          700,
+          250
+        ],
+        "eri": [
+          300,
+          250
+        ],
+        "shamas": [
+          500,
+          100
+        ]
+      },
+      "bodyParents": {
+        "manu": "dayya",
+        "eri": "dayya"
+      },
+      "centerLayers": [
+        {
+          "id": "enoa",
+          "title": "Эноа",
+          "scale": 3.2,
+          "color": "#bca783",
+          "labelX": 0,
+          "labelY": 173,
+          "anchor": "middle"
+        },
+        {
+          "id": "labyrinth",
+          "title": "Лабиринт",
+          "scale": 2.65,
+          "color": "#82b398",
+          "labelX": 168,
+          "labelY": 93,
+          "anchor": "start"
+        },
+        {
+          "id": "noa",
+          "title": "Ноа",
+          "scale": 2.1,
+          "color": "#e59a58",
+          "labelX": -164,
+          "labelY": 36,
+          "anchor": "end"
+        },
+        {
+          "id": "tingir",
+          "title": "Тингир",
+          "scale": 1.55,
+          "color": "#b5b1d7",
+          "labelX": -118,
+          "labelY": -86,
+          "anchor": "end"
+        }
+      ],
+      "suns": [
+        "shamas"
+      ],
+      "moons": [
+        "dayya",
+        "eri"
+      ],
+      "hiddenSuns": [
+        "azrak",
+        "ula"
+      ],
+      "hiddenMoons": [
+        "manu"
+      ]
+    },
+    {
+      "id": "epoha-sveta",
+      "history": "epoha-sveta",
+      "title": "Эпоха Света",
+      "bodyPositions": {
+        "manu": [
+          410,
+          310
+        ],
+        "shamas": [
+          500,
+          100
+        ]
+      },
+      "centerLayers": [
+        {
+          "id": "enoa",
+          "title": "Эноа",
+          "scale": 3.2,
+          "color": "#bca783",
+          "labelX": 0,
+          "labelY": 173,
+          "anchor": "middle"
+        },
+        {
+          "id": "labyrinth",
+          "title": "Лабиринт",
+          "scale": 2.65,
+          "color": "#82b398",
+          "labelX": 168,
+          "labelY": 93,
+          "anchor": "start"
+        },
+        {
+          "id": "noa",
+          "title": "Ноа",
+          "scale": 2.1,
+          "color": "#e59a58",
+          "labelX": -164,
+          "labelY": 36,
+          "anchor": "end"
+        },
+        {
+          "id": "tingir",
+          "title": "Тингир",
+          "scale": 1.55,
+          "color": "#b5b1d7",
+          "labelX": -118,
+          "labelY": -86,
+          "anchor": "end"
+        }
+      ],
+      "suns": [
+        "shamas"
+      ],
+      "moons": [
+        "manu"
+      ],
+      "hiddenSuns": [
+        "azrak",
+        "ula"
+      ],
+      "hiddenMoons": [
+        "eri"
+      ]
+    },
+    {
+      "id": "epoha-lyudey",
+      "history": "epoha-lyudey",
+      "title": "Эпоха Людей",
+      "bodyPositions": {
+        "manu": [
+          410,
+          310
+        ],
+        "shamas": [
+          500,
+          100
+        ],
+        "azrak": [
+          320,
+          105
+        ],
+        "ula": [
+          680,
+          105
+        ]
+      },
+      "shardPositions": {
+        "daskar": [
+          500,
+          760
+        ],
+        "azar": [
+          550,
+          940
+        ],
+        "ish-kashim": [
+          335,
+          880
+        ],
+        "var-elor": [
+          500,
+          1190
+        ]
+      },
+      "shardParents": {
+        "daskar": "spark",
+        "azar": "spark",
+        "ish-kashim": "spark",
+        "var-elor": "spark"
+      },
+      "centerLayers": [
+        {
+          "id": "labyrinth",
+          "title": "Лабиринт",
+          "scale": 2.65,
+          "color": "#82b398",
+          "labelX": 168,
+          "labelY": 93,
+          "anchor": "start"
+        },
+        {
+          "id": "noa",
+          "title": "Ноа",
+          "scale": 2.1,
+          "color": "#e59a58",
+          "labelX": -164,
+          "labelY": 36,
+          "anchor": "end"
+        },
+        {
+          "id": "tingir",
+          "title": "Тингир",
+          "scale": 1.55,
+          "color": "#b5b1d7",
+          "labelX": -118,
+          "labelY": -86,
+          "anchor": "end"
+        }
+      ],
+      "suns": [
+        "azrak",
+        "shamas",
+        "ula"
+      ],
+      "moons": [
+        "manu"
+      ],
+      "hiddenMoons": [
+        "eri"
+      ]
+    },
+    {
+      "id": "epoha-vosstanovleniya",
+      "history": "epoha-vosstanovleniya",
+      "title": "Эпоха Восстановления",
+      "bodyPositions": {
+        "manu": [
+          410,
+          310
+        ],
+        "shamas": [
+          500,
+          100
+        ],
+        "azrak": [
+          320,
+          170
+        ],
+        "ula": [
+          680,
+          170
+        ]
+      },
+      "shardPositions": {
+        "daskar": [
+          500,
+          760
+        ],
+        "azar": [
+          550,
+          940
+        ],
+        "ish-kashim": [
+          335,
+          880
+        ],
+        "var-elor": [
+          500,
+          1190
+        ]
+      },
+      "shardParents": {
+        "daskar": "spark",
+        "azar": "spark",
+        "ish-kashim": "spark",
+        "var-elor": "spark"
+      },
+      "centerLayers": [
+        {
+          "id": "labyrinth",
+          "title": "Лабиринт",
+          "scale": 2.65,
+          "color": "#82b398",
+          "labelX": 168,
+          "labelY": 93,
+          "anchor": "start"
+        },
+        {
+          "id": "noa",
+          "title": "Ноа",
+          "scale": 2.1,
+          "color": "#e59a58",
+          "labelX": -164,
+          "labelY": 36,
+          "anchor": "end"
+        },
+        {
+          "id": "tingir",
+          "title": "Тингир",
+          "scale": 1.55,
+          "color": "#b5b1d7",
+          "labelX": -118,
+          "labelY": -86,
+          "anchor": "end"
+        }
+      ],
+      "suns": [
+        "shamas"
+      ],
+      "moons": [
+        "manu"
+      ],
+      "hiddenMoons": [
+        "eri"
+      ]
+    },
+    {
+      "id": "vremya-vetrov",
+      "history": "vremya-vetrov",
+      "title": "Время Ветров",
+      "bodyPositions": {
+        "manu": [
+          410,
+          310
+        ],
+        "shamas": [
+          500,
+          100
+        ],
+        "azrak": [
+          320,
+          170
+        ],
+        "ula": [
+          680,
+          170
+        ]
+      },
+      "shardPositions": {
+        "daskar": [
+          500,
+          760
+        ],
+        "azar": [
+          550,
+          940
+        ],
+        "ish-kashim": [
+          335,
+          880
+        ],
+        "var-elor": [
+          500,
+          1190
+        ]
+      },
+      "shardParents": {
+        "daskar": "spark",
+        "azar": "spark",
+        "ish-kashim": "spark",
+        "var-elor": "spark"
+      },
+      "centerLayers": [
+        {
+          "id": "labyrinth",
+          "title": "Лабиринт",
+          "scale": 2.65,
+          "color": "#82b398",
+          "labelX": 168,
+          "labelY": 93,
+          "anchor": "start"
+        },
+        {
+          "id": "noa",
+          "title": "Ноа",
+          "scale": 2.1,
+          "color": "#e59a58",
+          "labelX": -164,
+          "labelY": 36,
+          "anchor": "end"
+        },
+        {
+          "id": "tingir",
+          "title": "Тингир",
+          "scale": 1.55,
+          "color": "#b5b1d7",
+          "labelX": -118,
+          "labelY": -86,
+          "anchor": "end"
+        }
+      ],
+      "suns": [
+        "shamas"
+      ],
+      "moons": [
+        "manu"
+      ],
+      "hiddenMoons": [
+        "eri"
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "choku",
+      "sourceParagraphs": [
+        19,
+        272,
+        298,
+        302
+      ],
+      "descriptionHash": "7d4b45b20fc895793eb76268bc0f9dcdaebc11a670c5cbcb406821305626e730"
+    },
+    {
+      "id": "spirit-pockets",
+      "descriptionHash": "fb64cd96aff1d99e03a3795f1eef16a353f75b2576aab9cb2868591ce3936dfe"
+    },
+    {
+      "id": "dalnie-chertogi",
+      "glossaryId": "dalnie-chertogi",
+      "descriptionHash": "9531f539b4e493e336a70a89988e21bf5aa4d4b062a66a354d9227aa4282b5f6"
+    },
+    {
+      "id": "spark",
+      "glossaryId": "iskra",
+      "sourceParagraphs": [
+        5,
+        61,
+        68,
+        70,
+        298
+      ],
+      "descriptionHash": "7db05680564943c670e2985c59cad9f8bb5b1ac27b24b5447a01ecab3a2a6a83"
+    },
+    {
+      "id": "noa",
+      "glossaryId": "kolybel",
+      "sourceParagraphs": [
+        5,
+        592,
+        596
+      ],
+      "descriptionHash": "bec8b34f8861c2373a4f46d1301b55ae59689956aff6451688eb46dfe101424a"
+    },
+    {
+      "id": "sanctuary",
+      "glossaryId": "svyatilishche",
+      "sourceParagraphs": [
+        7,
+        48,
+        56,
+        82,
+        85,
+        98
+      ],
+      "descriptionHash": "eeeb2c8735dc859d91f3552972eca6358432052a6b7b8791c50edb7d4388db30"
+    },
+    {
+      "id": "enoa",
+      "glossaryId": "enoa",
+      "sourceParagraphs": [
+        90,
+        98,
+        145,
+        147
+      ],
+      "descriptionHash": "62ec2c7c4383b81b79150fa0c32580e49fc593d08d528ca3b4aed82005d4fd06"
+    },
+    {
+      "id": "tingir",
+      "glossaryId": "tingir",
+      "sourceParagraphs": [
+        79,
+        93,
+        161
+      ],
+      "descriptionHash": "282dcfa1e86aa6a528d49122302cb373f2a97949916ad78a13aa17464a1813d9"
+    },
+    {
+      "id": "labyrinth",
+      "glossaryId": "labirint",
+      "sourceParagraphs": [
+        79,
+        581,
+        583,
+        592,
+        596,
+        631,
+        632
+      ],
+      "descriptionHash": "78edf7484398d6a9f55e999aa811e72e151a44839ba364ddf2ba7c02bd5c7039"
+    },
+    {
+      "id": "shamas",
+      "glossaryId": "shamas",
+      "sourceParagraphs": [
+        151,
+        299
+      ],
+      "kind": "sun",
+      "descriptionHash": "d80086ba2acd9484ee7930f2da59e807bf9eef11ecb2fbabe6450da38ff40fa6"
+    },
+    {
+      "id": "azrak",
+      "glossaryId": "azrak",
+      "sourceParagraphs": [
+        151,
+        158,
+        301
+      ],
+      "kind": "sun",
+      "descriptionHash": "0d8fa6c6cafcb05610d2f6a55b69a24618996e77de3fc3108a2f30b30948934a"
+    },
+    {
+      "id": "ula",
+      "glossaryId": "ula",
+      "sourceParagraphs": [
+        151,
+        158,
+        300
+      ],
+      "kind": "sun",
+      "descriptionHash": "1516ccec0c3f1e5260a6dc6ae33646a8a9c16a8eda3c7c0a324e7ef8fc964950"
+    },
+    {
+      "id": "manu",
+      "glossaryId": "manu",
+      "sourceParagraphs": [
+        298,
+        302
+      ],
+      "kind": "moon",
+      "descriptionHash": "6afbc985fa2b471df351a3f3ea51472831144e86d216f27bd4f6e4d3854b6828"
+    },
+    {
+      "id": "eri",
+      "glossaryId": "eri",
+      "sourceParagraphs": [
+        298,
+        303
+      ],
+      "kind": "moon",
+      "descriptionHash": "ef153c79d9358c08de8d642a0d8f7839e4e58097615518819972e1a1626e9146"
+    },
+    {
+      "id": "dayya",
+      "glossaryId": "dayya",
+      "sourceParagraphs": [
+        70,
+        298,
+        304
+      ],
+      "kind": "moon",
+      "descriptionHash": "29055ef222f15a9e1b8842c61eea773802f3a21831370f7f14df793f59cf4d07"
+    },
+    {
+      "id": "daskar",
+      "glossaryId": "daskar",
+      "geographyId": "daskar",
+      "sourceParagraphs": [
+        145,
+        147,
+        152,
+        158
+      ],
+      "descriptionHash": "f90c317348a5426143c73a405b4d79f28b9a9fa6f659ca00d068bc33253a9997"
+    },
+    {
+      "id": "azar",
+      "glossaryId": "azar",
+      "geographyId": "azar",
+      "sourceParagraphs": [
+        255,
+        647
+      ],
+      "descriptionHash": "9eaa32a5ffcf944e20966e4ed15762301250efc17f70da1972cade23c1912964"
+    },
+    {
+      "id": "var-elor",
+      "glossaryId": "var-elor",
+      "geographyId": "var-elor",
+      "sourceParagraphs": [
+        536,
+        537,
+        538
+      ],
+      "descriptionHash": "869a75400832a8390f6d945ddf462c7c60a8b6b2d578d716d4b6bb36c8fd17f9"
+    },
+    {
+      "id": "ish-kashim",
+      "sourceParagraphs": [],
+      "descriptionHash": "ec84914c7eef901cd7cad02c2b06930488a0132ce15c8192c7df49875e3ef5f0"
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "status": "PASS",
+  "original": "3dc9233",
+  "files": [
+    {
+      "path": "public/assets/nodes/bestiariy.png",
+      "sha256": "431bd92979159cc50d698f576afb005519b49a58d193ba95b2e5d88d70b863b6",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/businy.svg",
+      "sha256": "fc09d0c78d3ef5a25b778c1a72e2ca14a1498c083a20df53f7e7bd2debb1b915",
+      "normalization": "LF line endings",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/calendar-lore-tibetan.webp",
+      "sha256": "dd5c7c3210b90774a5d99b2f14d40188083fa163bca3f2a4b2006c10f2ba6370",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/calendar-lore.svg",
+      "sha256": "d6130c96ab9eca35ee9952927e8ac96a05338630e6574edf9f82b93169769b22",
+      "normalization": "LF line endings",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/chay.png",
+      "sha256": "a14901679ee7f3ce5079c7706d2371aef6301ecc860a0f138ae2fee85ae8a635",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/cherty.png",
+      "sha256": "3113ac3755b0e78db5605dd9a13439013552b330da3d228044f982a099922046",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/dospehi.png",
+      "sha256": "de8ff08be205c9d34c0826baba82067d7057213ecfd003f005d331f5f233ce41",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/dragocennosti.png",
+      "sha256": "b2c8239c71567c0fb74b3ca0edcf16ab836a9e92dd1d896b6207e9318d991e04",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/epoha-lyudey.webp",
+      "sha256": "956fa7c952f8786f78b4fb384a0b82c571f16743552aea4fb584e14b017b7c7d",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/epoha-pererozhdeniya.webp",
+      "sha256": "dd2e029849e3a14da298616b21cd157dda6c39356fbc39fd98bd7d2cf97bd2d0",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/epoha-rassveta.webp",
+      "sha256": "332f84a6f9f80d726e7475638e2ba09c4a8db48c0f9491b49fdd00b055d4b9bc",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/epoha-sveta.webp",
+      "sha256": "7c4e95a6310cc0b62dd77aeb700ceccd7824e8fe397b2b55bf9bd843319a9812",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/epoha-vosstanovleniya.webp",
+      "sha256": "a5f89c47451491f01c5d5531e8f8c1fbef242e6ea78ef3cd16db576bd5b1b3d5",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/factions-lore.webp",
+      "sha256": "90d0c7a2cf984d52ee584249b228c99cd2fce55573fe86ab4c3d9931d2d20506",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/geography-lore.webp",
+      "sha256": "5708105a5d4b813e193e6c2658d96388c0503cd6139576c53128da50f2069cf7",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/glossary-lore.webp",
+      "sha256": "bddf69e1f0e594b20072684e61eda70ec0d1e3cd3c5cf53430c7797a45b3f16f",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/gnev.png",
+      "sha256": "f161298a2739c12ac7496c6fa8673a06822a45a29ffb74d30ad9304443022c47",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/guilds-lore.webp",
+      "sha256": "2583c3d74dba7c0dbae3be1759d04b1ecfa59df4f56d689ad65331a2b8f43ecc",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/historia.webp",
+      "sha256": "67ac260ee89460885149d20803f100e684d8483ed94c04f1779898bd7803f1e7",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/instrumenty.png",
+      "sha256": "a7bd889ba60d1cb3bed0c7ff8fd3c74082d0588f4ebcef994d7c4ac63c848a27",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/klassy.png",
+      "sha256": "f61e44a95fd8e66fd1cf7086477b8a9ab6e27b1c7bdb027b659969af8249b91b",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/magicheskie.png",
+      "sha256": "40ba3c6044417ecefe209adcabb7285e86ae1cc2b86950cd271e424b6fb0467c",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/masterskaya.png",
+      "sha256": "4d9ab70f5e38b8640ee01060e405df9f0f5a48d643f1c516c4f014b7b926b395",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/nomad-gods-lore.webp",
+      "sha256": "a7e065c4f413906296f6fd1b361f7fb9f35facfbd59b18010a01bee44a4a82de",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/oruzhie.png",
+      "sha256": "78b1ad2dd4e6a74d22981b7bee4087ed5c0f45d135254ff4ea98dd1fe38c6633",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/osobennosti.png",
+      "sha256": "fe59215aee0c3ff5c14927aa9987c94c2ca2885a47fdbcf8ff97596aae77f106",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/pantheon-lore.webp",
+      "sha256": "6c9129c1783fcdffa81ff39220e378e2ec8858f18039bbae4130ce3f07a957fa",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/persona.png",
+      "sha256": "06618cbbc944b411c4e0661c2228cab2a7311300fb0083f2cc4407caa6de8b1e",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/predmety.png",
+      "sha256": "68d72cc506f3c8c556a932b1c4bbd24eedc4b7d05572fbcd44a474d9c7502685",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/predystorii.png",
+      "sha256": "72f113caffa83d7028c7695f85b772a7d390fdc6e577bdbd5a5443ee993f0f50",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/rasy.png",
+      "sha256": "db294c4f77166601c260974f56f538ebeaafcff2ca51d8c7cc2b2f4310826fc1",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/shards-lore.svg",
+      "sha256": "ce61e598ba2a0e6a9360e02fa77e3858684014347e48e0324f0d1faf73432f16",
+      "normalization": "LF line endings",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/shirma.png",
+      "sha256": "d98830d23ec67958a08474490bb2f533cb3d93d9c0e629231153dc7e2c2a999d",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/snaryazhenie.png",
+      "sha256": "4ebc89365bef6b1b4ca143d115f280e48d3d19564feb368d0778d45e795fc958",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/tales-lore.webp",
+      "sha256": "31b4e96e5751f2035fc1f41d01848ce527146d5398672f6336876f457030a364",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/tales/istoriya-bastarda-tashnagara.svg",
+      "sha256": "c2a2541a8327232e958ed9f9e6de2248cb9909c334bd4d35c73d5a252127ce3f",
+      "normalization": "LF line endings",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/tales/istoriya-broshennyh-detey.svg",
+      "sha256": "401769cf39a7c3c834012ef8c717041b9e0f185b6d86829bb345aba463429154",
+      "normalization": "LF line endings",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/tales/istoriya-zolotogo-bryuha.svg",
+      "sha256": "84fb6ab22a1dc4accca0bee27ddc5e25ffa5a483e8cb67b7c16151a7e3f32b91",
+      "normalization": "LF line endings",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/tales/legenda-korolya-boli.svg",
+      "sha256": "8ddfd67b4215aa8e0f1227cfa6a9bb428ee7a8f505e4a2d2d2865fb97beff93a",
+      "normalization": "LF line endings",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/tales/legenda-o-glupom-kobolde.svg",
+      "sha256": "ff915bdc944a6123c66ad67b21da1cbb54c38b044d3ff869834895e656d5113f",
+      "normalization": "LF line endings",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/tales/legenda-o-proroke-i-zvere.svg",
+      "sha256": "3412ed447a48e1c0adedb936e5041ea4585ee3d7430664cf6c1c0716b8b8324c",
+      "normalization": "LF line endings",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/tales/malchik-i-bagrovyy-bizon.svg",
+      "sha256": "eaf63a6a265a70a172f59c499d9e27de370c4be2d887a846b4774b08d9fb98e2",
+      "normalization": "LF line endings",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/tales/skazka-o-fokusnike-i-ilbesh.svg",
+      "sha256": "73e46d0c09fa0786882f024d5160155ba52420316ad7f225b231394d749b311d",
+      "normalization": "LF line endings",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/tales/skazka-o-zapretnoy-lyubvi-eosa.svg",
+      "sha256": "0e1c658a32447e61786b8fde84de9cc06bf039a401494b895aa9d0d3e3ee0550",
+      "normalization": "LF line endings",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/tales/vechnaya-ohota.svg",
+      "sha256": "10c85ef3fe602b8e4855cd48c7f99cabf962492ce604c463f32fd421198e1b8a",
+      "normalization": "LF line endings",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/tales/vsadnik-belogo-tahara.svg",
+      "sha256": "4bd64ccedeaa8dc75e41f77459f61c3078341469109436e770f7fb173f8b2747",
+      "normalization": "LF line endings",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/uzly-lore.webp",
+      "sha256": "7bf9e444c2711972670301aab51ea64f2bb4e77968f68b05b8cbdc1e37e0b015",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/vremya-vetrov.webp",
+      "sha256": "58f321b728c0d2822e8e23c0573978f7d972648ec84138fe0e575f4c6db99fec",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/zaklinaniya.png",
+      "sha256": "bd9fc4822d59b666a87aaf41ff50d7a98524a1971adc1c97569717d5bf1ad204",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/zhertva-purusha.webp",
+      "sha256": "cec37b980cd7753ea88f34dedbbe721dd66f2138e1db43249e58aab06b52d5e7",
+      "normalization": "none",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/znameniya.png",
+      "sha256": "3af7b2130ff8bb58d23e29a318e87523e72020870ce98d7fdc79075915d6d7c2",
+      "normalization": "none",
+      "unchanged": true
+    }
+  ],
+  "components": [
+    {
+      "path": "app/components/LoreShardEpochs.vue",
+      "attributes": 64,
+      "unchanged": true
+    },
+    {
+      "path": "app/components/LoreCelestialKnot.vue",
+      "attributes": 28,
+      "unchanged": true
+    },
+    {
+      "path": "app/components/LoreShardBoundary.vue",
+      "attributes": 0,
+      "unchanged": true
+    }
+  ],
+  "liveChecks": "See QA-RESULTS.json, all themes and epochs"
+}

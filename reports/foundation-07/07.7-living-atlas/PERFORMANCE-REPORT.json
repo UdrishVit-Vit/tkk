@@ -1,0 +1,339 @@
+{
+  "hardware": {
+    "platform": "win32",
+    "release": "10.0.19045",
+    "cpu": "Intel(R) Core(TM) i5-4570 CPU @ 3.20GHz",
+    "logicalCpus": 4,
+    "memoryBytes": 8270508032
+  },
+  "environment": "Chromium headless, local dev server 3100, 1440×900, DPR 1",
+  "measure": "One 1300 ms rAF sample after each of zoom, node selection, era change, per theme and phase. Frame intervals are not GPU or JS paint time.",
+  "baseline": {
+    "browser": "Chrome/158.0.8127.37",
+    "viewport": [
+      1440,
+      900
+    ],
+    "rows": [
+      {
+        "theme": "void",
+        "status": 200,
+        "samples": [
+          {
+            "label": "zoom",
+            "frames": 66,
+            "median": 16.699999999999818,
+            "p95": 33.30000000000018,
+            "p99": 83.30000000000018,
+            "max": 83.30000000000018,
+            "heap": 38891544,
+            "objects": 10
+          },
+          {
+            "label": "object",
+            "frames": 70,
+            "median": 16.699999999999818,
+            "p95": 33.30000000000109,
+            "p99": 66.69999999999982,
+            "max": 66.69999999999982,
+            "heap": 40074479,
+            "objects": 10
+          },
+          {
+            "label": "era",
+            "frames": 66,
+            "median": 16.69999999999891,
+            "p95": 33.399999999999636,
+            "p99": 100,
+            "max": 100,
+            "heap": 40493434,
+            "objects": 5
+          }
+        ],
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "theme": "shamas",
+        "status": 200,
+        "samples": [
+          {
+            "label": "zoom",
+            "frames": 61,
+            "median": 16.699999999999818,
+            "p95": 33.399999999999636,
+            "p99": 50,
+            "max": 50,
+            "heap": 45822478,
+            "objects": 10
+          },
+          {
+            "label": "object",
+            "frames": 48,
+            "median": 16.699999999999818,
+            "p95": 66.69999999999982,
+            "p99": 116.60000000000036,
+            "max": 116.60000000000036,
+            "heap": 44503515,
+            "objects": 10
+          },
+          {
+            "label": "era",
+            "frames": 52,
+            "median": 16.699999999999818,
+            "p95": 50,
+            "p99": 116.69999999999982,
+            "max": 116.69999999999982,
+            "heap": 48163398,
+            "objects": 5
+          }
+        ],
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "theme": "manu",
+        "status": 200,
+        "samples": [
+          {
+            "label": "zoom",
+            "frames": 76,
+            "median": 16.699999999999818,
+            "p95": 16.800000000000182,
+            "p99": 33.40000000000009,
+            "max": 33.40000000000009,
+            "heap": 62387276,
+            "objects": 10
+          },
+          {
+            "label": "object",
+            "frames": 74,
+            "median": 16.699999999999818,
+            "p95": 16.800000000000182,
+            "p99": 50,
+            "max": 50,
+            "heap": 57876457,
+            "objects": 10
+          },
+          {
+            "label": "era",
+            "frames": 70,
+            "median": 16.699999999999818,
+            "p95": 33.30000000000018,
+            "p99": 99.90000000000055,
+            "max": 99.90000000000055,
+            "heap": 49092756,
+            "objects": 5
+          }
+        ],
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "theme": "madness",
+        "status": 200,
+        "samples": [
+          {
+            "label": "zoom",
+            "frames": 58,
+            "median": 16.700000000000728,
+            "p95": 33.400000000000546,
+            "p99": 50,
+            "max": 50,
+            "heap": 59310610,
+            "objects": 10
+          },
+          {
+            "label": "object",
+            "frames": 55,
+            "median": 16.699999999999818,
+            "p95": 33.400000000000546,
+            "p99": 66.70000000000073,
+            "max": 66.70000000000073,
+            "heap": 64111869,
+            "objects": 10
+          },
+          {
+            "label": "era",
+            "frames": 44,
+            "median": 16.700000000000728,
+            "p95": 50,
+            "p99": 133.30000000000018,
+            "max": 133.30000000000018,
+            "heap": 67031751,
+            "objects": 5
+          }
+        ],
+        "errors": [],
+        "warnings": []
+      }
+    ]
+  },
+  "after": {
+    "browser": "Chrome/158.0.8127.37",
+    "viewport": [
+      1440,
+      900
+    ],
+    "rows": [
+      {
+        "theme": "void",
+        "status": 200,
+        "samples": [
+          {
+            "label": "zoom",
+            "frames": 74,
+            "median": 16.69999999999891,
+            "p95": 16.80000000000109,
+            "p99": 50.099999999999454,
+            "max": 50.099999999999454,
+            "heap": 40343156,
+            "objects": 10
+          },
+          {
+            "label": "object",
+            "frames": 71,
+            "median": 16.69999999999891,
+            "p95": 33.30000000000109,
+            "p99": 50,
+            "max": 50,
+            "heap": 39724679,
+            "objects": 10
+          },
+          {
+            "label": "era",
+            "frames": 64,
+            "median": 16.700000000000728,
+            "p95": 33.30000000000109,
+            "p99": 116.69999999999891,
+            "max": 116.69999999999891,
+            "heap": 42036969,
+            "objects": 5
+          }
+        ],
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "theme": "shamas",
+        "status": 200,
+        "samples": [
+          {
+            "label": "zoom",
+            "frames": 67,
+            "median": 16.699999999999818,
+            "p95": 33.40000000000009,
+            "p99": 50,
+            "max": 50,
+            "heap": 44339632,
+            "objects": 10
+          },
+          {
+            "label": "object",
+            "frames": 64,
+            "median": 16.699999999999818,
+            "p95": 33.30000000000018,
+            "p99": 50,
+            "max": 50,
+            "heap": 48120496,
+            "objects": 10
+          },
+          {
+            "label": "era",
+            "frames": 67,
+            "median": 16.699999999999818,
+            "p95": 33.400000000000546,
+            "p99": 99.89999999999964,
+            "max": 99.89999999999964,
+            "heap": 45121877,
+            "objects": 5
+          }
+        ],
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "theme": "manu",
+        "status": 200,
+        "samples": [
+          {
+            "label": "zoom",
+            "frames": 61,
+            "median": 16.699999999999818,
+            "p95": 33.399999999999636,
+            "p99": 50.09999999999991,
+            "max": 50.09999999999991,
+            "heap": 58826453,
+            "objects": 10
+          },
+          {
+            "label": "object",
+            "frames": 58,
+            "median": 16.699999999999818,
+            "p95": 33.400000000000546,
+            "p99": 83.19999999999982,
+            "max": 83.19999999999982,
+            "heap": 61808789,
+            "objects": 10
+          },
+          {
+            "label": "era",
+            "frames": 56,
+            "median": 16.699999999999818,
+            "p95": 33.399999999999636,
+            "p99": 116.60000000000036,
+            "max": 116.60000000000036,
+            "heap": 64246897,
+            "objects": 5
+          }
+        ],
+        "errors": [],
+        "warnings": []
+      },
+      {
+        "theme": "madness",
+        "status": 200,
+        "samples": [
+          {
+            "label": "zoom",
+            "frames": 50,
+            "median": 33.30000000000018,
+            "p95": 33.400000000000546,
+            "p99": 66.69999999999982,
+            "max": 66.69999999999982,
+            "heap": 68750022,
+            "objects": 10
+          },
+          {
+            "label": "object",
+            "frames": 50,
+            "median": 33.19999999999982,
+            "p95": 33.400000000000546,
+            "p99": 83.30000000000018,
+            "max": 83.30000000000018,
+            "heap": 60764202,
+            "objects": 10
+          },
+          {
+            "label": "era",
+            "frames": 50,
+            "median": 16.700000000000728,
+            "p95": 33.400000000000546,
+            "p99": 133.29999999999927,
+            "max": 133.29999999999927,
+            "heap": 64480745,
+            "objects": 5
+          }
+        ],
+        "errors": [],
+        "warnings": []
+      }
+    ]
+  },
+  "sourceOfPriorCanvasTests": "../07.8-quality-assurance/CANVAS-PROFILING.json",
+  "limitations": [
+    "Before, desktop zoom was invoked via DOM because the control was visually hidden. It cannot validate visual parity of the work performed.",
+    "Laboratory samples do not establish stable frame rate or absence of memory leaks.",
+    "Pan, touch, reset and dossier were tested functionally. Theme appearances were verified separately."
+  ]
+}
