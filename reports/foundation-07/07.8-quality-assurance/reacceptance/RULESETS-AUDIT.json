@@ -1,0 +1,50 @@
+{
+  "status": "FAIL",
+  "command": "pnpm audit:rulesets",
+  "baselineDiagnostics": 6,
+  "diagnostics": [
+    "Поле внешнего источника внутри ветки правил 2024: app\\data\\dnd55e\\classFeatures2024.js",
+    "Прямая ссылка на 2014 внутри ветки 2024: app\\data\\dnd55e\\tools2024.js",
+    "Прямая ссылка на 2014 внутри ветки 2024: app\\pages\\dnd55e\\beads\\index.vue",
+    "Прямая ссылка на 2014 внутри ветки 2024: app\\pages\\dnd55e\\omens\\index.vue",
+    "Прямая ссылка на 2014 внутри ветки 2024: app\\pages\\dnd55e\\tea\\index.vue",
+    "Прямая ссылка на 2014 внутри ветки 2024: app\\pages\\dnd55e\\wrath\\index.vue"
+  ],
+  "triage": {
+    "status": "PASS",
+    "toolCatalogs": [
+      {
+        "name": "BEADS_2024",
+        "items": 35,
+        "legacyPaths": []
+      },
+      {
+        "name": "OMENS_2024",
+        "items": 35,
+        "legacyPaths": []
+      },
+      {
+        "name": "TEAS_2024",
+        "items": 35,
+        "legacyPaths": []
+      },
+      {
+        "name": "WRATHS_2024",
+        "items": 35,
+        "legacyPaths": []
+      }
+    ],
+    "metadata": {
+      "entries": 713,
+      "sourceUrls": [
+        "https://www.dndbeyond.com/sources/dnd/phb-2024",
+        "https://www.dndbeyond.com/sources/dnd/tcoe"
+      ],
+      "consumers": [
+        "app/data/dnd55e/classFeatures2024.js",
+        "app/pages/dnd55e/class-features.vue"
+      ],
+      "classPageReadsSourceUrl": false
+    }
+  }
+}

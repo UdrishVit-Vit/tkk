@@ -5,9 +5,17 @@ import { DND55E_FEATS as feats } from '../app/data/dnd55e/feats.js';
 import { FEATS_5E as legacy } from '../app/data/feats5e.js';
 import { ENOA_AUTHORED_FEATS_2014_V4 as authored2014 } from '../app/data/enoa-authored-feats-v4.js';
 const root='reports/enoa-backgrounds/batch-02/';
-const beforeText=fs.readFileSync(root+'backgrounds.js.before','utf8');
+// These author-approved publications supersede the V4 assignment snapshot.
+const publishedRevisions = new Map(['baraskus-foot', 'steppe-tiger'].map(id => [
+ id,
+ JSON.parse(fs.readFileSync(`proposals/enoa-backgrounds/${id}/proposal.json`, 'utf8'))
+]));
+const beforeText=fs.readFileSync(root+'backgrounds.js.before','utf8').replace(/\r\n/g,'\n');
 const marker='export const DND55E_BACKGROUNDS = ';
-const before=JSON.parse(beforeText.slice(beforeText.indexOf(marker)+marker.length,beforeText.indexOf('\n\nexport const DND55E_BACKGROUND_FEATS')).trim());
+const start=beforeText.indexOf(marker);
+const end=beforeText.indexOf('\n\nexport const DND55E_BACKGROUND_FEATS',start+marker.length);
+assert.ok(start>=0&&end>=0,'Background snapshot exports are missing');
+const before=JSON.parse(beforeText.slice(start+marker.length,end).trim());
 const reviewedBackgrounds=backgrounds.filter(b=>before.some(old=>old.id===b.id));
 // Author requested these complete revisions after the V4 assignment snapshot.
 const revised=new Map(['great-game-player','cradle-born','spiral-runner'].map(id=>{
@@ -15,6 +23,7 @@ const revised=new Map(['great-game-player','cradle-born','spiral-runner'].map(id
  const b=JSON.parse(fs.readFileSync(`proposals/enoa-backgrounds/${folder}/proposal.json`,'utf8')).background;
  return [id,{glossary:[],ties:[],...b,equipment:{...b.equipment,items:b.equipment.items.map(x=>({...x,label:x.title,note:x.note??''}))}}];
 }));
+for (const [id, publication] of publishedRevisions) revised.set(id, publication.background);
 assert.deepEqual(reviewedBackgrounds.map(b=>b.id),before.filter(b=>!['lifestone-wright','knot-scribe','sarban-drover'].includes(b.id)).map(b=>b.id));
 for(const b of reviewedBackgrounds){
  const old=before.find(x=>x.id===b.id);
@@ -24,6 +33,13 @@ for(const b of reviewedBackgrounds){
  assert.equal(f.category,'origin');assert.equal(f.source,'TVV');assert.equal(f.status,'Approved');
  assert.equal(f.title,b.feat.title);assert.deepEqual(f.relatedBackgrounds,[b.id]);assert.deepEqual(f.abilities,[]);
  const f14=authored2014.find(f=>f.relatedBackgrounds.includes(b.id));assert(f14,b.id+': missing 2014');
+ const publication = publishedRevisions.get(b.id);
+ if (publication) {
+  assert.deepEqual(f, publication.origin2024);
+  assert.deepEqual(f14, publication.feat2014);
+  assert.deepEqual(legacy.find(feat => feat.id === publication.feat2014.id), publication.feat2014);
+  continue;
+ }
  assert(f14.benefits.some(x=>x.includes('Максимум — 20')));
  assert(f14.intro.includes('Предыстория 2014 не выдаёт её автоматически'));
  if(['nagbo','norbu'].includes(b.id))assert.equal(f14.requirement,'Вирморожденные');

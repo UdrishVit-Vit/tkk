@@ -1,0 +1,1174 @@
+{
+  "routes": [
+    {
+      "route": "/",
+      "http": 200,
+      "pilot": false,
+      "status": "PASS"
+    },
+    {
+      "route": "/lore/pantheon",
+      "http": 200,
+      "pilot": false,
+      "status": "PASS"
+    },
+    {
+      "route": "/lore/pantheon/sadhiyary",
+      "http": 200,
+      "pilot": false,
+      "status": "PASS"
+    },
+    {
+      "route": "/lore/geography",
+      "http": 200,
+      "pilot": false,
+      "status": "PASS"
+    },
+    {
+      "route": "/dnd5e",
+      "http": 200,
+      "pilot": false,
+      "status": "PASS"
+    },
+    {
+      "route": "/dnd55e",
+      "http": 200,
+      "pilot": false,
+      "status": "PASS"
+    },
+    {
+      "route": "/pf2e",
+      "http": 200,
+      "pilot": false,
+      "status": "PASS"
+    },
+    {
+      "route": "/design-system",
+      "http": 404,
+      "pilot": false,
+      "status": "PASS"
+    },
+    {
+      "route": "/",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd55e",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd55e/backgrounds",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd55e/beads",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd55e/bestiary",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd55e/class-features",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd55e/classes",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd55e/classes/fighter",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "example"
+    },
+    {
+      "route": "/dnd55e/classes/wizard/school-of-fangs/familiars",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd55e/classes/wizard/school-of-fangs/implants",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd55e/equipment",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd55e/feats",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd55e/glossary",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd55e/magic-items",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd55e/omens",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd55e/species",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd55e/spells",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd55e/tea",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd55e/wrath",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/armor",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/backgrounds",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/beads",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/bestiary",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/class-features",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/classes/fighter",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "example"
+    },
+    {
+      "route": "/dnd5e/classes/wizard/school-of-fangs/familiars",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/classes/wizard/school-of-fangs/implants",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/equipment",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/feats",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/jewelry",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/magic-items",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/omens",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/action",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/active_class_features",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/artifacts",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/bonus_action",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/chases",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/combat",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/conditions_and_disease",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/creating_adventures",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/damage_and_attack",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/demonic_boons",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/downtime_activities",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/environment",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/epic_boons",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/equipment",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/experience",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/hits_death_rest",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/journey",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/language",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/magic_items",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/magical_phenomena",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/monster",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/move",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/multiclassing",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/origins",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/other_action",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/planar_travel",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/reaction",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/spells",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/stats_and_skills",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/supernatural_gifts",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/screens/traps",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/spells",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/tea",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/weapons",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/dnd5e/wrath",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/lore",
+      "status": "PASS",
+      "http": 200,
+      "pilot": true,
+      "expectedPilot": true,
+      "kind": "static"
+    },
+    {
+      "route": "/lore/animals",
+      "status": "PASS",
+      "http": 302,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/lore/calendar",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/lore/factions",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/lore/geography",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/lore/glossary",
+      "status": "PASS",
+      "http": 200,
+      "pilot": true,
+      "expectedPilot": true,
+      "kind": "static"
+    },
+    {
+      "route": "/lore/glossary/shamas",
+      "status": "PASS",
+      "http": 200,
+      "pilot": true,
+      "expectedPilot": true,
+      "kind": "example"
+    },
+    {
+      "route": "/lore/guilds",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/lore/history",
+      "status": "PASS",
+      "http": 200,
+      "pilot": true,
+      "expectedPilot": true,
+      "kind": "static"
+    },
+    {
+      "route": "/lore/history/epoha-lyudey",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "example"
+    },
+    {
+      "route": "/lore/names",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/lore/pantheon",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/lore/pantheon/sadhiyary",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "example"
+    },
+    {
+      "route": "/lore/plants",
+      "status": "PASS",
+      "http": 302,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/lore/shards",
+      "status": "PASS",
+      "http": 200,
+      "pilot": true,
+      "expectedPilot": true,
+      "kind": "static"
+    },
+    {
+      "route": "/lore/tales",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/lore/uzly",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/pf2e",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/pf2e/ancestries",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/pf2e/beads",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/pf2e/bestiary",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/pf2e/classes",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/pf2e/equipment",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/pf2e/glossary",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/pf2e/magic-items",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    },
+    {
+      "route": "/pf2e/spells",
+      "status": "PASS",
+      "http": 200,
+      "pilot": false,
+      "expectedPilot": false,
+      "kind": "static"
+    }
+  ],
+  "behavior": [
+    {
+      "name": "Atlas epochs and geometry bindings",
+      "status": "PASS",
+      "details": [
+        {
+          "id": "zhertva-purusha",
+          "nodes": [
+            "Искра",
+            "Ноа",
+            "Шамас",
+            "Дайя",
+            "Эри",
+            "Царство Чоку",
+            "Ману",
+            "Азрак",
+            "Ула"
+          ],
+          "transforms": 29,
+          "title": "Жертва Пуруша",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "id": "epoha-rassveta",
+          "nodes": [
+            "Искра",
+            "Ноа",
+            "Святилище",
+            "Шамас",
+            "Дайя",
+            "Эри",
+            "Дальние Чертоги",
+            "Царство Чоку",
+            "Ману",
+            "Азрак",
+            "Ула"
+          ],
+          "transforms": 38,
+          "title": "Эпоха Рассвета",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "id": "epoha-pererozhdeniya",
+          "nodes": [
+            "Искра",
+            "Тингир",
+            "Ноа",
+            "Лабиринт",
+            "Эноа",
+            "Шамас",
+            "Дайя",
+            "Эри",
+            "Дальние Чертоги",
+            "Царство Чоку",
+            "Ману",
+            "Азрак",
+            "Ула"
+          ],
+          "transforms": 50,
+          "title": "Эпоха Перерождения",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "id": "epoha-sveta",
+          "nodes": [
+            "Искра",
+            "Тингир",
+            "Ноа",
+            "Лабиринт",
+            "Эноа",
+            "Шамас",
+            "Ману",
+            "Дальние Чертоги",
+            "Карманы мира духов",
+            "Царство Чоку",
+            "Эри",
+            "Азрак",
+            "Ула"
+          ],
+          "transforms": 50,
+          "title": "Эпоха Света",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "id": "epoha-lyudey",
+          "nodes": [
+            "Искра",
+            "Тингир",
+            "Ноа",
+            "Лабиринт",
+            "Азрак",
+            "Шамас",
+            "Ула",
+            "Ману",
+            "Даскар",
+            "Осколок Иш’Кашим",
+            "Азар",
+            "Вар’Элор",
+            "Дальние Чертоги",
+            "Карманы мира духов",
+            "Царство Чоку",
+            "Эри"
+          ],
+          "transforms": 56,
+          "title": "Эпоха Людей",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "id": "epoha-vosstanovleniya",
+          "nodes": [
+            "Искра",
+            "Тингир",
+            "Ноа",
+            "Лабиринт",
+            "Шамас",
+            "Ману",
+            "Даскар",
+            "Осколок Иш’Кашим",
+            "Азар",
+            "Вар’Элор",
+            "Дальние Чертоги",
+            "Карманы мира духов",
+            "Царство Чоку",
+            "Эри"
+          ],
+          "transforms": 50,
+          "title": "Эпоха Восстановления",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "id": "vremya-vetrov",
+          "nodes": [
+            "Искра",
+            "Тингир",
+            "Ноа",
+            "Лабиринт",
+            "Шамас",
+            "Ману",
+            "Даскар",
+            "Осколок Иш’Кашим",
+            "Азар",
+            "Вар’Элор",
+            "Дальние Чертоги",
+            "Карманы мира духов",
+            "Царство Чоку",
+            "Эри"
+          ],
+          "transforms": 50,
+          "title": "Время Ветров",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "name": "Atlas actual link, modifiers and zoom",
+      "status": "PASS",
+      "details": {
+        "modifiedHrefs": [
+          {
+            "href": "/lore/shards?node=shamas",
+            "blocked": false
+          },
+          {
+            "href": "/lore/shards?node=manu"
+          }
+        ],
+        "zoom": true,
+        "escape": true
+      }
+    },
+    {
+      "name": "Glossary search, dossier and focus",
+      "status": "PASS",
+      "details": {
+        "entry": "shamas",
+        "connections": true
+      }
+    },
+    {
+      "name": "History links and print",
+      "status": "PASS",
+      "details": {
+        "atlasLinks": 7
+      }
+    },
+    {
+      "name": "Hub destinations and forced colors",
+      "status": "PASS",
+      "details": {
+        "routes": 10,
+        "forcedColors": true
+      }
+    },
+    {
+      "name": "No-cookie and legacy sepia SSR",
+      "status": "PASS",
+      "details": [
+        {
+          "route": "/lore",
+          "expected": "void",
+          "http": 200
+        },
+        {
+          "route": "/lore",
+          "expected": "shamas",
+          "http": 200
+        },
+        {
+          "route": "/lore/history",
+          "expected": "void",
+          "http": 200
+        },
+        {
+          "route": "/lore/history",
+          "expected": "shamas",
+          "http": 200
+        },
+        {
+          "route": "/lore/glossary",
+          "expected": "void",
+          "http": 200
+        },
+        {
+          "route": "/lore/glossary",
+          "expected": "shamas",
+          "http": 200
+        },
+        {
+          "route": "/lore/shards",
+          "expected": "void",
+          "http": 200
+        },
+        {
+          "route": "/lore/shards",
+          "expected": "shamas",
+          "http": 200
+        }
+      ]
+    },
+    {
+      "name": "Theme UI persistence and keyboard focus",
+      "status": "PASS",
+      "details": {
+        "theme": "shamas",
+        "persisted": true
+      }
+    },
+    {
+      "name": "Atlas mobile touch swipes and node list",
+      "status": "PASS",
+      "details": {
+        "nextEra": "epoha-lyudey",
+        "dpr": 2
+      }
+    },
+    {
+      "name": "Full history void",
+      "status": "PASS",
+      "details": {
+        "file": "state-void-history-full.png",
+        "page": "history",
+        "theme": "void",
+        "status": "PASS",
+        "height": 11409
+      }
+    },
+    {
+      "name": "Full history shamas",
+      "status": "PASS",
+      "details": {
+        "file": "state-shamas-history-full.png",
+        "page": "history",
+        "theme": "shamas",
+        "status": "PASS",
+        "height": 11409
+      }
+    },
+    {
+      "name": "Full history manu",
+      "status": "PASS",
+      "details": {
+        "file": "state-manu-history-full.png",
+        "page": "history",
+        "theme": "manu",
+        "status": "PASS",
+        "height": 11409
+      }
+    },
+    {
+      "name": "Full history madness",
+      "status": "PASS",
+      "details": {
+        "file": "state-madness-history-full.png",
+        "page": "history",
+        "theme": "madness",
+        "status": "PASS",
+        "height": 11409
+      }
+    }
+  ],
+  "node": [
+    {
+      "name": "Existing Node tests other than inherited snapshot failures",
+      "status": "PASS",
+      "details": "18 passed. Two independent historical checks are listed separately."
+    },
+    {
+      "name": "Authored feats snapshot",
+      "status": "FAIL",
+      "details": "CRLF parsing corrected, then baraskus-foot differs from the archived approval snapshot."
+    },
+    {
+      "name": "House of Knots snapshot",
+      "status": "FAIL",
+      "details": "baraskus-foot differs from the archived approval snapshot."
+    },
+    {
+      "name": "Lore validation",
+      "status": "NOT_RUN",
+      "details": "Five existing knowledge validation warnings are recorded in the console run."
+    },
+    {
+      "name": "Rulesets boundary audit",
+      "status": "FAIL",
+      "details": "Package script pnpm audit:rulesets."
+    },
+    {
+      "name": "lint / typecheck package commands",
+      "status": "NOT_APPLICABLE",
+      "details": "No lint or typecheck command is declared in package.json on this branch."
+    }
+  ],
+  "scope": {
+    "id": "3dc92339331faec609c139196d737b4a2ecfdac5",
+    "checkpoint": "463cb76c059a3552cfd7ad6e7d46c7f21a0cd482",
+    "branch": "design/fractal-weave",
+    "head": "463cb76c059a3552cfd7ad6e7d46c7f21a0cd482",
+    "main": "3dc92339331faec609c139196d737b4a2ecfdac5",
+    "atlasCheckpoint": "BLOCKED",
+    "originalUntrackedCount": 75
+  }
+}

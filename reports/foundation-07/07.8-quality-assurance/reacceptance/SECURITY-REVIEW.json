@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "scope": "source diff relative to 3dc9233 and current local client JS if present",
+  "checkedSourcePaths": 28,
+  "tokenPatterns": [
+    "privateKey",
+    "githubToken",
+    "awsKeyId",
+    "openAIToken"
+  ],
+  "newTokenPatternMatches": [],
+  "newCredentialPaths": 0,
+  "packageManifestAndLockUnchanged": true,
+  "trackedServerOrMiddlewareFiles": 0,
+  "bundle": {
+    "status": "PASS",
+    "scannedJs": 304,
+    "patternMatches": []
+  },
+  "limits": "Heuristic search only. No secrets, values or contents are included. Production and external advisory service were not queried."
+}

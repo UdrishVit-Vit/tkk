@@ -1,0 +1,91 @@
+{
+  "status": "PASS",
+  "original": "3dc92339331faec609c139196d737b4a2ecfdac5",
+  "originalNodeResources": 51,
+  "changedOriginalNodePaths": [],
+  "geometry": [
+    {
+      "path": "app/components/LoreCelestialKnot.vue",
+      "pathsAndTransforms": 28,
+      "geometryUnchanged": true
+    },
+    {
+      "path": "app/components/LoreShardEpochs.vue",
+      "pathsAndTransforms": 50,
+      "geometryUnchanged": true
+    },
+    {
+      "path": "app/components/LoreShardBoundary.vue",
+      "pathsAndTransforms": 0,
+      "geometryUnchanged": true
+    }
+  ],
+  "digests": [
+    {
+      "path": "public/assets/nodes/shards-lore.svg",
+      "sha256": "ce61e598ba2a0e6a9360e02fa77e3858684014347e48e0324f0d1faf73432f16",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/calendar-lore.svg",
+      "sha256": "d6130c96ab9eca35ee9952927e8ac96a05338630e6574edf9f82b93169769b22",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/tales/istoriya-bastarda-tashnagara.svg",
+      "sha256": "c2a2541a8327232e958ed9f9e6de2248cb9909c334bd4d35c73d5a252127ce3f",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/tales/istoriya-broshennyh-detey.svg",
+      "sha256": "401769cf39a7c3c834012ef8c717041b9e0f185b6d86829bb345aba463429154",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/tales/istoriya-zolotogo-bryuha.svg",
+      "sha256": "84fb6ab22a1dc4accca0bee27ddc5e25ffa5a483e8cb67b7c16151a7e3f32b91",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/tales/legenda-korolya-boli.svg",
+      "sha256": "8ddfd67b4215aa8e0f1227cfa6a9bb428ee7a8f505e4a2d2d2865fb97beff93a",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/tales/legenda-o-glupom-kobolde.svg",
+      "sha256": "ff915bdc944a6123c66ad67b21da1cbb54c38b044d3ff869834895e656d5113f",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/tales/legenda-o-proroke-i-zvere.svg",
+      "sha256": "3412ed447a48e1c0adedb936e5041ea4585ee3d7430664cf6c1c0716b8b8324c",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/tales/malchik-i-bagrovyy-bizon.svg",
+      "sha256": "eaf63a6a265a70a172f59c499d9e27de370c4be2d887a846b4774b08d9fb98e2",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/tales/skazka-o-fokusnike-i-ilbesh.svg",
+      "sha256": "73e46d0c09fa0786882f024d5160155ba52420316ad7f225b231394d749b311d",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/tales/skazka-o-zapretnoy-lyubvi-eosa.svg",
+      "sha256": "0e1c658a32447e61786b8fde84de9cc06bf039a401494b895aa9d0d3e3ee0550",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/tales/vechnaya-ohota.svg",
+      "sha256": "10c85ef3fe602b8e4855cd48c7f99cabf962492ce604c463f32fd421198e1b8a",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/tales/vsadnik-belogo-tahara.svg",
+      "sha256": "4bd64ccedeaa8dc75e41f77459f61c3078341469109436e770f7fb173f8b2747",
+      "unchanged": true
+    }
+  ],
+  "browserSvgChecks": "See QA-RESULTS.json"
+}

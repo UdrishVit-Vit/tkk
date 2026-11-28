@@ -1,0 +1,7351 @@
+{
+  "readiness": "READY",
+  "sourceRevision": "f480fe801045df18e40fb5853fd19ebe49429ce0",
+  "history": [
+    "527b9ed feat(design): integrate fractal weave semantic tokens and themes",
+    "1df27b6 feat(lore): add fractal weave graphic identity",
+    "d160cbe feat(lore): integrate fractal weave living hub and thematic threads",
+    "058f971 feat(lore): integrate fractal weave living chronicle and editorial composition",
+    "463cb76 feat(lore): integrate fractal weave knowledge archive and semantic navigation",
+    "f480fe8 feat(lore): integrate fractal weave living atlas and cosmological exploration"
+  ],
+  "productionBuild": {
+    "status": "PASS",
+    "exitCode": 0,
+    "environment": "Windows x64, localhost preview with TKK_POSTGRES=0",
+    "command": "pnpm build",
+    "nitroSize": "63.2 MB (20.3 MB gzip)"
+  },
+  "suite": {
+    "status": "PASS",
+    "initial": {
+      "pass": 21,
+      "fail": 2,
+      "total": 23
+    },
+    "final": {
+      "pass": 23,
+      "fail": 0,
+      "total": 23
+    },
+    "command": "node --test scripts/test-*.mjs"
+  },
+  "coverage": {
+    "matrix": true,
+    "themeTokens": true,
+    "screenshots": true,
+    "atlas": true,
+    "functional": true,
+    "ssr": true,
+    "smoke": true,
+    "historyCapture": true,
+    "productionBrowser": true,
+    "static": true
+  },
+  "totals": {
+    "PASS": 310,
+    "FAIL": 1,
+    "BLOCKED": 2,
+    "NOT_RUN": 5,
+    "NOT_APPLICABLE": 0
+  },
+  "openDefects": {
+    "P0": 0,
+    "P1": 0,
+    "P2": 2,
+    "P3": 0
+  },
+  "limits": [
+    {
+      "id": "FIREFOX",
+      "status": "BLOCKED",
+      "reason": "Предыдущая попытка автоматизации заблокирована проверкой доступа при внешнем запросе браузера. В этот прогон включён Chromium."
+    },
+    {
+      "id": "AUTHENTICATED",
+      "status": "BLOCKED",
+      "reason": "Авторизованные сценарии без изолированной тестовой учётной записи не проверены."
+    },
+    {
+      "id": "WEBKIT",
+      "status": "NOT_RUN",
+      "reason": "Отдельный прогон WebKit и Safari."
+    },
+    {
+      "id": "HARDWARE",
+      "status": "NOT_RUN",
+      "reason": "Сенсорный ввод и системные настройки на физических устройствах."
+    },
+    {
+      "id": "SCREEN-READER",
+      "status": "NOT_RUN",
+      "reason": "Ручной проход со скринридером."
+    },
+    {
+      "id": "LINUX-STAGING",
+      "status": "NOT_RUN",
+      "reason": "Сборка и эксплуатационная проверка Linux Staging требуют отдельного этапа."
+    },
+    {
+      "id": "LONG-PAUSE-CAUSE",
+      "status": "NOT_RUN",
+      "reason": "Причина редких пауз в раннем отчёте 07.4 требует трассировки главного потока и сборки мусора."
+    }
+  ],
+  "browser": "Chrome/158.0.8127.37",
+  "origin": "http://127.0.0.1:3102",
+  "colorMismatches": [],
+  "matrix": [
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "void",
+      "width": 390,
+      "height": 844,
+      "file": "lore-hub-void-390.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "void",
+      "width": 768,
+      "height": 1024,
+      "file": "lore-hub-void-768.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "void",
+      "width": 1440,
+      "height": 900,
+      "file": "lore-hub-void-1440.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "void",
+      "width": 1920,
+      "height": 1080,
+      "file": "lore-hub-void-1920.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "void",
+      "width": 320,
+      "height": 690,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 320,
+        "height": 690,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "void",
+      "width": 360,
+      "height": 780,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 360,
+        "height": 780,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "void",
+      "width": 1024,
+      "height": 768,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "void",
+      "width": 1280,
+      "height": 800,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1280,
+        "height": 800,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "void",
+      "width": 2560,
+      "height": 1440,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 2560,
+        "height": 1440,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "void",
+      "width": 390,
+      "height": 844,
+      "file": "lore-history-void-390.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "void",
+      "width": 768,
+      "height": 1024,
+      "file": "lore-history-void-768.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "void",
+      "width": 1440,
+      "height": 900,
+      "file": "lore-history-void-1440.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "void",
+      "width": 1920,
+      "height": 1080,
+      "file": "lore-history-void-1920.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "void",
+      "width": 320,
+      "height": 690,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 320,
+        "height": 690,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "void",
+      "width": 360,
+      "height": 780,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 360,
+        "height": 780,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "void",
+      "width": 1024,
+      "height": 768,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "void",
+      "width": 1280,
+      "height": 800,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1280,
+        "height": 800,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "void",
+      "width": 2560,
+      "height": 1440,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 2560,
+        "height": 1440,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "void",
+      "width": 390,
+      "height": 844,
+      "file": "lore-glossary-void-390.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "void",
+      "width": 768,
+      "height": 1024,
+      "file": "lore-glossary-void-768.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "void",
+      "width": 1440,
+      "height": 900,
+      "file": "lore-glossary-void-1440.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "void",
+      "width": 1920,
+      "height": 1080,
+      "file": "lore-glossary-void-1920.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "void",
+      "width": 320,
+      "height": 690,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 320,
+        "height": 690,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "void",
+      "width": 360,
+      "height": 780,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 360,
+        "height": 780,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "void",
+      "width": 1024,
+      "height": 768,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "void",
+      "width": 1280,
+      "height": 800,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1280,
+        "height": 800,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "void",
+      "width": 2560,
+      "height": 1440,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 2560,
+        "height": 1440,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "void",
+      "width": 390,
+      "height": 844,
+      "file": "lore-shards-void-390.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "void",
+      "width": 768,
+      "height": 1024,
+      "file": "lore-shards-void-768.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "void",
+      "width": 1440,
+      "height": 900,
+      "file": "lore-shards-void-1440.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "void",
+      "width": 1920,
+      "height": 1080,
+      "file": "lore-shards-void-1920.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "void",
+      "width": 320,
+      "height": 690,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 320,
+        "height": 690,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "void",
+      "width": 360,
+      "height": 780,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 360,
+        "height": 780,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "void",
+      "width": 1024,
+      "height": 768,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "void",
+      "width": 1280,
+      "height": 800,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1280,
+        "height": 800,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "void",
+      "width": 2560,
+      "height": 1440,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 2560,
+        "height": 1440,
+        "dpr": 1,
+        "theme": "void",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#0B0C12",
+        "ink": "#E8E8EF"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "shamas",
+      "width": 390,
+      "height": 844,
+      "file": "lore-hub-shamas-390.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "shamas",
+      "width": 768,
+      "height": 1024,
+      "file": "lore-hub-shamas-768.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "shamas",
+      "width": 1440,
+      "height": 900,
+      "file": "lore-hub-shamas-1440.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "shamas",
+      "width": 1920,
+      "height": 1080,
+      "file": "lore-hub-shamas-1920.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "shamas",
+      "width": 320,
+      "height": 690,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 320,
+        "height": 690,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "shamas",
+      "width": 360,
+      "height": 780,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 360,
+        "height": 780,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "shamas",
+      "width": 1024,
+      "height": 768,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "shamas",
+      "width": 1280,
+      "height": 800,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1280,
+        "height": 800,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "shamas",
+      "width": 2560,
+      "height": 1440,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 2560,
+        "height": 1440,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "shamas",
+      "width": 390,
+      "height": 844,
+      "file": "lore-history-shamas-390.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "shamas",
+      "width": 768,
+      "height": 1024,
+      "file": "lore-history-shamas-768.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "shamas",
+      "width": 1440,
+      "height": 900,
+      "file": "lore-history-shamas-1440.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "shamas",
+      "width": 1920,
+      "height": 1080,
+      "file": "lore-history-shamas-1920.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "shamas",
+      "width": 320,
+      "height": 690,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 320,
+        "height": 690,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "shamas",
+      "width": 360,
+      "height": 780,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 360,
+        "height": 780,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "shamas",
+      "width": 1024,
+      "height": 768,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "shamas",
+      "width": 1280,
+      "height": 800,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1280,
+        "height": 800,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "shamas",
+      "width": 2560,
+      "height": 1440,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 2560,
+        "height": 1440,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "shamas",
+      "width": 390,
+      "height": 844,
+      "file": "lore-glossary-shamas-390.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "shamas",
+      "width": 768,
+      "height": 1024,
+      "file": "lore-glossary-shamas-768.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "shamas",
+      "width": 1440,
+      "height": 900,
+      "file": "lore-glossary-shamas-1440.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "shamas",
+      "width": 1920,
+      "height": 1080,
+      "file": "lore-glossary-shamas-1920.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "shamas",
+      "width": 320,
+      "height": 690,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 320,
+        "height": 690,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "shamas",
+      "width": 360,
+      "height": 780,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 360,
+        "height": 780,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "shamas",
+      "width": 1024,
+      "height": 768,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "shamas",
+      "width": 1280,
+      "height": 800,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1280,
+        "height": 800,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "shamas",
+      "width": 2560,
+      "height": 1440,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 2560,
+        "height": 1440,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "shamas",
+      "width": 390,
+      "height": 844,
+      "file": "lore-shards-shamas-390.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "shamas",
+      "width": 768,
+      "height": 1024,
+      "file": "lore-shards-shamas-768.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "shamas",
+      "width": 1440,
+      "height": 900,
+      "file": "lore-shards-shamas-1440.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "shamas",
+      "width": 1920,
+      "height": 1080,
+      "file": "lore-shards-shamas-1920.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "shamas",
+      "width": 320,
+      "height": 690,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 320,
+        "height": 690,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "shamas",
+      "width": 360,
+      "height": 780,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 360,
+        "height": 780,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "shamas",
+      "width": 1024,
+      "height": 768,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "shamas",
+      "width": 1280,
+      "height": 800,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1280,
+        "height": 800,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "shamas",
+      "width": 2560,
+      "height": 1440,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 2560,
+        "height": 1440,
+        "dpr": 1,
+        "theme": "shamas",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F3E4C6",
+        "ink": "#422A1C"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "manu",
+      "width": 390,
+      "height": 844,
+      "file": "lore-hub-manu-390.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "manu",
+      "width": 768,
+      "height": 1024,
+      "file": "lore-hub-manu-768.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "manu",
+      "width": 1440,
+      "height": 900,
+      "file": "lore-hub-manu-1440.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "manu",
+      "width": 1920,
+      "height": 1080,
+      "file": "lore-hub-manu-1920.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "manu",
+      "width": 320,
+      "height": 690,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 320,
+        "height": 690,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "manu",
+      "width": 360,
+      "height": 780,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 360,
+        "height": 780,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "manu",
+      "width": 1024,
+      "height": 768,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "manu",
+      "width": 1280,
+      "height": 800,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1280,
+        "height": 800,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "manu",
+      "width": 2560,
+      "height": 1440,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 2560,
+        "height": 1440,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "manu",
+      "width": 390,
+      "height": 844,
+      "file": "lore-history-manu-390.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "manu",
+      "width": 768,
+      "height": 1024,
+      "file": "lore-history-manu-768.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "manu",
+      "width": 1440,
+      "height": 900,
+      "file": "lore-history-manu-1440.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "manu",
+      "width": 1920,
+      "height": 1080,
+      "file": "lore-history-manu-1920.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "manu",
+      "width": 320,
+      "height": 690,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 320,
+        "height": 690,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "manu",
+      "width": 360,
+      "height": 780,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 360,
+        "height": 780,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "manu",
+      "width": 1024,
+      "height": 768,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "manu",
+      "width": 1280,
+      "height": 800,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1280,
+        "height": 800,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "manu",
+      "width": 2560,
+      "height": 1440,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 2560,
+        "height": 1440,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "manu",
+      "width": 390,
+      "height": 844,
+      "file": "lore-glossary-manu-390.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "manu",
+      "width": 768,
+      "height": 1024,
+      "file": "lore-glossary-manu-768.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "manu",
+      "width": 1440,
+      "height": 900,
+      "file": "lore-glossary-manu-1440.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "manu",
+      "width": 1920,
+      "height": 1080,
+      "file": "lore-glossary-manu-1920.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "manu",
+      "width": 320,
+      "height": 690,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 320,
+        "height": 690,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "manu",
+      "width": 360,
+      "height": 780,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 360,
+        "height": 780,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "manu",
+      "width": 1024,
+      "height": 768,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "manu",
+      "width": 1280,
+      "height": 800,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1280,
+        "height": 800,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "manu",
+      "width": 2560,
+      "height": 1440,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 2560,
+        "height": 1440,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "manu",
+      "width": 390,
+      "height": 844,
+      "file": "lore-shards-manu-390.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "manu",
+      "width": 768,
+      "height": 1024,
+      "file": "lore-shards-manu-768.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "manu",
+      "width": 1440,
+      "height": 900,
+      "file": "lore-shards-manu-1440.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "manu",
+      "width": 1920,
+      "height": 1080,
+      "file": "lore-shards-manu-1920.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "manu",
+      "width": 320,
+      "height": 690,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 320,
+        "height": 690,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "manu",
+      "width": 360,
+      "height": 780,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 360,
+        "height": 780,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "manu",
+      "width": 1024,
+      "height": 768,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "manu",
+      "width": 1280,
+      "height": 800,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1280,
+        "height": 800,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "manu",
+      "width": 2560,
+      "height": 1440,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 2560,
+        "height": 1440,
+        "dpr": 1,
+        "theme": "manu",
+        "design": "fractal-weave",
+        "scheme": "light",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#F1F3F7",
+        "ink": "#283649"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "madness",
+      "width": 390,
+      "height": 844,
+      "file": "lore-hub-madness-390.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "madness",
+      "width": 768,
+      "height": 1024,
+      "file": "lore-hub-madness-768.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "madness",
+      "width": 1440,
+      "height": 900,
+      "file": "lore-hub-madness-1440.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "madness",
+      "width": 1920,
+      "height": 1080,
+      "file": "lore-hub-madness-1920.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "madness",
+      "width": 320,
+      "height": 690,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 320,
+        "height": 690,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "madness",
+      "width": 360,
+      "height": 780,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 360,
+        "height": 780,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "madness",
+      "width": 1024,
+      "height": 768,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "madness",
+      "width": 1280,
+      "height": 800,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1280,
+        "height": 800,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "hub",
+      "route": "/lore",
+      "theme": "madness",
+      "width": 2560,
+      "height": 1440,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 2560,
+        "height": 1440,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Lore"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "madness",
+      "width": 390,
+      "height": 844,
+      "file": "lore-history-madness-390.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "madness",
+      "width": 768,
+      "height": 1024,
+      "file": "lore-history-madness-768.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "madness",
+      "width": 1440,
+      "height": 900,
+      "file": "lore-history-madness-1440.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "madness",
+      "width": 1920,
+      "height": 1080,
+      "file": "lore-history-madness-1920.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "madness",
+      "width": 320,
+      "height": 690,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 320,
+        "height": 690,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "madness",
+      "width": 360,
+      "height": 780,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 360,
+        "height": 780,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "madness",
+      "width": 1024,
+      "height": 768,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "madness",
+      "width": 1280,
+      "height": 800,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1280,
+        "height": 800,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "history",
+      "route": "/lore/history",
+      "theme": "madness",
+      "width": 2560,
+      "height": 1440,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 2560,
+        "height": 1440,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Нить Башни Мафраш"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "madness",
+      "width": 390,
+      "height": 844,
+      "file": "lore-glossary-madness-390.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "madness",
+      "width": 768,
+      "height": 1024,
+      "file": "lore-glossary-madness-768.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "madness",
+      "width": 1440,
+      "height": 900,
+      "file": "lore-glossary-madness-1440.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "madness",
+      "width": 1920,
+      "height": 1080,
+      "file": "lore-glossary-madness-1920.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "madness",
+      "width": 320,
+      "height": 690,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 320,
+        "height": 690,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "madness",
+      "width": 360,
+      "height": 780,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 360,
+        "height": 780,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "madness",
+      "width": 1024,
+      "height": 768,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "madness",
+      "width": 1280,
+      "height": 800,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1280,
+        "height": 800,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "glossary",
+      "route": "/lore/glossary",
+      "theme": "madness",
+      "width": 2560,
+      "height": 1440,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 2560,
+        "height": 1440,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Глоссарий Эноа"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "madness",
+      "width": 390,
+      "height": 844,
+      "file": "lore-shards-madness-390.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "madness",
+      "width": 768,
+      "height": 1024,
+      "file": "lore-shards-madness-768.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 768,
+        "height": 1024,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "madness",
+      "width": 1440,
+      "height": 900,
+      "file": "lore-shards-madness-1440.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "madness",
+      "width": 1920,
+      "height": 1080,
+      "file": "lore-shards-madness-1920.png",
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "madness",
+      "width": 320,
+      "height": 690,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 320,
+        "height": 690,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "madness",
+      "width": 360,
+      "height": 780,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 360,
+        "height": 780,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "madness",
+      "width": 1024,
+      "height": 768,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1024,
+        "height": 768,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "madness",
+      "width": 1280,
+      "height": 800,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 1280,
+        "height": 800,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    },
+    {
+      "page": "shards",
+      "route": "/lore/shards",
+      "theme": "madness",
+      "width": 2560,
+      "height": 1440,
+      "status": "PASS",
+      "http": 200,
+      "data": {
+        "width": 2560,
+        "height": 1440,
+        "dpr": 1,
+        "theme": "madness",
+        "design": "fractal-weave",
+        "scheme": "dark",
+        "over": 0,
+        "h1": [
+          "Осколки"
+        ],
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "duplicateSvgIds": [],
+        "unresolved": [],
+        "canvas": "#181329",
+        "ink": "#F1EAFB"
+      },
+      "errors": [],
+      "vueWarnings": 0
+    }
+  ],
+  "ssr": [
+    {
+      "page": "/lore",
+      "theme": "void",
+      "status": "PASS",
+      "http": 200
+    },
+    {
+      "page": "/lore/history",
+      "theme": "void",
+      "status": "PASS",
+      "http": 200
+    },
+    {
+      "page": "/lore/glossary",
+      "theme": "void",
+      "status": "PASS",
+      "http": 200
+    },
+    {
+      "page": "/lore/shards",
+      "theme": "void",
+      "status": "PASS",
+      "http": 200
+    },
+    {
+      "page": "/lore",
+      "theme": "shamas",
+      "status": "PASS",
+      "http": 200
+    },
+    {
+      "page": "/lore/history",
+      "theme": "shamas",
+      "status": "PASS",
+      "http": 200
+    },
+    {
+      "page": "/lore/glossary",
+      "theme": "shamas",
+      "status": "PASS",
+      "http": 200
+    },
+    {
+      "page": "/lore/shards",
+      "theme": "shamas",
+      "status": "PASS",
+      "http": 200
+    },
+    {
+      "page": "/lore",
+      "theme": "manu",
+      "status": "PASS",
+      "http": 200
+    },
+    {
+      "page": "/lore/history",
+      "theme": "manu",
+      "status": "PASS",
+      "http": 200
+    },
+    {
+      "page": "/lore/glossary",
+      "theme": "manu",
+      "status": "PASS",
+      "http": 200
+    },
+    {
+      "page": "/lore/shards",
+      "theme": "manu",
+      "status": "PASS",
+      "http": 200
+    },
+    {
+      "page": "/lore",
+      "theme": "madness",
+      "status": "PASS",
+      "http": 200
+    },
+    {
+      "page": "/lore/history",
+      "theme": "madness",
+      "status": "PASS",
+      "http": 200
+    },
+    {
+      "page": "/lore/glossary",
+      "theme": "madness",
+      "status": "PASS",
+      "http": 200
+    },
+    {
+      "page": "/lore/shards",
+      "theme": "madness",
+      "status": "PASS",
+      "http": 200
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "Atlas epochs and geometry bindings",
+      "status": "PASS",
+      "details": [
+        {
+          "theme": "void",
+          "id": "zhertva-purusha",
+          "nodes": [
+            "Искра",
+            "Ноа",
+            "Шамас",
+            "Дайя",
+            "Эри",
+            "Царство Чоку",
+            "Ману",
+            "Азрак",
+            "Ула"
+          ],
+          "transforms": 29,
+          "title": "Жертва Пуруша",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "void",
+          "id": "epoha-rassveta",
+          "nodes": [
+            "Искра",
+            "Ноа",
+            "Святилище",
+            "Шамас",
+            "Дайя",
+            "Эри",
+            "Дальние Чертоги",
+            "Царство Чоку",
+            "Ману",
+            "Азрак",
+            "Ула"
+          ],
+          "transforms": 38,
+          "title": "Эпоха Рассвета",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "void",
+          "id": "epoha-pererozhdeniya",
+          "nodes": [
+            "Искра",
+            "Тингир",
+            "Ноа",
+            "Лабиринт",
+            "Эноа",
+            "Шамас",
+            "Дайя",
+            "Эри",
+            "Дальние Чертоги",
+            "Царство Чоку",
+            "Ману",
+            "Азрак",
+            "Ула"
+          ],
+          "transforms": 50,
+          "title": "Эпоха Перерождения",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "void",
+          "id": "epoha-sveta",
+          "nodes": [
+            "Искра",
+            "Тингир",
+            "Ноа",
+            "Лабиринт",
+            "Эноа",
+            "Шамас",
+            "Ману",
+            "Дальние Чертоги",
+            "Карманы мира духов",
+            "Царство Чоку",
+            "Эри",
+            "Азрак",
+            "Ула"
+          ],
+          "transforms": 50,
+          "title": "Эпоха Света",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "void",
+          "id": "epoha-lyudey",
+          "nodes": [
+            "Искра",
+            "Тингир",
+            "Ноа",
+            "Лабиринт",
+            "Азрак",
+            "Шамас",
+            "Ула",
+            "Ману",
+            "Даскар",
+            "Осколок Иш’Кашим",
+            "Азар",
+            "Вар’Элор",
+            "Дальние Чертоги",
+            "Карманы мира духов",
+            "Царство Чоку",
+            "Эри"
+          ],
+          "transforms": 56,
+          "title": "Эпоха Людей",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "void",
+          "id": "epoha-vosstanovleniya",
+          "nodes": [
+            "Искра",
+            "Тингир",
+            "Ноа",
+            "Лабиринт",
+            "Шамас",
+            "Ману",
+            "Даскар",
+            "Осколок Иш’Кашим",
+            "Азар",
+            "Вар’Элор",
+            "Дальние Чертоги",
+            "Карманы мира духов",
+            "Царство Чоку",
+            "Эри"
+          ],
+          "transforms": 50,
+          "title": "Эпоха Восстановления",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "void",
+          "id": "vremya-vetrov",
+          "nodes": [
+            "Искра",
+            "Тингир",
+            "Ноа",
+            "Лабиринт",
+            "Шамас",
+            "Ману",
+            "Даскар",
+            "Осколок Иш’Кашим",
+            "Азар",
+            "Вар’Элор",
+            "Дальние Чертоги",
+            "Карманы мира духов",
+            "Царство Чоку",
+            "Эри"
+          ],
+          "transforms": 50,
+          "title": "Время Ветров",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "shamas",
+          "id": "zhertva-purusha",
+          "nodes": [
+            "Искра",
+            "Ноа",
+            "Шамас",
+            "Дайя",
+            "Эри",
+            "Царство Чоку",
+            "Ману",
+            "Азрак",
+            "Ула"
+          ],
+          "transforms": 29,
+          "title": "Жертва Пуруша",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "shamas",
+          "id": "epoha-rassveta",
+          "nodes": [
+            "Искра",
+            "Ноа",
+            "Святилище",
+            "Шамас",
+            "Дайя",
+            "Эри",
+            "Дальние Чертоги",
+            "Царство Чоку",
+            "Ману",
+            "Азрак",
+            "Ула"
+          ],
+          "transforms": 38,
+          "title": "Эпоха Рассвета",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "shamas",
+          "id": "epoha-pererozhdeniya",
+          "nodes": [
+            "Искра",
+            "Тингир",
+            "Ноа",
+            "Лабиринт",
+            "Эноа",
+            "Шамас",
+            "Дайя",
+            "Эри",
+            "Дальние Чертоги",
+            "Царство Чоку",
+            "Ману",
+            "Азрак",
+            "Ула"
+          ],
+          "transforms": 50,
+          "title": "Эпоха Перерождения",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "shamas",
+          "id": "epoha-sveta",
+          "nodes": [
+            "Искра",
+            "Тингир",
+            "Ноа",
+            "Лабиринт",
+            "Эноа",
+            "Шамас",
+            "Ману",
+            "Дальние Чертоги",
+            "Карманы мира духов",
+            "Царство Чоку",
+            "Эри",
+            "Азрак",
+            "Ула"
+          ],
+          "transforms": 50,
+          "title": "Эпоха Света",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "shamas",
+          "id": "epoha-lyudey",
+          "nodes": [
+            "Искра",
+            "Тингир",
+            "Ноа",
+            "Лабиринт",
+            "Азрак",
+            "Шамас",
+            "Ула",
+            "Ману",
+            "Даскар",
+            "Осколок Иш’Кашим",
+            "Азар",
+            "Вар’Элор",
+            "Дальние Чертоги",
+            "Карманы мира духов",
+            "Царство Чоку",
+            "Эри"
+          ],
+          "transforms": 56,
+          "title": "Эпоха Людей",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "shamas",
+          "id": "epoha-vosstanovleniya",
+          "nodes": [
+            "Искра",
+            "Тингир",
+            "Ноа",
+            "Лабиринт",
+            "Шамас",
+            "Ману",
+            "Даскар",
+            "Осколок Иш’Кашим",
+            "Азар",
+            "Вар’Элор",
+            "Дальние Чертоги",
+            "Карманы мира духов",
+            "Царство Чоку",
+            "Эри"
+          ],
+          "transforms": 50,
+          "title": "Эпоха Восстановления",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "shamas",
+          "id": "vremya-vetrov",
+          "nodes": [
+            "Искра",
+            "Тингир",
+            "Ноа",
+            "Лабиринт",
+            "Шамас",
+            "Ману",
+            "Даскар",
+            "Осколок Иш’Кашим",
+            "Азар",
+            "Вар’Элор",
+            "Дальние Чертоги",
+            "Карманы мира духов",
+            "Царство Чоку",
+            "Эри"
+          ],
+          "transforms": 50,
+          "title": "Время Ветров",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "manu",
+          "id": "zhertva-purusha",
+          "nodes": [
+            "Искра",
+            "Ноа",
+            "Шамас",
+            "Дайя",
+            "Эри",
+            "Царство Чоку",
+            "Ману",
+            "Азрак",
+            "Ула"
+          ],
+          "transforms": 29,
+          "title": "Жертва Пуруша",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "manu",
+          "id": "epoha-rassveta",
+          "nodes": [
+            "Искра",
+            "Ноа",
+            "Святилище",
+            "Шамас",
+            "Дайя",
+            "Эри",
+            "Дальние Чертоги",
+            "Царство Чоку",
+            "Ману",
+            "Азрак",
+            "Ула"
+          ],
+          "transforms": 38,
+          "title": "Эпоха Рассвета",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "manu",
+          "id": "epoha-pererozhdeniya",
+          "nodes": [
+            "Искра",
+            "Тингир",
+            "Ноа",
+            "Лабиринт",
+            "Эноа",
+            "Шамас",
+            "Дайя",
+            "Эри",
+            "Дальние Чертоги",
+            "Царство Чоку",
+            "Ману",
+            "Азрак",
+            "Ула"
+          ],
+          "transforms": 50,
+          "title": "Эпоха Перерождения",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "manu",
+          "id": "epoha-sveta",
+          "nodes": [
+            "Искра",
+            "Тингир",
+            "Ноа",
+            "Лабиринт",
+            "Эноа",
+            "Шамас",
+            "Ману",
+            "Дальние Чертоги",
+            "Карманы мира духов",
+            "Царство Чоку",
+            "Эри",
+            "Азрак",
+            "Ула"
+          ],
+          "transforms": 50,
+          "title": "Эпоха Света",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "manu",
+          "id": "epoha-lyudey",
+          "nodes": [
+            "Искра",
+            "Тингир",
+            "Ноа",
+            "Лабиринт",
+            "Азрак",
+            "Шамас",
+            "Ула",
+            "Ману",
+            "Даскар",
+            "Осколок Иш’Кашим",
+            "Азар",
+            "Вар’Элор",
+            "Дальние Чертоги",
+            "Карманы мира духов",
+            "Царство Чоку",
+            "Эри"
+          ],
+          "transforms": 56,
+          "title": "Эпоха Людей",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "manu",
+          "id": "epoha-vosstanovleniya",
+          "nodes": [
+            "Искра",
+            "Тингир",
+            "Ноа",
+            "Лабиринт",
+            "Шамас",
+            "Ману",
+            "Даскар",
+            "Осколок Иш’Кашим",
+            "Азар",
+            "Вар’Элор",
+            "Дальние Чертоги",
+            "Карманы мира духов",
+            "Царство Чоку",
+            "Эри"
+          ],
+          "transforms": 50,
+          "title": "Эпоха Восстановления",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "manu",
+          "id": "vremya-vetrov",
+          "nodes": [
+            "Искра",
+            "Тингир",
+            "Ноа",
+            "Лабиринт",
+            "Шамас",
+            "Ману",
+            "Даскар",
+            "Осколок Иш’Кашим",
+            "Азар",
+            "Вар’Элор",
+            "Дальние Чертоги",
+            "Карманы мира духов",
+            "Царство Чоку",
+            "Эри"
+          ],
+          "transforms": 50,
+          "title": "Время Ветров",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "madness",
+          "id": "zhertva-purusha",
+          "nodes": [
+            "Искра",
+            "Ноа",
+            "Шамас",
+            "Дайя",
+            "Эри",
+            "Царство Чоку",
+            "Ману",
+            "Азрак",
+            "Ула"
+          ],
+          "transforms": 29,
+          "title": "Жертва Пуруша",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "madness",
+          "id": "epoha-rassveta",
+          "nodes": [
+            "Искра",
+            "Ноа",
+            "Святилище",
+            "Шамас",
+            "Дайя",
+            "Эри",
+            "Дальние Чертоги",
+            "Царство Чоку",
+            "Ману",
+            "Азрак",
+            "Ула"
+          ],
+          "transforms": 38,
+          "title": "Эпоха Рассвета",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "madness",
+          "id": "epoha-pererozhdeniya",
+          "nodes": [
+            "Искра",
+            "Тингир",
+            "Ноа",
+            "Лабиринт",
+            "Эноа",
+            "Шамас",
+            "Дайя",
+            "Эри",
+            "Дальние Чертоги",
+            "Царство Чоку",
+            "Ману",
+            "Азрак",
+            "Ула"
+          ],
+          "transforms": 50,
+          "title": "Эпоха Перерождения",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "madness",
+          "id": "epoha-sveta",
+          "nodes": [
+            "Искра",
+            "Тингир",
+            "Ноа",
+            "Лабиринт",
+            "Эноа",
+            "Шамас",
+            "Ману",
+            "Дальние Чертоги",
+            "Карманы мира духов",
+            "Царство Чоку",
+            "Эри",
+            "Азрак",
+            "Ула"
+          ],
+          "transforms": 50,
+          "title": "Эпоха Света",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "madness",
+          "id": "epoha-lyudey",
+          "nodes": [
+            "Искра",
+            "Тингир",
+            "Ноа",
+            "Лабиринт",
+            "Азрак",
+            "Шамас",
+            "Ула",
+            "Ману",
+            "Даскар",
+            "Осколок Иш’Кашим",
+            "Азар",
+            "Вар’Элор",
+            "Дальние Чертоги",
+            "Карманы мира духов",
+            "Царство Чоку",
+            "Эри"
+          ],
+          "transforms": 56,
+          "title": "Эпоха Людей",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "madness",
+          "id": "epoha-vosstanovleniya",
+          "nodes": [
+            "Искра",
+            "Тингир",
+            "Ноа",
+            "Лабиринт",
+            "Шамас",
+            "Ману",
+            "Даскар",
+            "Осколок Иш’Кашим",
+            "Азар",
+            "Вар’Элор",
+            "Дальние Чертоги",
+            "Карманы мира духов",
+            "Царство Чоку",
+            "Эри"
+          ],
+          "transforms": 50,
+          "title": "Эпоха Восстановления",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        },
+        {
+          "theme": "madness",
+          "id": "vremya-vetrov",
+          "nodes": [
+            "Искра",
+            "Тингир",
+            "Ноа",
+            "Лабиринт",
+            "Шамас",
+            "Ману",
+            "Даскар",
+            "Осколок Иш’Кашим",
+            "Азар",
+            "Вар’Элор",
+            "Дальние Чертоги",
+            "Карманы мира духов",
+            "Царство Чоку",
+            "Эри"
+          ],
+          "transforms": 50,
+          "title": "Время Ветров",
+          "duplicateSvgIds": [],
+          "unresolved": [],
+          "vueWarnings": [],
+          "errors": []
+        }
+      ]
+    },
+    {
+      "name": "Atlas actual link, modifiers and zoom",
+      "status": "PASS",
+      "details": {
+        "modifiedHrefs": [
+          {
+            "href": "/lore/shards?node=shamas",
+            "blocked": false
+          },
+          {
+            "href": "/lore/shards?node=manu"
+          }
+        ],
+        "zoom": true,
+        "escape": true
+      }
+    },
+    {
+      "name": "Glossary search, dossier and focus",
+      "status": "PASS",
+      "details": {
+        "entry": "shamas",
+        "connections": true
+      }
+    },
+    {
+      "name": "History links and print",
+      "status": "PASS",
+      "details": {
+        "atlasLinks": 7
+      }
+    },
+    {
+      "name": "Hub destinations and forced colors",
+      "status": "PASS",
+      "details": {
+        "routes": 10,
+        "forcedColors": true
+      }
+    }
+  ],
+  "extras": [
+    {
+      "name": "No-cookie and legacy sepia SSR",
+      "status": "PASS",
+      "details": [
+        {
+          "route": "/lore",
+          "expected": "void",
+          "http": 200
+        },
+        {
+          "route": "/lore",
+          "expected": "shamas",
+          "http": 200
+        },
+        {
+          "route": "/lore/history",
+          "expected": "void",
+          "http": 200
+        },
+        {
+          "route": "/lore/history",
+          "expected": "shamas",
+          "http": 200
+        },
+        {
+          "route": "/lore/glossary",
+          "expected": "void",
+          "http": 200
+        },
+        {
+          "route": "/lore/glossary",
+          "expected": "shamas",
+          "http": 200
+        },
+        {
+          "route": "/lore/shards",
+          "expected": "void",
+          "http": 200
+        },
+        {
+          "route": "/lore/shards",
+          "expected": "shamas",
+          "http": 200
+        }
+      ]
+    },
+    {
+      "name": "Theme UI persistence and keyboard focus",
+      "status": "PASS",
+      "details": {
+        "theme": "shamas",
+        "persisted": true
+      }
+    },
+    {
+      "name": "Atlas mobile touch swipes and node list",
+      "status": "PASS",
+      "details": {
+        "nextEra": "epoha-lyudey",
+        "dpr": 2
+      }
+    },
+    {
+      "name": "Chronicle internal scrolling",
+      "status": "PASS",
+      "details": {
+        "height": 11409,
+        "viewport": 900,
+        "before": 0,
+        "after": 10509,
+        "headings": 9
+      }
+    }
+  ],
+  "historicalHarnessDiagnostics": [
+    {
+      "name": "Expanded history viewport",
+      "status": "FAIL",
+      "error": "No full-height scroll extent in current layout"
+    }
+  ],
+  "smoke": [
+    {
+      "route": "/",
+      "http": 200,
+      "pilot": false,
+      "status": "PASS"
+    },
+    {
+      "route": "/lore/pantheon",
+      "http": 200,
+      "pilot": false,
+      "status": "PASS"
+    },
+    {
+      "route": "/lore/pantheon/sadhiyary",
+      "http": 200,
+      "pilot": false,
+      "status": "PASS"
+    },
+    {
+      "route": "/lore/geography",
+      "http": 200,
+      "pilot": false,
+      "status": "PASS"
+    },
+    {
+      "route": "/dnd5e",
+      "http": 200,
+      "pilot": false,
+      "status": "PASS"
+    },
+    {
+      "route": "/dnd55e",
+      "http": 200,
+      "pilot": false,
+      "status": "PASS"
+    },
+    {
+      "route": "/pf2e",
+      "http": 200,
+      "pilot": false,
+      "status": "PASS"
+    },
+    {
+      "route": "/dnd55e/class-features",
+      "http": 200,
+      "pilot": false,
+      "status": "PASS"
+    },
+    {
+      "route": "/dnd55e/beads",
+      "http": 200,
+      "pilot": false,
+      "status": "PASS"
+    },
+    {
+      "route": "/dnd55e/omens",
+      "http": 200,
+      "pilot": false,
+      "status": "PASS"
+    },
+    {
+      "route": "/dnd55e/tea",
+      "http": 200,
+      "pilot": false,
+      "status": "PASS"
+    },
+    {
+      "route": "/dnd55e/wrath",
+      "http": 200,
+      "pilot": false,
+      "status": "PASS"
+    },
+    {
+      "route": "/design-system",
+      "http": 404,
+      "pilot": false,
+      "status": "PASS"
+    }
+  ],
+  "routeSmoke": {
+    "base": "http://127.0.0.1:3102",
+    "staticCount": 90,
+    "examples": [
+      "/lore/history/epoha-lyudey",
+      "/lore/glossary/shamas",
+      "/lore/pantheon/sadhiyary",
+      "/dnd5e/classes/fighter",
+      "/dnd55e/classes/fighter"
+    ],
+    "results": [
+      {
+        "route": "/",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd55e",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd55e/backgrounds",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd55e/beads",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd55e/bestiary",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd55e/class-features",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd55e/classes",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd55e/classes/fighter",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "example"
+      },
+      {
+        "route": "/dnd55e/classes/wizard/school-of-fangs/familiars",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd55e/classes/wizard/school-of-fangs/implants",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd55e/equipment",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd55e/feats",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd55e/glossary",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd55e/magic-items",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd55e/omens",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd55e/species",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd55e/spells",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd55e/tea",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd55e/wrath",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/armor",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/backgrounds",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/beads",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/bestiary",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/class-features",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/classes/fighter",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "example"
+      },
+      {
+        "route": "/dnd5e/classes/wizard/school-of-fangs/familiars",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/classes/wizard/school-of-fangs/implants",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/equipment",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/feats",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/jewelry",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/magic-items",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/omens",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/action",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/active_class_features",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/artifacts",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/bonus_action",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/chases",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/combat",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/conditions_and_disease",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/creating_adventures",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/damage_and_attack",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/demonic_boons",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/downtime_activities",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/environment",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/epic_boons",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/equipment",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/experience",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/hits_death_rest",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/journey",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/language",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/magic_items",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/magical_phenomena",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/monster",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/move",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/multiclassing",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/origins",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/other_action",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/planar_travel",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/reaction",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/spells",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/stats_and_skills",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/supernatural_gifts",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/screens/traps",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/spells",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/tea",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/weapons",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/dnd5e/wrath",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/lore",
+        "status": "PASS",
+        "http": 200,
+        "pilot": true,
+        "expectedPilot": true,
+        "kind": "static"
+      },
+      {
+        "route": "/lore/animals",
+        "status": "PASS",
+        "http": 302,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/lore/calendar",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/lore/factions",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/lore/geography",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/lore/glossary",
+        "status": "PASS",
+        "http": 200,
+        "pilot": true,
+        "expectedPilot": true,
+        "kind": "static"
+      },
+      {
+        "route": "/lore/glossary/shamas",
+        "status": "PASS",
+        "http": 200,
+        "pilot": true,
+        "expectedPilot": true,
+        "kind": "example"
+      },
+      {
+        "route": "/lore/guilds",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/lore/history",
+        "status": "PASS",
+        "http": 200,
+        "pilot": true,
+        "expectedPilot": true,
+        "kind": "static"
+      },
+      {
+        "route": "/lore/history/epoha-lyudey",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "example"
+      },
+      {
+        "route": "/lore/names",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/lore/pantheon",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/lore/pantheon/sadhiyary",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "example"
+      },
+      {
+        "route": "/lore/plants",
+        "status": "PASS",
+        "http": 302,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/lore/shards",
+        "status": "PASS",
+        "http": 200,
+        "pilot": true,
+        "expectedPilot": true,
+        "kind": "static"
+      },
+      {
+        "route": "/lore/tales",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/lore/uzly",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/pf2e",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/pf2e/ancestries",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/pf2e/beads",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/pf2e/bestiary",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/pf2e/classes",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/pf2e/equipment",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/pf2e/glossary",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/pf2e/magic-items",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      },
+      {
+        "route": "/pf2e/spells",
+        "status": "PASS",
+        "http": 200,
+        "pilot": false,
+        "expectedPilot": false,
+        "kind": "static"
+      }
+    ]
+  },
+  "historyFull": [
+    {
+      "file": "state-void-history-full.png",
+      "page": "history",
+      "theme": "void",
+      "status": "PASS",
+      "height": 11409
+    },
+    {
+      "file": "state-shamas-history-full.png",
+      "page": "history",
+      "theme": "shamas",
+      "status": "PASS",
+      "height": 11409
+    },
+    {
+      "file": "state-manu-history-full.png",
+      "page": "history",
+      "theme": "manu",
+      "status": "PASS",
+      "height": 11409
+    },
+    {
+      "file": "state-madness-history-full.png",
+      "page": "history",
+      "theme": "madness",
+      "status": "PASS",
+      "height": 11409
+    }
+  ],
+  "screenEvidence": {
+    "matrix": [
+      "lore-hub-void-390.png",
+      "lore-hub-void-768.png",
+      "lore-hub-void-1440.png",
+      "lore-hub-void-1920.png",
+      "lore-history-void-390.png",
+      "lore-history-void-768.png",
+      "lore-history-void-1440.png",
+      "lore-history-void-1920.png",
+      "lore-glossary-void-390.png",
+      "lore-glossary-void-768.png",
+      "lore-glossary-void-1440.png",
+      "lore-glossary-void-1920.png",
+      "lore-shards-void-390.png",
+      "lore-shards-void-768.png",
+      "lore-shards-void-1440.png",
+      "lore-shards-void-1920.png",
+      "lore-hub-shamas-390.png",
+      "lore-hub-shamas-768.png",
+      "lore-hub-shamas-1440.png",
+      "lore-hub-shamas-1920.png",
+      "lore-history-shamas-390.png",
+      "lore-history-shamas-768.png",
+      "lore-history-shamas-1440.png",
+      "lore-history-shamas-1920.png",
+      "lore-glossary-shamas-390.png",
+      "lore-glossary-shamas-768.png",
+      "lore-glossary-shamas-1440.png",
+      "lore-glossary-shamas-1920.png",
+      "lore-shards-shamas-390.png",
+      "lore-shards-shamas-768.png",
+      "lore-shards-shamas-1440.png",
+      "lore-shards-shamas-1920.png",
+      "lore-hub-manu-390.png",
+      "lore-hub-manu-768.png",
+      "lore-hub-manu-1440.png",
+      "lore-hub-manu-1920.png",
+      "lore-history-manu-390.png",
+      "lore-history-manu-768.png",
+      "lore-history-manu-1440.png",
+      "lore-history-manu-1920.png",
+      "lore-glossary-manu-390.png",
+      "lore-glossary-manu-768.png",
+      "lore-glossary-manu-1440.png",
+      "lore-glossary-manu-1920.png",
+      "lore-shards-manu-390.png",
+      "lore-shards-manu-768.png",
+      "lore-shards-manu-1440.png",
+      "lore-shards-manu-1920.png",
+      "lore-hub-madness-390.png",
+      "lore-hub-madness-768.png",
+      "lore-hub-madness-1440.png",
+      "lore-hub-madness-1920.png",
+      "lore-history-madness-390.png",
+      "lore-history-madness-768.png",
+      "lore-history-madness-1440.png",
+      "lore-history-madness-1920.png",
+      "lore-glossary-madness-390.png",
+      "lore-glossary-madness-768.png",
+      "lore-glossary-madness-1440.png",
+      "lore-glossary-madness-1920.png",
+      "lore-shards-madness-390.png",
+      "lore-shards-madness-768.png",
+      "lore-shards-madness-1440.png",
+      "lore-shards-madness-1920.png"
+    ],
+    "other": [
+      "state-manu-shards-zhertva-purusha.png",
+      "state-manu-shards-epoha-rassveta.png",
+      "state-manu-shards-epoha-pererozhdeniya.png",
+      "state-manu-shards-epoha-sveta.png",
+      "state-manu-shards-epoha-lyudey.png",
+      "state-manu-shards-epoha-vosstanovleniya.png",
+      "state-manu-shards-vremya-vetrov.png",
+      "state-manu-glossary-dossier.png",
+      "state-manu-history-print.png",
+      "state-manu-hub-forced-colors.png",
+      "state-shamas-shards-focus.png",
+      "state-manu-shards-touch.png",
+      "state-void-history-full.png",
+      "state-shamas-history-full.png",
+      "state-manu-history-full.png",
+      "state-madness-history-full.png"
+    ]
+  },
+  "perfStatus": {
+    "PASS": 22,
+    "FAIL": 0,
+    "BLOCKED": 0,
+    "NOT_RUN": 0,
+    "NOT_APPLICABLE": 0
+  },
+  "buildRunner": [
+    {
+      "script": "matrix",
+      "code": 0
+    },
+    {
+      "script": "functional-rerun",
+      "code": 0
+    },
+    {
+      "script": "extras",
+      "code": 0
+    },
+    {
+      "script": "history-full",
+      "code": 0
+    },
+    {
+      "script": "routes",
+      "code": 0
+    },
+    {
+      "script": "perf",
+      "code": 0,
+      "resumed": true
+    },
+    {
+      "script": "lifecycle",
+      "code": 0
+    }
+  ]
+}

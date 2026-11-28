@@ -1,0 +1,248 @@
+{
+  "status": "PASS",
+  "original": "3dc92339331faec609c139196d737b4a2ecfdac5",
+  "checkpoint": "463cb76c059a3552cfd7ad6e7d46c7f21a0cd482",
+  "checkedSourcePaths": 56,
+  "modifiedFoundationContentPaths": [],
+  "modifiedWorktreeContentPaths": [],
+  "samples": [
+    {
+      "path": "app/data/loreDossiers.js",
+      "sha256": "9045bbb8ae276f47a856f6f6f7e05bc1b308d30a3960ce9618cb1be65d177ea7",
+      "unchangedAtCheckpoint": true,
+      "unchangedInWorktree": true
+    },
+    {
+      "path": "app/data/loreGeography.js",
+      "sha256": "ba0ae930f1fd9e224d521981944fe164e5da7cff880eb0e6ef9fbd9b52f2894d",
+      "unchangedAtCheckpoint": true,
+      "unchangedInWorktree": true
+    },
+    {
+      "path": "app/data/loreGlossary.js",
+      "sha256": "61c77540c190fd77395ee8e7477a92c27459365334a7945b1793e76bad051ca5",
+      "unchangedAtCheckpoint": true,
+      "unchangedInWorktree": true
+    },
+    {
+      "path": "app/data/loreHistory.js",
+      "sha256": "ad5a41da75f34a4846a4b8981b58a7a5f44718fe91f737c1d5b4957960673861",
+      "unchangedAtCheckpoint": true,
+      "unchangedInWorktree": true
+    },
+    {
+      "path": "app/data/loreHistoryContent.generated.json",
+      "sha256": "45b47890b1f0c3a774862a94bd4cd58273fc6d3e70fa15a4a5496deb071ec1a0",
+      "unchangedAtCheckpoint": true,
+      "unchangedInWorktree": true
+    },
+    {
+      "path": "app/data/loreShardEras.js",
+      "sha256": "1abd1a240e99176e18c441c790f7fe8d8e5a82f466d90c2b8aa8b2d312a7ef2a",
+      "unchangedAtCheckpoint": true,
+      "unchangedInWorktree": true
+    },
+    {
+      "path": "app/data/loreShardExperience.js",
+      "sha256": "d63723c48b4847971e2598d98d8786a0c3fa2d04fbfd1fee61f40b7b424a478a",
+      "unchangedAtCheckpoint": true,
+      "unchangedInWorktree": true
+    },
+    {
+      "path": "app/data/loreShardStories.js",
+      "sha256": "0d51279fd7b72afd7b8d415c8dd23eaf560288a6fe104a5f1bfc7fd0e62dbbe3",
+      "unchangedAtCheckpoint": true,
+      "unchangedInWorktree": true
+    }
+  ],
+  "observed": {
+    "chronicle": {
+      "reportedEpochs": 7,
+      "reportedWitnesses": 37,
+      "sourceUnchanged": true
+    },
+    "glossary": {
+      "entries": 971,
+      "uniqueIds": 971,
+      "categories": 8,
+      "dossiers": {
+        "race": [
+          "adzhaidy",
+          "boros",
+          "borosy",
+          "vetu-zemli",
+          "vetu",
+          "virmorozhdennye",
+          "dzhabari",
+          "kobold",
+          "marakiets",
+          "morhory",
+          "oyrdugi",
+          "samaghi",
+          "udrishi",
+          "hudduliny",
+          "chelovek",
+          "chotgory",
+          "ehornury"
+        ],
+        "pantheon": [
+          "12-nebesnyh-muzykantov",
+          "ay-anga",
+          "ayrun",
+          "akrepa",
+          "belyy-prorok",
+          "bogi-kochevniki",
+          "verokha-bin",
+          "vosem-sadhiyarov",
+          "gantsaar",
+          "graar-narekatel",
+          "dom-ra",
+          "eiza-vsevidyashchaya",
+          "zhark",
+          "zariy",
+          "zvezdy",
+          "zvezdy-yuzhnogo-neba",
+          "igeros",
+          "ilbesh",
+          "indrar",
+          "ke-el",
+          "kto-takie-sadhiyary",
+          "lak-dzhana",
+          "luny-i-solntsa",
+          "maga-siyayushchiy",
+          "mal-aa",
+          "mulungur",
+          "narar-i-raran",
+          "nochnaya-kolesnitsa",
+          "purush",
+          "sadhiyary",
+          "salhi",
+          "sumug",
+          "tri-docheri-zugrula",
+          "tri-luny-i-tri-solntsa",
+          "uktee",
+          "ulungury",
+          "urma-i-eril",
+          "hada-ra",
+          "chidkur",
+          "shahram-pustoy",
+          "eos",
+          "erker"
+        ],
+        "faction": [
+          "ahav",
+          "bashnya-mafrash",
+          "bezimiannye",
+          "boaka",
+          "vliyanie-narekateley-na-daskare",
+          "vual",
+          "giyat",
+          "diyatam",
+          "dom-ra",
+          "zapovedi",
+          "izir",
+          "imperiya-yarmas",
+          "yondani",
+          "koveni",
+          "kogorta",
+          "labirint",
+          "lozhnye-deti-edr-y",
+          "madahari",
+          "medrese-mafrash",
+          "meridiri",
+          "mech-vo-tme",
+          "ner",
+          "narekateli",
+          "ninavesh",
+          "nirar",
+          "nomera-i-osheynik",
+          "oderzhimosti-labirintov",
+          "operatsii",
+          "osnovanie",
+          "otnimayushchie",
+          "paltsy-severnoy-ruki",
+          "paltsy-yuzhnoy-ruki",
+          "pereprava",
+          "piramida",
+          "pitomniki",
+          "poprannye-drevneyshie-zaprety",
+          "poslednyaya-ekspeditsiya",
+          "pravosudie",
+          "probuzhdenie-spyashchih",
+          "pustota",
+          "raskolotye-vrata",
+          "ruki",
+          "svyashchennyy-put-medrese",
+          "sekrety-spryatannye-mgloy",
+          "sem-glaz-vuali",
+          "sindikat-chernogo-falanga",
+          "slomannyy-mehanizm-pererozhdeniya",
+          "spirali",
+          "stigmaty-labirinta",
+          "struktura",
+          "struktura-ordena",
+          "ucheniya-belogo-proroka",
+          "fakelonostsy",
+          "hakary",
+          "haranhu",
+          "hraniteli-balansa",
+          "tseli-yondani",
+          "tseli-narekateley",
+          "shest-gladov",
+          "shkola-begushchih-po-vetru",
+          "shkola-zolotoy-niti",
+          "shkola-klykov",
+          "shkola-kostey",
+          "shkola-pylayushchih-peskov",
+          "shkola-tantsa-razuma",
+          "shkola-tysyachelikih"
+        ]
+      }
+    },
+    "atlas": {
+      "eras": [
+        {
+          "id": "zhertva-purusha",
+          "title": "Жертва Пуруша",
+          "history": "zhertva-purusha"
+        },
+        {
+          "id": "epoha-rassveta",
+          "title": "Эпоха Рассвета",
+          "history": "epoha-rassveta"
+        },
+        {
+          "id": "epoha-pererozhdeniya",
+          "title": "Эпоха Перерождения",
+          "history": "epoha-pererozhdeniya"
+        },
+        {
+          "id": "epoha-sveta",
+          "title": "Эпоха Света",
+          "history": "epoha-sveta"
+        },
+        {
+          "id": "epoha-lyudey",
+          "title": "Эпоха Людей",
+          "history": "epoha-lyudey"
+        },
+        {
+          "id": "epoha-vosstanovleniya",
+          "title": "Эпоха Восстановления",
+          "history": "epoha-vosstanovleniya"
+        },
+        {
+          "id": "vremya-vetrov",
+          "title": "Время Ветров",
+          "history": "vremya-vetrov"
+        }
+      ],
+      "celestialBodies": 6,
+      "documentedNodes": 19
+    }
+  },
+  "livingAtlasCheckpoint": {
+    "status": "BLOCKED",
+    "reason": "Foundation 07.7 commit and reports were not present in inspected worktrees or Git refs."
+  }
+}

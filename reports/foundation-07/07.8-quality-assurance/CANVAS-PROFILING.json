@@ -1,0 +1,348 @@
+{
+  "hardware": {
+    "platform": "win32",
+    "release": "10.0.19045",
+    "processor": "Intel(R) Core(TM) i5-4570 CPU @ 3.20GHz",
+    "logicalCpus": 4,
+    "memoryBytes": 8270508032
+  },
+  "browser": "Chrome/158.0.8127.37",
+  "requestedRuns": 8,
+  "sampleDurationMs": 60000,
+  "historicalReference": "../07.4-living-hub/CANVAS-PERFORMANCE.json",
+  "runs": [
+    {
+      "theme": "void",
+      "repeat": 1,
+      "status": "PASS",
+      "elapsedMs": 60010.30000001192,
+      "intervals": {
+        "count": 3597,
+        "median": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 50,
+        "over50": 0,
+        "over100": 0,
+        "over500": 0
+      },
+      "longTasks": {
+        "count": 0,
+        "median": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "over50": 0,
+        "over100": 0,
+        "over500": 0
+      },
+      "canvasElements": 1,
+      "visibility": "visible",
+      "heapBefore": 55411908,
+      "heapAfter": 41142128
+    },
+    {
+      "theme": "shamas",
+      "repeat": 1,
+      "status": "PASS",
+      "elapsedMs": 60004.10000000894,
+      "intervals": {
+        "count": 3600,
+        "median": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 16.8,
+        "over50": 0,
+        "over100": 0,
+        "over500": 0
+      },
+      "longTasks": {
+        "count": 0,
+        "median": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "over50": 0,
+        "over100": 0,
+        "over500": 0
+      },
+      "canvasElements": 1,
+      "visibility": "visible",
+      "heapBefore": 41265084,
+      "heapAfter": 42031764
+    },
+    {
+      "theme": "manu",
+      "repeat": 1,
+      "status": "PASS",
+      "elapsedMs": 60001.5,
+      "intervals": {
+        "count": 3598,
+        "median": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 33.4,
+        "over50": 0,
+        "over100": 0,
+        "over500": 0
+      },
+      "longTasks": {
+        "count": 0,
+        "median": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "over50": 0,
+        "over100": 0,
+        "over500": 0
+      },
+      "canvasElements": 1,
+      "visibility": "visible",
+      "heapBefore": 41150232,
+      "heapAfter": 41352464
+    },
+    {
+      "theme": "madness",
+      "repeat": 1,
+      "status": "PASS",
+      "elapsedMs": 60006,
+      "intervals": {
+        "count": 3600,
+        "median": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 16.8,
+        "over50": 0,
+        "over100": 0,
+        "over500": 0
+      },
+      "longTasks": {
+        "count": 0,
+        "median": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "over50": 0,
+        "over100": 0,
+        "over500": 0
+      },
+      "canvasElements": 1,
+      "visibility": "visible",
+      "heapBefore": 41287372,
+      "heapAfter": 41747348
+    },
+    {
+      "theme": "void",
+      "repeat": 2,
+      "status": "PASS",
+      "elapsedMs": 60002.20000000298,
+      "intervals": {
+        "count": 3599,
+        "median": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 33.3,
+        "over50": 0,
+        "over100": 0,
+        "over500": 0
+      },
+      "longTasks": {
+        "count": 0,
+        "median": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "over50": 0,
+        "over100": 0,
+        "over500": 0
+      },
+      "canvasElements": 1,
+      "visibility": "visible",
+      "heapBefore": 41027308,
+      "heapAfter": 41777592
+    },
+    {
+      "theme": "shamas",
+      "repeat": 2,
+      "status": "PASS",
+      "elapsedMs": 60014.09999999404,
+      "intervals": {
+        "count": 3592,
+        "median": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 16.8,
+        "over50": 0,
+        "over100": 0,
+        "over500": 0
+      },
+      "longTasks": {
+        "count": 0,
+        "median": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "over50": 0,
+        "over100": 0,
+        "over500": 0
+      },
+      "canvasElements": 1,
+      "visibility": "visible",
+      "heapBefore": 40916064,
+      "heapAfter": 41680784
+    },
+    {
+      "theme": "manu",
+      "repeat": 2,
+      "status": "PASS",
+      "elapsedMs": 60007.79999999702,
+      "intervals": {
+        "count": 3599,
+        "median": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 33.3,
+        "over50": 0,
+        "over100": 0,
+        "over500": 0
+      },
+      "longTasks": {
+        "count": 0,
+        "median": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "over50": 0,
+        "over100": 0,
+        "over500": 0
+      },
+      "canvasElements": 1,
+      "visibility": "visible",
+      "heapBefore": 44239836,
+      "heapAfter": 41162624
+    },
+    {
+      "theme": "madness",
+      "repeat": 2,
+      "status": "PASS",
+      "elapsedMs": 60008.60000000894,
+      "intervals": {
+        "count": 3600,
+        "median": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "max": 16.8,
+        "over50": 0,
+        "over100": 0,
+        "over500": 0
+      },
+      "longTasks": {
+        "count": 0,
+        "median": null,
+        "p95": null,
+        "p99": null,
+        "max": null,
+        "over50": 0,
+        "over100": 0,
+        "over500": 0
+      },
+      "canvasElements": 1,
+      "visibility": "visible",
+      "heapBefore": 41165188,
+      "heapAfter": 41650232
+    }
+  ],
+  "lifecycle": [
+    {
+      "dpr": 1,
+      "dimensions": [
+        [
+          1440,
+          900
+        ]
+      ],
+      "visible": "visible",
+      "heapBefore": 53913432,
+      "heapAfter": 59104012,
+      "historyCanvases": 1
+    },
+    {
+      "dpr": 2,
+      "dimensions": [
+        [
+          1536,
+          1800
+        ]
+      ],
+      "visible": "visible",
+      "heapBefore": 63452548,
+      "heapAfter": 75027732,
+      "historyCanvases": 1
+    },
+    {
+      "dpr": 1,
+      "dimensions": [
+        [
+          1440,
+          900
+        ]
+      ],
+      "visible": "visible",
+      "heapBefore": 79269820,
+      "heapAfter": 80595668,
+      "historyCanvases": 1
+    }
+  ],
+  "spaAndVisibility": {
+    "name": "Canvas visibility and SPA lifecycle",
+    "status": "PASS",
+    "data": {
+      "visibility": {
+        "hidden": true,
+        "drawsWhileHidden": 0
+      },
+      "cycles": [
+        {
+          "oldDraws": 30,
+          "oldConnected": false,
+          "reused": false,
+          "currentDraws": 22,
+          "attached": 1,
+          "oldDrawDelta": 0
+        },
+        {
+          "oldDraws": 2,
+          "oldConnected": false,
+          "reused": false,
+          "currentDraws": 34,
+          "attached": 1,
+          "oldDrawDelta": 0
+        },
+        {
+          "oldDraws": 2,
+          "oldConnected": false,
+          "reused": false,
+          "currentDraws": 41,
+          "attached": 1,
+          "oldDrawDelta": 0
+        },
+        {
+          "oldDraws": 2,
+          "oldConnected": false,
+          "reused": false,
+          "currentDraws": 41,
+          "attached": 1,
+          "oldDrawDelta": 0
+        }
+      ],
+      "resumed": true,
+      "reducedMotionDraws": 0
+    }
+  },
+  "causeOfHistoricPauses": "Not established by rAF sample correlations.",
+  "unverified": [
+    "Canvas drawing compute time",
+    "GC event attribution",
+    "active internal object count"
+  ]
+}

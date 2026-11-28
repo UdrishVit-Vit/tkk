@@ -1,0 +1,68 @@
+{
+  "baseline": "3dc92339331faec609c139196d737b4a2ecfdac5",
+  "checkpoint": "f480fe801045df18e40fb5853fd19ebe49429ce0",
+  "main": "3dc92339331faec609c139196d737b4a2ecfdac5",
+  "history": [
+    "527b9ed feat(design): integrate fractal weave semantic tokens and themes",
+    "1df27b6 feat(lore): add fractal weave graphic identity",
+    "d160cbe feat(lore): integrate fractal weave living hub and thematic threads",
+    "058f971 feat(lore): integrate fractal weave living chronicle and editorial composition",
+    "463cb76 feat(lore): integrate fractal weave knowledge archive and semantic navigation",
+    "f480fe8 feat(lore): integrate fractal weave living atlas and cosmological exploration"
+  ],
+  "content": {
+    "status": "PASS",
+    "canonicalPaths": [
+      "app/data/loreHistory*",
+      "app/data/loreShard*",
+      "app/data/loreGeography*",
+      "app/data/loreGlossary.js",
+      "app/data/loreDossiers*",
+      "content/lore"
+    ],
+    "changes": []
+  },
+  "graphics": {
+    "status": "PASS",
+    "originalResources": 51,
+    "changes": [],
+    "geometry": [
+      {
+        "path": "app/components/LoreCelestialKnot.vue",
+        "originalAttributeCount": 28,
+        "currentAttributeCount": 28,
+        "addedDossierViewport": false,
+        "unchanged": true
+      },
+      {
+        "path": "app/components/LoreShardEpochs.vue",
+        "originalAttributeCount": 50,
+        "currentAttributeCount": 51,
+        "addedDossierViewport": true,
+        "unchanged": true
+      },
+      {
+        "path": "app/components/LoreShardBoundary.vue",
+        "originalAttributeCount": 0,
+        "currentAttributeCount": 0,
+        "addedDossierViewport": false,
+        "unchanged": true
+      }
+    ]
+  },
+  "legacy": {
+    "status": "PASS",
+    "paths": [
+      "app/data/baraskus-foot.js",
+      "app/data/steppe-tiger.js",
+      "app/data/backgrounds5e.js",
+      "app/data/enoa-authored-feats-v4.js",
+      "app/data/dnd55e",
+      "app/pages/dnd55e",
+      "app/pages/dnd5e",
+      "app/pages/pf2e"
+    ],
+    "changes": []
+  },
+  "unchangedDependencies": true
+}

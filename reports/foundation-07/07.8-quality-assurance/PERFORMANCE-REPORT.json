@@ -1,0 +1,281 @@
+{
+  "environment": "local production",
+  "hardware": {
+    "platform": "win32",
+    "release": "10.0.19045",
+    "processor": "Intel(R) Core(TM) i5-4570 CPU @ 3.20GHz",
+    "logicalCpus": 4,
+    "memoryBytes": 8270508032
+  },
+  "browser": "Chrome/158.0.8127.37",
+  "network": "localhost, unthrottled",
+  "viewport": {
+    "width": 1440,
+    "height": 900,
+    "dpr": 1
+  },
+  "buildStatus": "PASS",
+  "measurements": [
+    {
+      "route": "/lore",
+      "cache": "disabled",
+      "status": "PASS",
+      "http": 200,
+      "hydrationMs": 529.0107000000003,
+      "domInteractive": 215.30000001192093,
+      "loadEventEnd": 246,
+      "lcp": 808,
+      "cls": 0.00008562760441391558,
+      "longTasks": [
+        113
+      ],
+      "jsBytes": 582409,
+      "cssBytes": 294513,
+      "fontBytes": 67884,
+      "localRequests": 33,
+      "externalRequests": 0,
+      "fonts": [
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text"
+      ],
+      "heap": 5249252,
+      "errors": [],
+      "badResources": []
+    },
+    {
+      "route": "/lore/history",
+      "cache": "disabled",
+      "status": "PASS",
+      "http": 200,
+      "hydrationMs": 723.5032999999994,
+      "domInteractive": 288.79999999701977,
+      "loadEventEnd": 346.3999999910593,
+      "lcp": 440,
+      "cls": 0.024681874919624487,
+      "longTasks": [
+        180
+      ],
+      "jsBytes": 3183150,
+      "cssBytes": 324940,
+      "fontBytes": 106336,
+      "localRequests": 41,
+      "externalRequests": 0,
+      "fonts": [
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text"
+      ],
+      "heap": 19540704,
+      "errors": [],
+      "badResources": []
+    },
+    {
+      "route": "/lore/glossary",
+      "cache": "disabled",
+      "status": "PASS",
+      "http": 200,
+      "hydrationMs": 1645.3483000000006,
+      "domInteractive": 848.5,
+      "loadEventEnd": 859.7999999970198,
+      "lcp": 552,
+      "cls": 0.0011264434102794924,
+      "longTasks": [
+        341
+      ],
+      "jsBytes": 3092798,
+      "cssBytes": 379343,
+      "fontBytes": 106336,
+      "localRequests": 31,
+      "externalRequests": 0,
+      "fonts": [
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text"
+      ],
+      "searchMs": 93.8127999999997,
+      "dossierMs": 231.95839999999953,
+      "heap": 36464440,
+      "errors": [],
+      "badResources": []
+    },
+    {
+      "route": "/lore/shards",
+      "cache": "disabled",
+      "status": "PASS",
+      "http": 200,
+      "hydrationMs": 578.499600000001,
+      "domInteractive": 274.5,
+      "loadEventEnd": 304.79999999701977,
+      "lcp": 368,
+      "cls": 0.013364545690800755,
+      "longTasks": [],
+      "jsBytes": 667586,
+      "cssBytes": 328882,
+      "fontBytes": 106336,
+      "localRequests": 38,
+      "externalRequests": 0,
+      "fonts": [
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text"
+      ],
+      "heap": 30479716,
+      "errors": [],
+      "badResources": []
+    },
+    {
+      "route": "/lore",
+      "cache": "enabled",
+      "status": "PASS",
+      "http": 200,
+      "hydrationMs": 334.8278999999984,
+      "domInteractive": 79.69999998807907,
+      "loadEventEnd": 140.3999999910593,
+      "lcp": 448,
+      "cls": 0,
+      "longTasks": [
+        54
+      ],
+      "jsBytes": 582409,
+      "cssBytes": 294513,
+      "fontBytes": 106336,
+      "localRequests": 35,
+      "externalRequests": 0,
+      "fonts": [
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text"
+      ],
+      "heap": 34521568,
+      "errors": [],
+      "badResources": []
+    },
+    {
+      "route": "/lore/history",
+      "cache": "enabled",
+      "status": "PASS",
+      "http": 200,
+      "hydrationMs": 568.3860999999997,
+      "domInteractive": 87.40000000596046,
+      "loadEventEnd": 178,
+      "lcp": 352,
+      "cls": 0,
+      "longTasks": [
+        152
+      ],
+      "jsBytes": 3183150,
+      "cssBytes": 324940,
+      "fontBytes": 106336,
+      "localRequests": 41,
+      "externalRequests": 0,
+      "fonts": [
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text"
+      ],
+      "heap": 45456076,
+      "errors": [],
+      "badResources": []
+    },
+    {
+      "route": "/lore/glossary",
+      "cache": "enabled",
+      "status": "PASS",
+      "http": 200,
+      "hydrationMs": 1478.2412000000004,
+      "domInteractive": 759.5999999940395,
+      "loadEventEnd": 768.7999999970198,
+      "lcp": 616,
+      "cls": 0,
+      "longTasks": [
+        331
+      ],
+      "jsBytes": 3092798,
+      "cssBytes": 379343,
+      "fontBytes": 106336,
+      "localRequests": 31,
+      "externalRequests": 0,
+      "fonts": [
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text"
+      ],
+      "searchMs": 34.45060000000012,
+      "dossierMs": 190.8731000000007,
+      "heap": 62333812,
+      "errors": [],
+      "badResources": []
+    },
+    {
+      "route": "/lore/shards",
+      "cache": "enabled",
+      "status": "PASS",
+      "http": 200,
+      "hydrationMs": 504.10579999999936,
+      "domInteractive": 150.8999999910593,
+      "loadEventEnd": 223.29999999701977,
+      "lcp": 288,
+      "cls": 0,
+      "longTasks": [],
+      "jsBytes": 667586,
+      "cssBytes": 328882,
+      "fontBytes": 106336,
+      "localRequests": 38,
+      "externalRequests": 0,
+      "fonts": [
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text"
+      ],
+      "heap": 51028296,
+      "errors": [],
+      "badResources": []
+    }
+  ],
+  "targets": {
+    "lcpMs": 2500,
+    "cls": 0.1,
+    "inpMs": 200
+  },
+  "notes": [
+    "LCP, CLS and hydration are laboratory observations.",
+    "Automation timings for search and dossier include CDP overhead.",
+    "Field INP is not measured."
+  ]
+}
