@@ -1,0 +1,470 @@
+{
+  "checkpoint": "d160cbe0f8346901b0fcbd4fcf5ac2763203233a",
+  "baseline": "1df27b69ac7ce93fd1de151f085787f58ecad236",
+  "files": [
+    {
+      "path": "app/data/loreHistory.js",
+      "sha256": "ad5a41da75f34a4846a4b8981b58a7a5f44718fe91f737c1d5b4957960673861",
+      "equalInBaselineAndCheckpoint": true,
+      "workingTreeMatchesGit": true
+    },
+    {
+      "path": "app/data/loreHistoryContent.generated.json",
+      "sha256": "45b47890b1f0c3a774862a94bd4cd58273fc6d3e70fa15a4a5496deb071ec1a0",
+      "equalInBaselineAndCheckpoint": true,
+      "workingTreeMatchesGit": true
+    },
+    {
+      "path": "app/data/loreGlossary.js",
+      "sha256": "61c77540c190fd77395ee8e7477a92c27459365334a7945b1793e76bad051ca5",
+      "equalInBaselineAndCheckpoint": true,
+      "workingTreeMatchesGit": true
+    },
+    {
+      "path": "app/data/loreShardEras.js",
+      "sha256": "1abd1a240e99176e18c441c790f7fe8d8e5a82f466d90c2b8aa8b2d312a7ef2a",
+      "equalInBaselineAndCheckpoint": true,
+      "workingTreeMatchesGit": true
+    },
+    {
+      "path": "app/data/lorePantheon.js",
+      "sha256": "2acdb1133b95cbcebc530623c7234b317ebfdbf7f56fa0a86704926cfa71dc1b",
+      "equalInBaselineAndCheckpoint": true,
+      "workingTreeMatchesGit": true
+    },
+    {
+      "path": "app/pages/lore/history/index.vue",
+      "sha256": "bf9434da84ea66523b8ee2ab49efceee6deb0ccca785251f9a7ea6dbe9069d17",
+      "equalInBaselineAndCheckpoint": true,
+      "workingTreeMatchesGit": true
+    },
+    {
+      "path": "app/pages/lore/history/[slug]/index.vue",
+      "sha256": "83962a4810c3da72d359b8f5736e71f496867cd9de2f270980ac9d13fa6c6610",
+      "equalInBaselineAndCheckpoint": true,
+      "workingTreeMatchesGit": true
+    },
+    {
+      "path": "app/pages/lore/history/[slug]/[chapter].vue",
+      "sha256": "3fa4a2931e29a2487e6550075d0d8e600e5d0a35d7c0f1a62e5db0c59ba06162",
+      "equalInBaselineAndCheckpoint": true,
+      "workingTreeMatchesGit": true
+    },
+    {
+      "path": "app/components/LoreHistoryEraPage.vue",
+      "sha256": "03bc474f59451b85577af0d67e55fb3a4e380ef4fb3a0e3d9df98f4479eba96f",
+      "equalInBaselineAndCheckpoint": true,
+      "workingTreeMatchesGit": true
+    },
+    {
+      "path": "public/assets/nodes/historia.webp",
+      "sha256": "67ac260ee89460885149d20803f100e684d8483ed94c04f1779898bd7803f1e7",
+      "equalInBaselineAndCheckpoint": true,
+      "workingTreeMatchesGit": true
+    },
+    {
+      "path": "public/assets/nodes/zhertva-purusha.webp",
+      "sha256": "cec37b980cd7753ea88f34dedbbe721dd66f2138e1db43249e58aab06b52d5e7",
+      "equalInBaselineAndCheckpoint": true,
+      "workingTreeMatchesGit": true
+    },
+    {
+      "path": "public/assets/nodes/epoha-rassveta.webp",
+      "sha256": "332f84a6f9f80d726e7475638e2ba09c4a8db48c0f9491b49fdd00b055d4b9bc",
+      "equalInBaselineAndCheckpoint": true,
+      "workingTreeMatchesGit": true
+    },
+    {
+      "path": "public/assets/nodes/epoha-pererozhdeniya.webp",
+      "sha256": "dd2e029849e3a14da298616b21cd157dda6c39356fbc39fd98bd7d2cf97bd2d0",
+      "equalInBaselineAndCheckpoint": true,
+      "workingTreeMatchesGit": true
+    },
+    {
+      "path": "public/assets/nodes/epoha-sveta.webp",
+      "sha256": "7c4e95a6310cc0b62dd77aeb700ceccd7824e8fe397b2b55bf9bd843319a9812",
+      "equalInBaselineAndCheckpoint": true,
+      "workingTreeMatchesGit": true
+    },
+    {
+      "path": "public/assets/nodes/epoha-lyudey.webp",
+      "sha256": "956fa7c952f8786f78b4fb384a0b82c571f16743552aea4fb584e14b017b7c7d",
+      "equalInBaselineAndCheckpoint": true,
+      "workingTreeMatchesGit": true
+    },
+    {
+      "path": "public/assets/nodes/epoha-vosstanovleniya.webp",
+      "sha256": "a5f89c47451491f01c5d5531e8f8c1fbef242e6ea78ef3cd16db576bd5b1b3d5",
+      "equalInBaselineAndCheckpoint": true,
+      "workingTreeMatchesGit": true
+    },
+    {
+      "path": "public/assets/nodes/vremya-vetrov.webp",
+      "sha256": "58f321b728c0d2822e8e23c0573978f7d972648ec84138fe0e575f4c6db99fec",
+      "equalInBaselineAndCheckpoint": true,
+      "workingTreeMatchesGit": true
+    }
+  ],
+  "eras": [
+    {
+      "slug": "zhertva-purusha",
+      "introBlocks": 1,
+      "witnesses": []
+    },
+    {
+      "slug": "epoha-rassveta",
+      "introBlocks": 5,
+      "witnesses": [
+        {
+          "slug": "voyna-iskry",
+          "types": [
+            "prose"
+          ],
+          "paragraphs": 4,
+          "sha256": "4afd97567e664382a5698e9861a3456e7dd816c3c0160237588932b6813b6644"
+        }
+      ]
+    },
+    {
+      "slug": "epoha-pererozhdeniya",
+      "introBlocks": 1,
+      "witnesses": [
+        {
+          "slug": "pervoe-znamenie",
+          "types": [
+            "prose"
+          ],
+          "paragraphs": 5,
+          "sha256": "96ddbc54d7e252e9108de14b2a6d74b7168fbd26a8e2f250ca52f8f52cff66d1"
+        },
+        {
+          "slug": "porcha",
+          "types": [
+            "prose",
+            "prose"
+          ],
+          "paragraphs": 3,
+          "sha256": "5588e1f7c151b56da427b6fb24db215f9247323193fffdd03ab9dfad0ba90cc7"
+        },
+        {
+          "slug": "vechnyy-zmey",
+          "types": [
+            "prose"
+          ],
+          "paragraphs": 7,
+          "sha256": "92d62c7ee7330588ff11fae6b5c2a6bae9835555b26f531e0ed3130a1bf1e886"
+        },
+        {
+          "slug": "tingir",
+          "types": [
+            "prose"
+          ],
+          "paragraphs": 3,
+          "sha256": "b3ab7af630fda3f6f041400b316744268897edb3368dc0c5a41f8c09939f4488"
+        }
+      ]
+    },
+    {
+      "slug": "epoha-sveta",
+      "introBlocks": 1,
+      "witnesses": []
+    },
+    {
+      "slug": "epoha-lyudey",
+      "introBlocks": 3,
+      "witnesses": [
+        {
+          "slug": "vremena-koroley",
+          "types": [
+            "prose"
+          ],
+          "paragraphs": 2,
+          "sha256": "313893cf6923adbb637b1f90c038e257c8942e03d42c205e2aaeb5f514103672"
+        },
+        {
+          "slug": "elor-poteryannyy-starshiy-brat",
+          "types": [
+            "prose",
+            "prose",
+            "prose"
+          ],
+          "paragraphs": 3,
+          "sha256": "d714589249bdca109cd9d9a15aeee8af1afb4157d71df03c987072b5fed2511a"
+        },
+        {
+          "slug": "korol-koroley",
+          "types": [
+            "prose",
+            "prose",
+            "prose"
+          ],
+          "paragraphs": 4,
+          "sha256": "408b397dd843ff603725a818a6a94d86685150491365a457040cf4e830962c69"
+        },
+        {
+          "slug": "obman",
+          "types": [
+            "prose"
+          ],
+          "paragraphs": 6,
+          "sha256": "740129deb07b0cd34b727e77a04adc57bddfda3e0a9cf088f47d7d6f1574bb90"
+        },
+        {
+          "slug": "vtoroe-znamenie",
+          "types": [
+            "prose",
+            "prose"
+          ],
+          "paragraphs": 7,
+          "sha256": "47b2ec7e50a2e0b8141e703f38c9a4bfbfd744ef27a1932cb4075e1c094dc965"
+        },
+        {
+          "slug": "ochischenie",
+          "types": [
+            "prose",
+            "prose"
+          ],
+          "paragraphs": 10,
+          "sha256": "7fe664e307c69383094aecc814fa5121bf3a4d10047fc61707533b3817d1babc"
+        },
+        {
+          "slug": "geroy-raskola",
+          "types": [
+            "prose"
+          ],
+          "paragraphs": 3,
+          "sha256": "3d81e73daa75023f21c96dfd1eaa1fc8d296864997a701195f614763b680dbf2"
+        },
+        {
+          "slug": "istoriya-daskara",
+          "types": [
+            "prose",
+            "prose"
+          ],
+          "paragraphs": 2,
+          "sha256": "9c273ef258c6da8bfb67a601ead83349368f019584499cf9d35ba064c5aba300"
+        },
+        {
+          "slug": "leto-treh-solnts",
+          "types": [
+            "prose"
+          ],
+          "paragraphs": 9,
+          "sha256": "58e3b9970bc4119208193d371b7e6756714d872f4e911ce03b983ceb4ec80042"
+        }
+      ]
+    },
+    {
+      "slug": "epoha-vosstanovleniya",
+      "introBlocks": 0,
+      "witnesses": [
+        {
+          "slug": "poteryannye-domeny-i-bogi-kochevniki",
+          "types": [
+            "prose",
+            "prose"
+          ],
+          "paragraphs": 2,
+          "sha256": "ee29c43ae8d89391d14496ce68d87170ef4a1a77040a1a7759eb55b618d9e0e2"
+        },
+        {
+          "slug": "daskar",
+          "types": [
+            "prose"
+          ],
+          "paragraphs": 7,
+          "sha256": "b7a9d0d94d272d241043f61f3c40ef6673cc84c0d0648132bfd9e276d1203af3"
+        },
+        {
+          "slug": "vozvraschenie-titanii",
+          "types": [
+            "prose"
+          ],
+          "paragraphs": 3,
+          "sha256": "084151e46d4e86531fcb705e382f06845333642ca2164aed25106b11806fa825"
+        },
+        {
+          "slug": "dyuny-adzhaidov",
+          "types": [
+            "prose"
+          ],
+          "paragraphs": 3,
+          "sha256": "cc660608d7228612c3a9ffdb751440ec12d741f0c9cb06d01a15d6eff5b1329e"
+        },
+        {
+          "slug": "dva-velikih-zmeya",
+          "types": [
+            "prose"
+          ],
+          "paragraphs": 4,
+          "sha256": "cd363e98d56bcebb67916a7c5e261ed2faf312195033e63f5b9bc0ebe8ebdd8c"
+        },
+        {
+          "slug": "chotgory-slepye-providtsy",
+          "types": [
+            "prose",
+            "prose"
+          ],
+          "paragraphs": 2,
+          "sha256": "5b49edd3651ba1a352cda60195392335ac7ce11e4d04728ae673547adae232e9"
+        },
+        {
+          "slug": "zakon-nebes",
+          "types": [
+            "prose",
+            "prose",
+            "prose",
+            "prose",
+            "prose"
+          ],
+          "paragraphs": 7,
+          "sha256": "dd260c7b2a0be568d72e4aaddf79c64a44c2f780c5eb1245a4431e6e76bd1755"
+        },
+        {
+          "slug": "gorod-torgovli-abora",
+          "types": [
+            "prose"
+          ],
+          "paragraphs": 2,
+          "sha256": "78d944c7c127014ecf933d2a3ffefe01eb49b0b9989f715f845c4ba4f352d8fb"
+        },
+        {
+          "slug": "voyna-yarostnoy-zmei",
+          "types": [
+            "prose",
+            "prose"
+          ],
+          "paragraphs": 7,
+          "sha256": "08cc85ec336fd658b0f67cf84efd4302a0043c41551977d8b52fe078c3817c88"
+        },
+        {
+          "slug": "rastsvet-gildiy",
+          "types": [
+            "prose"
+          ],
+          "paragraphs": 4,
+          "sha256": "049e0b58d01c1f7805f31bfa1ce40b60e10b05ccdde758b112c03f527bb3b89b"
+        },
+        {
+          "slug": "poslednyaya-noch",
+          "types": [
+            "prose"
+          ],
+          "paragraphs": 3,
+          "sha256": "f5c13e7c0e32e61b081f47d5eb96e631041792864a2a882f68df78d9f32f74e4"
+        },
+        {
+          "slug": "obyatie",
+          "types": [
+            "prose"
+          ],
+          "paragraphs": 6,
+          "sha256": "bc55120fe6c1d6ff1c91bdf68a4dc71f3f1e45b917f940a0f89f566dca91c0ff"
+        },
+        {
+          "slug": "padenie-baraskusa",
+          "types": [
+            "prose"
+          ],
+          "paragraphs": 2,
+          "sha256": "72f92231407115e7a4a9b79cc7250f8f60ec4d202ebc5055838c08b96a4eaf1f"
+        }
+      ]
+    },
+    {
+      "slug": "vremya-vetrov",
+      "introBlocks": 0,
+      "witnesses": [
+        {
+          "slug": "narekateli",
+          "types": [
+            "prose"
+          ],
+          "paragraphs": 6,
+          "sha256": "04058ac45df3c6468256d647b5341aae832dda4f267fec81e3df987dcf510909"
+        },
+        {
+          "slug": "vozvraschenie-beloy-tsitadeli",
+          "types": [
+            "prose"
+          ],
+          "paragraphs": 1,
+          "sha256": "32522c859d37bc38977afb8cb01b95ceb089a562874a000f7c9d3d7e2700a009"
+        },
+        {
+          "slug": "vysokiy-krug",
+          "types": [
+            "prose"
+          ],
+          "paragraphs": 2,
+          "sha256": "1090766f959a4b7380446206f16a71985376390435c2e2ea641b66ebe7069319"
+        },
+        {
+          "slug": "mifrasovyy-put",
+          "types": [
+            "prose"
+          ],
+          "paragraphs": 1,
+          "sha256": "f9b2d4f101019e52538e879692c4a2984e021e9db57461fb8f626b25d6e6751e"
+        },
+        {
+          "slug": "rastsvet-danguna",
+          "types": [
+            "prose"
+          ],
+          "paragraphs": 1,
+          "sha256": "23b27ccbb77ea5a9d860898499b845c9704de22ee798841cd4a2b48dd10ec605"
+        },
+        {
+          "slug": "videnie-arhona",
+          "types": [
+            "prose"
+          ],
+          "paragraphs": 4,
+          "sha256": "35a44792b4f0ea5036e4df0cd49a0da90a75c088cf3c5009fabd8545c40ef978"
+        },
+        {
+          "slug": "velikiy-agha-hurhona",
+          "types": [
+            "prose"
+          ],
+          "paragraphs": 1,
+          "sha256": "5b5682f4d27dec12248af0d99c57d818b4925910244ee569e941b9334bc7fc64"
+        },
+        {
+          "slug": "plamennyy-yazyk",
+          "types": [
+            "prose",
+            "prose"
+          ],
+          "paragraphs": 2,
+          "sha256": "0847ca4f3fd06787ac5c4cac2d714355484d58b643ca07c991f9d4c588c26006"
+        },
+        {
+          "slug": "put-maraka",
+          "types": [
+            "prose"
+          ],
+          "paragraphs": 3,
+          "sha256": "d9ffb219dc69bd43e2036d75106d540874eb42917e6c73b6c8737e7f0811cc09"
+        },
+        {
+          "slug": "temnaya-nit",
+          "types": [
+            "prose",
+            "verse",
+            "prose"
+          ],
+          "paragraphs": 6,
+          "sha256": "d2fad21cfe5aa74f89234f9c01fe0d5732813a3d4ac7030ef3879a200386de49"
+        }
+      ]
+    }
+  ],
+  "sourceFile": "LORE.docx",
+  "counts": {
+    "eras": 7,
+    "witnesses": 37,
+    "artwork": 8
+  }
+}

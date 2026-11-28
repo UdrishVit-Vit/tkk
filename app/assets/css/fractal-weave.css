@@ -173,48 +173,6 @@ html[data-theme][data-design="fractal-weave"] {
     min-height: var(--ds-control-size);
   }
 
-  /* The history thread retains the established chronology and emblem geometry. */
-  & .lore-history { background: var(--theme-canvas) !important; }
-  & .lore-history .lore-viewport { background: var(--theme-canvas); }
-  & .lore-history .lore-rail {
-    width: 168px;
-    background: var(--theme-surface);
-    border-color: var(--theme-border);
-    box-shadow: none;
-  }
-  & .lore-rail :is(p, small, button), & .lore-rail__map { color: var(--theme-secondary) !important; }
-  & .lore-rail > p { font: var(--ds-type-metadata); letter-spacing: .08em; }
-  & .lore-rail button { min-height: var(--ds-control-size); column-gap: var(--ds-space-1); }
-  & .lore-rail button span { font: var(--ds-type-metadata); white-space: normal; overflow-wrap: anywhere; }
-  & .lore-rail button.is-active { background: var(--theme-selected); color: var(--theme-text) !important; }
-  & .lore-rail button small, & .history-entry__card small { font: var(--ds-type-numerical); font-variant-numeric: tabular-nums; }
-  & .history-intro h1 { color: var(--theme-text); font: var(--ds-type-display); }
-  & .history-era__title h2 { color: var(--theme-text); font: var(--ds-type-h2); }
-  & .history-era__title:is(:hover, :focus-visible) h2 { color: var(--theme-accent-strong); }
-  & .history-entry__card strong { color: var(--theme-text); font: var(--ds-type-h3); }
-  & :is(.history-intro__copy > p, .history-intro aside span, .history-end span) { color: var(--theme-secondary); font: var(--ds-type-metadata); }
-  & :is(.history-intro aside p, .history-era__title p, .history-entry__card p) {
-    max-width: var(--ds-reading-width);
-    color: var(--theme-secondary);
-    text-shadow: none;
-    font: var(--ds-type-editorial);
-  }
-  & .history-entry__card {
-    padding: var(--ds-space-8) var(--ds-space-6) var(--ds-space-4);
-    border-color: var(--theme-border);
-    background: var(--theme-surface);
-    box-shadow: none;
-  }
-  & .history-entry__card::after { content: none; }
-  & .history-entry__card:is(:hover, :focus-visible) { background: var(--theme-hover); border-color: var(--theme-border-strong); }
-  & :is(.history-thread > b, .history-end i, .history-entry__node i, .lore-rail button > i) {
-    background: var(--theme-canvas);
-    border-color: var(--theme-thread);
-    box-shadow: none;
-  }
-  & .history-thread > i:nth-child(1), & .history-entry__node::before { background: var(--theme-thread); box-shadow: none; }
-  & .history-node--era:not(.has-emblem) { background: var(--theme-interactive); border-color: var(--theme-border-strong); animation: none; box-shadow: none; }
-
   /* The glossary index and its existing filter panel. */
   & .lore-glossary { --gold: var(--theme-accent); --gold-bright: var(--theme-accent-strong); }
   @media screen {

@@ -1,0 +1,2438 @@
+{
+  "browser": "Chrome/158.0.8127.37",
+  "matrix": [
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "void",
+      "status": 200,
+      "file": "void-390.png",
+      "passed": true,
+      "errors": [],
+      "title": "Нить Башни Мафраш",
+      "ids": [
+        "zhertva-purusha",
+        "epoha-rassveta",
+        "epoha-pererozhdeniya",
+        "epoha-sveta",
+        "epoha-lyudey",
+        "epoha-vosstanovleniya",
+        "vremya-vetrov"
+      ],
+      "chapters": [
+        [],
+        [
+          "voyna-iskry"
+        ],
+        [
+          "pervoe-znamenie",
+          "porcha",
+          "vechnyy-zmey",
+          "tingir"
+        ],
+        [],
+        [
+          "vremena-koroley",
+          "elor-poteryannyy-starshiy-brat",
+          "korol-koroley",
+          "obman",
+          "vtoroe-znamenie",
+          "ochischenie",
+          "geroy-raskola",
+          "istoriya-daskara",
+          "leto-treh-solnts"
+        ],
+        [
+          "poteryannye-domeny-i-bogi-kochevniki",
+          "daskar",
+          "vozvraschenie-titanii",
+          "dyuny-adzhaidov",
+          "dva-velikih-zmeya",
+          "chotgory-slepye-providtsy",
+          "zakon-nebes",
+          "gorod-torgovli-abora",
+          "voyna-yarostnoy-zmei",
+          "rastsvet-gildiy",
+          "poslednyaya-noch",
+          "obyatie",
+          "padenie-baraskusa"
+        ],
+        [
+          "narekateli",
+          "vozvraschenie-beloy-tsitadeli",
+          "vysokiy-krug",
+          "mifrasovyy-put",
+          "rastsvet-danguna",
+          "videnie-arhona",
+          "velikiy-agha-hurhona",
+          "plamennyy-yazyk",
+          "put-maraka",
+          "temnaya-nit"
+        ]
+      ],
+      "images": [
+        {
+          "src": "/assets/nodes/historia.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/zhertva-purusha.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-rassveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-pererozhdeniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-sveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-lyudey.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-vosstanovleniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/vremya-vetrov.webp",
+          "ok": true
+        }
+      ],
+      "overflow": 0,
+      "fonts": [
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text"
+      ],
+      "prose": "\"FW Literata\", Georgia, serif",
+      "sealFilter": "brightness(1)",
+      "axis": "\"\""
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "theme": "void",
+      "status": 200,
+      "file": "void-768.png",
+      "passed": true,
+      "errors": [],
+      "title": "Нить Башни Мафраш",
+      "ids": [
+        "zhertva-purusha",
+        "epoha-rassveta",
+        "epoha-pererozhdeniya",
+        "epoha-sveta",
+        "epoha-lyudey",
+        "epoha-vosstanovleniya",
+        "vremya-vetrov"
+      ],
+      "chapters": [
+        [],
+        [
+          "voyna-iskry"
+        ],
+        [
+          "pervoe-znamenie",
+          "porcha",
+          "vechnyy-zmey",
+          "tingir"
+        ],
+        [],
+        [
+          "vremena-koroley",
+          "elor-poteryannyy-starshiy-brat",
+          "korol-koroley",
+          "obman",
+          "vtoroe-znamenie",
+          "ochischenie",
+          "geroy-raskola",
+          "istoriya-daskara",
+          "leto-treh-solnts"
+        ],
+        [
+          "poteryannye-domeny-i-bogi-kochevniki",
+          "daskar",
+          "vozvraschenie-titanii",
+          "dyuny-adzhaidov",
+          "dva-velikih-zmeya",
+          "chotgory-slepye-providtsy",
+          "zakon-nebes",
+          "gorod-torgovli-abora",
+          "voyna-yarostnoy-zmei",
+          "rastsvet-gildiy",
+          "poslednyaya-noch",
+          "obyatie",
+          "padenie-baraskusa"
+        ],
+        [
+          "narekateli",
+          "vozvraschenie-beloy-tsitadeli",
+          "vysokiy-krug",
+          "mifrasovyy-put",
+          "rastsvet-danguna",
+          "videnie-arhona",
+          "velikiy-agha-hurhona",
+          "plamennyy-yazyk",
+          "put-maraka",
+          "temnaya-nit"
+        ]
+      ],
+      "images": [
+        {
+          "src": "/assets/nodes/historia.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/zhertva-purusha.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-rassveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-pererozhdeniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-sveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-lyudey.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-vosstanovleniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/vremya-vetrov.webp",
+          "ok": true
+        }
+      ],
+      "overflow": 0,
+      "fonts": [
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text"
+      ],
+      "prose": "\"FW Literata\", Georgia, serif",
+      "sealFilter": "brightness(1)",
+      "axis": "\"\""
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "theme": "void",
+      "status": 200,
+      "file": "void-1440.png",
+      "passed": true,
+      "errors": [],
+      "title": "Нить Башни Мафраш",
+      "ids": [
+        "zhertva-purusha",
+        "epoha-rassveta",
+        "epoha-pererozhdeniya",
+        "epoha-sveta",
+        "epoha-lyudey",
+        "epoha-vosstanovleniya",
+        "vremya-vetrov"
+      ],
+      "chapters": [
+        [],
+        [
+          "voyna-iskry"
+        ],
+        [
+          "pervoe-znamenie",
+          "porcha",
+          "vechnyy-zmey",
+          "tingir"
+        ],
+        [],
+        [
+          "vremena-koroley",
+          "elor-poteryannyy-starshiy-brat",
+          "korol-koroley",
+          "obman",
+          "vtoroe-znamenie",
+          "ochischenie",
+          "geroy-raskola",
+          "istoriya-daskara",
+          "leto-treh-solnts"
+        ],
+        [
+          "poteryannye-domeny-i-bogi-kochevniki",
+          "daskar",
+          "vozvraschenie-titanii",
+          "dyuny-adzhaidov",
+          "dva-velikih-zmeya",
+          "chotgory-slepye-providtsy",
+          "zakon-nebes",
+          "gorod-torgovli-abora",
+          "voyna-yarostnoy-zmei",
+          "rastsvet-gildiy",
+          "poslednyaya-noch",
+          "obyatie",
+          "padenie-baraskusa"
+        ],
+        [
+          "narekateli",
+          "vozvraschenie-beloy-tsitadeli",
+          "vysokiy-krug",
+          "mifrasovyy-put",
+          "rastsvet-danguna",
+          "videnie-arhona",
+          "velikiy-agha-hurhona",
+          "plamennyy-yazyk",
+          "put-maraka",
+          "temnaya-nit"
+        ]
+      ],
+      "images": [
+        {
+          "src": "/assets/nodes/historia.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/zhertva-purusha.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-rassveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-pererozhdeniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-sveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-lyudey.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-vosstanovleniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/vremya-vetrov.webp",
+          "ok": true
+        }
+      ],
+      "overflow": 0,
+      "fonts": [
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text"
+      ],
+      "prose": "\"FW Literata\", Georgia, serif",
+      "sealFilter": "brightness(1)",
+      "axis": "\"\""
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "void",
+      "status": 200,
+      "file": "void-1920.png",
+      "passed": true,
+      "errors": [],
+      "title": "Нить Башни Мафраш",
+      "ids": [
+        "zhertva-purusha",
+        "epoha-rassveta",
+        "epoha-pererozhdeniya",
+        "epoha-sveta",
+        "epoha-lyudey",
+        "epoha-vosstanovleniya",
+        "vremya-vetrov"
+      ],
+      "chapters": [
+        [],
+        [
+          "voyna-iskry"
+        ],
+        [
+          "pervoe-znamenie",
+          "porcha",
+          "vechnyy-zmey",
+          "tingir"
+        ],
+        [],
+        [
+          "vremena-koroley",
+          "elor-poteryannyy-starshiy-brat",
+          "korol-koroley",
+          "obman",
+          "vtoroe-znamenie",
+          "ochischenie",
+          "geroy-raskola",
+          "istoriya-daskara",
+          "leto-treh-solnts"
+        ],
+        [
+          "poteryannye-domeny-i-bogi-kochevniki",
+          "daskar",
+          "vozvraschenie-titanii",
+          "dyuny-adzhaidov",
+          "dva-velikih-zmeya",
+          "chotgory-slepye-providtsy",
+          "zakon-nebes",
+          "gorod-torgovli-abora",
+          "voyna-yarostnoy-zmei",
+          "rastsvet-gildiy",
+          "poslednyaya-noch",
+          "obyatie",
+          "padenie-baraskusa"
+        ],
+        [
+          "narekateli",
+          "vozvraschenie-beloy-tsitadeli",
+          "vysokiy-krug",
+          "mifrasovyy-put",
+          "rastsvet-danguna",
+          "videnie-arhona",
+          "velikiy-agha-hurhona",
+          "plamennyy-yazyk",
+          "put-maraka",
+          "temnaya-nit"
+        ]
+      ],
+      "images": [
+        {
+          "src": "/assets/nodes/historia.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/zhertva-purusha.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-rassveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-pererozhdeniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-sveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-lyudey.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-vosstanovleniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/vremya-vetrov.webp",
+          "ok": true
+        }
+      ],
+      "overflow": 0,
+      "fonts": [
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text"
+      ],
+      "prose": "\"FW Literata\", Georgia, serif",
+      "sealFilter": "brightness(1)",
+      "axis": "\"\""
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "shamas",
+      "status": 200,
+      "file": "shamas-390.png",
+      "passed": true,
+      "errors": [],
+      "title": "Нить Башни Мафраш",
+      "ids": [
+        "zhertva-purusha",
+        "epoha-rassveta",
+        "epoha-pererozhdeniya",
+        "epoha-sveta",
+        "epoha-lyudey",
+        "epoha-vosstanovleniya",
+        "vremya-vetrov"
+      ],
+      "chapters": [
+        [],
+        [
+          "voyna-iskry"
+        ],
+        [
+          "pervoe-znamenie",
+          "porcha",
+          "vechnyy-zmey",
+          "tingir"
+        ],
+        [],
+        [
+          "vremena-koroley",
+          "elor-poteryannyy-starshiy-brat",
+          "korol-koroley",
+          "obman",
+          "vtoroe-znamenie",
+          "ochischenie",
+          "geroy-raskola",
+          "istoriya-daskara",
+          "leto-treh-solnts"
+        ],
+        [
+          "poteryannye-domeny-i-bogi-kochevniki",
+          "daskar",
+          "vozvraschenie-titanii",
+          "dyuny-adzhaidov",
+          "dva-velikih-zmeya",
+          "chotgory-slepye-providtsy",
+          "zakon-nebes",
+          "gorod-torgovli-abora",
+          "voyna-yarostnoy-zmei",
+          "rastsvet-gildiy",
+          "poslednyaya-noch",
+          "obyatie",
+          "padenie-baraskusa"
+        ],
+        [
+          "narekateli",
+          "vozvraschenie-beloy-tsitadeli",
+          "vysokiy-krug",
+          "mifrasovyy-put",
+          "rastsvet-danguna",
+          "videnie-arhona",
+          "velikiy-agha-hurhona",
+          "plamennyy-yazyk",
+          "put-maraka",
+          "temnaya-nit"
+        ]
+      ],
+      "images": [
+        {
+          "src": "/assets/nodes/historia.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/zhertva-purusha.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-rassveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-pererozhdeniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-sveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-lyudey.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-vosstanovleniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/vremya-vetrov.webp",
+          "ok": true
+        }
+      ],
+      "overflow": 0,
+      "fonts": [
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text"
+      ],
+      "prose": "\"FW Literata\", Georgia, serif",
+      "sealFilter": "brightness(0.57) saturate(1.35)",
+      "axis": "\"\""
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "theme": "shamas",
+      "status": 200,
+      "file": "shamas-768.png",
+      "passed": true,
+      "errors": [],
+      "title": "Нить Башни Мафраш",
+      "ids": [
+        "zhertva-purusha",
+        "epoha-rassveta",
+        "epoha-pererozhdeniya",
+        "epoha-sveta",
+        "epoha-lyudey",
+        "epoha-vosstanovleniya",
+        "vremya-vetrov"
+      ],
+      "chapters": [
+        [],
+        [
+          "voyna-iskry"
+        ],
+        [
+          "pervoe-znamenie",
+          "porcha",
+          "vechnyy-zmey",
+          "tingir"
+        ],
+        [],
+        [
+          "vremena-koroley",
+          "elor-poteryannyy-starshiy-brat",
+          "korol-koroley",
+          "obman",
+          "vtoroe-znamenie",
+          "ochischenie",
+          "geroy-raskola",
+          "istoriya-daskara",
+          "leto-treh-solnts"
+        ],
+        [
+          "poteryannye-domeny-i-bogi-kochevniki",
+          "daskar",
+          "vozvraschenie-titanii",
+          "dyuny-adzhaidov",
+          "dva-velikih-zmeya",
+          "chotgory-slepye-providtsy",
+          "zakon-nebes",
+          "gorod-torgovli-abora",
+          "voyna-yarostnoy-zmei",
+          "rastsvet-gildiy",
+          "poslednyaya-noch",
+          "obyatie",
+          "padenie-baraskusa"
+        ],
+        [
+          "narekateli",
+          "vozvraschenie-beloy-tsitadeli",
+          "vysokiy-krug",
+          "mifrasovyy-put",
+          "rastsvet-danguna",
+          "videnie-arhona",
+          "velikiy-agha-hurhona",
+          "plamennyy-yazyk",
+          "put-maraka",
+          "temnaya-nit"
+        ]
+      ],
+      "images": [
+        {
+          "src": "/assets/nodes/historia.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/zhertva-purusha.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-rassveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-pererozhdeniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-sveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-lyudey.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-vosstanovleniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/vremya-vetrov.webp",
+          "ok": true
+        }
+      ],
+      "overflow": 0,
+      "fonts": [
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text"
+      ],
+      "prose": "\"FW Literata\", Georgia, serif",
+      "sealFilter": "brightness(0.57) saturate(1.35)",
+      "axis": "\"\""
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "theme": "shamas",
+      "status": 200,
+      "file": "shamas-1440.png",
+      "passed": true,
+      "errors": [],
+      "title": "Нить Башни Мафраш",
+      "ids": [
+        "zhertva-purusha",
+        "epoha-rassveta",
+        "epoha-pererozhdeniya",
+        "epoha-sveta",
+        "epoha-lyudey",
+        "epoha-vosstanovleniya",
+        "vremya-vetrov"
+      ],
+      "chapters": [
+        [],
+        [
+          "voyna-iskry"
+        ],
+        [
+          "pervoe-znamenie",
+          "porcha",
+          "vechnyy-zmey",
+          "tingir"
+        ],
+        [],
+        [
+          "vremena-koroley",
+          "elor-poteryannyy-starshiy-brat",
+          "korol-koroley",
+          "obman",
+          "vtoroe-znamenie",
+          "ochischenie",
+          "geroy-raskola",
+          "istoriya-daskara",
+          "leto-treh-solnts"
+        ],
+        [
+          "poteryannye-domeny-i-bogi-kochevniki",
+          "daskar",
+          "vozvraschenie-titanii",
+          "dyuny-adzhaidov",
+          "dva-velikih-zmeya",
+          "chotgory-slepye-providtsy",
+          "zakon-nebes",
+          "gorod-torgovli-abora",
+          "voyna-yarostnoy-zmei",
+          "rastsvet-gildiy",
+          "poslednyaya-noch",
+          "obyatie",
+          "padenie-baraskusa"
+        ],
+        [
+          "narekateli",
+          "vozvraschenie-beloy-tsitadeli",
+          "vysokiy-krug",
+          "mifrasovyy-put",
+          "rastsvet-danguna",
+          "videnie-arhona",
+          "velikiy-agha-hurhona",
+          "plamennyy-yazyk",
+          "put-maraka",
+          "temnaya-nit"
+        ]
+      ],
+      "images": [
+        {
+          "src": "/assets/nodes/historia.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/zhertva-purusha.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-rassveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-pererozhdeniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-sveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-lyudey.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-vosstanovleniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/vremya-vetrov.webp",
+          "ok": true
+        }
+      ],
+      "overflow": 0,
+      "fonts": [
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text"
+      ],
+      "prose": "\"FW Literata\", Georgia, serif",
+      "sealFilter": "brightness(0.57) saturate(1.35)",
+      "axis": "\"\""
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "shamas",
+      "status": 200,
+      "file": "shamas-1920.png",
+      "passed": true,
+      "errors": [],
+      "title": "Нить Башни Мафраш",
+      "ids": [
+        "zhertva-purusha",
+        "epoha-rassveta",
+        "epoha-pererozhdeniya",
+        "epoha-sveta",
+        "epoha-lyudey",
+        "epoha-vosstanovleniya",
+        "vremya-vetrov"
+      ],
+      "chapters": [
+        [],
+        [
+          "voyna-iskry"
+        ],
+        [
+          "pervoe-znamenie",
+          "porcha",
+          "vechnyy-zmey",
+          "tingir"
+        ],
+        [],
+        [
+          "vremena-koroley",
+          "elor-poteryannyy-starshiy-brat",
+          "korol-koroley",
+          "obman",
+          "vtoroe-znamenie",
+          "ochischenie",
+          "geroy-raskola",
+          "istoriya-daskara",
+          "leto-treh-solnts"
+        ],
+        [
+          "poteryannye-domeny-i-bogi-kochevniki",
+          "daskar",
+          "vozvraschenie-titanii",
+          "dyuny-adzhaidov",
+          "dva-velikih-zmeya",
+          "chotgory-slepye-providtsy",
+          "zakon-nebes",
+          "gorod-torgovli-abora",
+          "voyna-yarostnoy-zmei",
+          "rastsvet-gildiy",
+          "poslednyaya-noch",
+          "obyatie",
+          "padenie-baraskusa"
+        ],
+        [
+          "narekateli",
+          "vozvraschenie-beloy-tsitadeli",
+          "vysokiy-krug",
+          "mifrasovyy-put",
+          "rastsvet-danguna",
+          "videnie-arhona",
+          "velikiy-agha-hurhona",
+          "plamennyy-yazyk",
+          "put-maraka",
+          "temnaya-nit"
+        ]
+      ],
+      "images": [
+        {
+          "src": "/assets/nodes/historia.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/zhertva-purusha.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-rassveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-pererozhdeniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-sveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-lyudey.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-vosstanovleniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/vremya-vetrov.webp",
+          "ok": true
+        }
+      ],
+      "overflow": 0,
+      "fonts": [
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text"
+      ],
+      "prose": "\"FW Literata\", Georgia, serif",
+      "sealFilter": "brightness(0.57) saturate(1.35)",
+      "axis": "\"\""
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "manu",
+      "status": 200,
+      "file": "manu-390.png",
+      "passed": true,
+      "errors": [],
+      "title": "Нить Башни Мафраш",
+      "ids": [
+        "zhertva-purusha",
+        "epoha-rassveta",
+        "epoha-pererozhdeniya",
+        "epoha-sveta",
+        "epoha-lyudey",
+        "epoha-vosstanovleniya",
+        "vremya-vetrov"
+      ],
+      "chapters": [
+        [],
+        [
+          "voyna-iskry"
+        ],
+        [
+          "pervoe-znamenie",
+          "porcha",
+          "vechnyy-zmey",
+          "tingir"
+        ],
+        [],
+        [
+          "vremena-koroley",
+          "elor-poteryannyy-starshiy-brat",
+          "korol-koroley",
+          "obman",
+          "vtoroe-znamenie",
+          "ochischenie",
+          "geroy-raskola",
+          "istoriya-daskara",
+          "leto-treh-solnts"
+        ],
+        [
+          "poteryannye-domeny-i-bogi-kochevniki",
+          "daskar",
+          "vozvraschenie-titanii",
+          "dyuny-adzhaidov",
+          "dva-velikih-zmeya",
+          "chotgory-slepye-providtsy",
+          "zakon-nebes",
+          "gorod-torgovli-abora",
+          "voyna-yarostnoy-zmei",
+          "rastsvet-gildiy",
+          "poslednyaya-noch",
+          "obyatie",
+          "padenie-baraskusa"
+        ],
+        [
+          "narekateli",
+          "vozvraschenie-beloy-tsitadeli",
+          "vysokiy-krug",
+          "mifrasovyy-put",
+          "rastsvet-danguna",
+          "videnie-arhona",
+          "velikiy-agha-hurhona",
+          "plamennyy-yazyk",
+          "put-maraka",
+          "temnaya-nit"
+        ]
+      ],
+      "images": [
+        {
+          "src": "/assets/nodes/historia.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/zhertva-purusha.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-rassveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-pererozhdeniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-sveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-lyudey.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-vosstanovleniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/vremya-vetrov.webp",
+          "ok": true
+        }
+      ],
+      "overflow": 0,
+      "fonts": [
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text"
+      ],
+      "prose": "\"FW Literata\", Georgia, serif",
+      "sealFilter": "grayscale(1) brightness(0.55)",
+      "axis": "\"\""
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "theme": "manu",
+      "status": 200,
+      "file": "manu-768.png",
+      "passed": true,
+      "errors": [],
+      "title": "Нить Башни Мафраш",
+      "ids": [
+        "zhertva-purusha",
+        "epoha-rassveta",
+        "epoha-pererozhdeniya",
+        "epoha-sveta",
+        "epoha-lyudey",
+        "epoha-vosstanovleniya",
+        "vremya-vetrov"
+      ],
+      "chapters": [
+        [],
+        [
+          "voyna-iskry"
+        ],
+        [
+          "pervoe-znamenie",
+          "porcha",
+          "vechnyy-zmey",
+          "tingir"
+        ],
+        [],
+        [
+          "vremena-koroley",
+          "elor-poteryannyy-starshiy-brat",
+          "korol-koroley",
+          "obman",
+          "vtoroe-znamenie",
+          "ochischenie",
+          "geroy-raskola",
+          "istoriya-daskara",
+          "leto-treh-solnts"
+        ],
+        [
+          "poteryannye-domeny-i-bogi-kochevniki",
+          "daskar",
+          "vozvraschenie-titanii",
+          "dyuny-adzhaidov",
+          "dva-velikih-zmeya",
+          "chotgory-slepye-providtsy",
+          "zakon-nebes",
+          "gorod-torgovli-abora",
+          "voyna-yarostnoy-zmei",
+          "rastsvet-gildiy",
+          "poslednyaya-noch",
+          "obyatie",
+          "padenie-baraskusa"
+        ],
+        [
+          "narekateli",
+          "vozvraschenie-beloy-tsitadeli",
+          "vysokiy-krug",
+          "mifrasovyy-put",
+          "rastsvet-danguna",
+          "videnie-arhona",
+          "velikiy-agha-hurhona",
+          "plamennyy-yazyk",
+          "put-maraka",
+          "temnaya-nit"
+        ]
+      ],
+      "images": [
+        {
+          "src": "/assets/nodes/historia.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/zhertva-purusha.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-rassveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-pererozhdeniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-sveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-lyudey.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-vosstanovleniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/vremya-vetrov.webp",
+          "ok": true
+        }
+      ],
+      "overflow": 0,
+      "fonts": [
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text"
+      ],
+      "prose": "\"FW Literata\", Georgia, serif",
+      "sealFilter": "grayscale(1) brightness(0.55)",
+      "axis": "\"\""
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "theme": "manu",
+      "status": 200,
+      "file": "manu-1440.png",
+      "passed": true,
+      "errors": [],
+      "title": "Нить Башни Мафраш",
+      "ids": [
+        "zhertva-purusha",
+        "epoha-rassveta",
+        "epoha-pererozhdeniya",
+        "epoha-sveta",
+        "epoha-lyudey",
+        "epoha-vosstanovleniya",
+        "vremya-vetrov"
+      ],
+      "chapters": [
+        [],
+        [
+          "voyna-iskry"
+        ],
+        [
+          "pervoe-znamenie",
+          "porcha",
+          "vechnyy-zmey",
+          "tingir"
+        ],
+        [],
+        [
+          "vremena-koroley",
+          "elor-poteryannyy-starshiy-brat",
+          "korol-koroley",
+          "obman",
+          "vtoroe-znamenie",
+          "ochischenie",
+          "geroy-raskola",
+          "istoriya-daskara",
+          "leto-treh-solnts"
+        ],
+        [
+          "poteryannye-domeny-i-bogi-kochevniki",
+          "daskar",
+          "vozvraschenie-titanii",
+          "dyuny-adzhaidov",
+          "dva-velikih-zmeya",
+          "chotgory-slepye-providtsy",
+          "zakon-nebes",
+          "gorod-torgovli-abora",
+          "voyna-yarostnoy-zmei",
+          "rastsvet-gildiy",
+          "poslednyaya-noch",
+          "obyatie",
+          "padenie-baraskusa"
+        ],
+        [
+          "narekateli",
+          "vozvraschenie-beloy-tsitadeli",
+          "vysokiy-krug",
+          "mifrasovyy-put",
+          "rastsvet-danguna",
+          "videnie-arhona",
+          "velikiy-agha-hurhona",
+          "plamennyy-yazyk",
+          "put-maraka",
+          "temnaya-nit"
+        ]
+      ],
+      "images": [
+        {
+          "src": "/assets/nodes/historia.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/zhertva-purusha.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-rassveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-pererozhdeniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-sveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-lyudey.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-vosstanovleniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/vremya-vetrov.webp",
+          "ok": true
+        }
+      ],
+      "overflow": 0,
+      "fonts": [
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text"
+      ],
+      "prose": "\"FW Literata\", Georgia, serif",
+      "sealFilter": "grayscale(1) brightness(0.55)",
+      "axis": "\"\""
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "manu",
+      "status": 200,
+      "file": "manu-1920.png",
+      "passed": true,
+      "errors": [],
+      "title": "Нить Башни Мафраш",
+      "ids": [
+        "zhertva-purusha",
+        "epoha-rassveta",
+        "epoha-pererozhdeniya",
+        "epoha-sveta",
+        "epoha-lyudey",
+        "epoha-vosstanovleniya",
+        "vremya-vetrov"
+      ],
+      "chapters": [
+        [],
+        [
+          "voyna-iskry"
+        ],
+        [
+          "pervoe-znamenie",
+          "porcha",
+          "vechnyy-zmey",
+          "tingir"
+        ],
+        [],
+        [
+          "vremena-koroley",
+          "elor-poteryannyy-starshiy-brat",
+          "korol-koroley",
+          "obman",
+          "vtoroe-znamenie",
+          "ochischenie",
+          "geroy-raskola",
+          "istoriya-daskara",
+          "leto-treh-solnts"
+        ],
+        [
+          "poteryannye-domeny-i-bogi-kochevniki",
+          "daskar",
+          "vozvraschenie-titanii",
+          "dyuny-adzhaidov",
+          "dva-velikih-zmeya",
+          "chotgory-slepye-providtsy",
+          "zakon-nebes",
+          "gorod-torgovli-abora",
+          "voyna-yarostnoy-zmei",
+          "rastsvet-gildiy",
+          "poslednyaya-noch",
+          "obyatie",
+          "padenie-baraskusa"
+        ],
+        [
+          "narekateli",
+          "vozvraschenie-beloy-tsitadeli",
+          "vysokiy-krug",
+          "mifrasovyy-put",
+          "rastsvet-danguna",
+          "videnie-arhona",
+          "velikiy-agha-hurhona",
+          "plamennyy-yazyk",
+          "put-maraka",
+          "temnaya-nit"
+        ]
+      ],
+      "images": [
+        {
+          "src": "/assets/nodes/historia.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/zhertva-purusha.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-rassveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-pererozhdeniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-sveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-lyudey.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-vosstanovleniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/vremya-vetrov.webp",
+          "ok": true
+        }
+      ],
+      "overflow": 0,
+      "fonts": [
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text"
+      ],
+      "prose": "\"FW Literata\", Georgia, serif",
+      "sealFilter": "grayscale(1) brightness(0.55)",
+      "axis": "\"\""
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "madness",
+      "status": 200,
+      "file": "madness-390.png",
+      "passed": true,
+      "errors": [],
+      "title": "Нить Башни Мафраш",
+      "ids": [
+        "zhertva-purusha",
+        "epoha-rassveta",
+        "epoha-pererozhdeniya",
+        "epoha-sveta",
+        "epoha-lyudey",
+        "epoha-vosstanovleniya",
+        "vremya-vetrov"
+      ],
+      "chapters": [
+        [],
+        [
+          "voyna-iskry"
+        ],
+        [
+          "pervoe-znamenie",
+          "porcha",
+          "vechnyy-zmey",
+          "tingir"
+        ],
+        [],
+        [
+          "vremena-koroley",
+          "elor-poteryannyy-starshiy-brat",
+          "korol-koroley",
+          "obman",
+          "vtoroe-znamenie",
+          "ochischenie",
+          "geroy-raskola",
+          "istoriya-daskara",
+          "leto-treh-solnts"
+        ],
+        [
+          "poteryannye-domeny-i-bogi-kochevniki",
+          "daskar",
+          "vozvraschenie-titanii",
+          "dyuny-adzhaidov",
+          "dva-velikih-zmeya",
+          "chotgory-slepye-providtsy",
+          "zakon-nebes",
+          "gorod-torgovli-abora",
+          "voyna-yarostnoy-zmei",
+          "rastsvet-gildiy",
+          "poslednyaya-noch",
+          "obyatie",
+          "padenie-baraskusa"
+        ],
+        [
+          "narekateli",
+          "vozvraschenie-beloy-tsitadeli",
+          "vysokiy-krug",
+          "mifrasovyy-put",
+          "rastsvet-danguna",
+          "videnie-arhona",
+          "velikiy-agha-hurhona",
+          "plamennyy-yazyk",
+          "put-maraka",
+          "temnaya-nit"
+        ]
+      ],
+      "images": [
+        {
+          "src": "/assets/nodes/historia.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/zhertva-purusha.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-rassveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-pererozhdeniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-sveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-lyudey.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-vosstanovleniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/vremya-vetrov.webp",
+          "ok": true
+        }
+      ],
+      "overflow": 0,
+      "fonts": [
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text"
+      ],
+      "prose": "\"FW Literata\", Georgia, serif",
+      "sealFilter": "brightness(1)",
+      "axis": "\"\""
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "theme": "madness",
+      "status": 200,
+      "file": "madness-768.png",
+      "passed": true,
+      "errors": [],
+      "title": "Нить Башни Мафраш",
+      "ids": [
+        "zhertva-purusha",
+        "epoha-rassveta",
+        "epoha-pererozhdeniya",
+        "epoha-sveta",
+        "epoha-lyudey",
+        "epoha-vosstanovleniya",
+        "vremya-vetrov"
+      ],
+      "chapters": [
+        [],
+        [
+          "voyna-iskry"
+        ],
+        [
+          "pervoe-znamenie",
+          "porcha",
+          "vechnyy-zmey",
+          "tingir"
+        ],
+        [],
+        [
+          "vremena-koroley",
+          "elor-poteryannyy-starshiy-brat",
+          "korol-koroley",
+          "obman",
+          "vtoroe-znamenie",
+          "ochischenie",
+          "geroy-raskola",
+          "istoriya-daskara",
+          "leto-treh-solnts"
+        ],
+        [
+          "poteryannye-domeny-i-bogi-kochevniki",
+          "daskar",
+          "vozvraschenie-titanii",
+          "dyuny-adzhaidov",
+          "dva-velikih-zmeya",
+          "chotgory-slepye-providtsy",
+          "zakon-nebes",
+          "gorod-torgovli-abora",
+          "voyna-yarostnoy-zmei",
+          "rastsvet-gildiy",
+          "poslednyaya-noch",
+          "obyatie",
+          "padenie-baraskusa"
+        ],
+        [
+          "narekateli",
+          "vozvraschenie-beloy-tsitadeli",
+          "vysokiy-krug",
+          "mifrasovyy-put",
+          "rastsvet-danguna",
+          "videnie-arhona",
+          "velikiy-agha-hurhona",
+          "plamennyy-yazyk",
+          "put-maraka",
+          "temnaya-nit"
+        ]
+      ],
+      "images": [
+        {
+          "src": "/assets/nodes/historia.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/zhertva-purusha.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-rassveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-pererozhdeniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-sveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-lyudey.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-vosstanovleniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/vremya-vetrov.webp",
+          "ok": true
+        }
+      ],
+      "overflow": 0,
+      "fonts": [
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text"
+      ],
+      "prose": "\"FW Literata\", Georgia, serif",
+      "sealFilter": "brightness(1)",
+      "axis": "\"\""
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "theme": "madness",
+      "status": 200,
+      "file": "madness-1440.png",
+      "passed": true,
+      "errors": [],
+      "title": "Нить Башни Мафраш",
+      "ids": [
+        "zhertva-purusha",
+        "epoha-rassveta",
+        "epoha-pererozhdeniya",
+        "epoha-sveta",
+        "epoha-lyudey",
+        "epoha-vosstanovleniya",
+        "vremya-vetrov"
+      ],
+      "chapters": [
+        [],
+        [
+          "voyna-iskry"
+        ],
+        [
+          "pervoe-znamenie",
+          "porcha",
+          "vechnyy-zmey",
+          "tingir"
+        ],
+        [],
+        [
+          "vremena-koroley",
+          "elor-poteryannyy-starshiy-brat",
+          "korol-koroley",
+          "obman",
+          "vtoroe-znamenie",
+          "ochischenie",
+          "geroy-raskola",
+          "istoriya-daskara",
+          "leto-treh-solnts"
+        ],
+        [
+          "poteryannye-domeny-i-bogi-kochevniki",
+          "daskar",
+          "vozvraschenie-titanii",
+          "dyuny-adzhaidov",
+          "dva-velikih-zmeya",
+          "chotgory-slepye-providtsy",
+          "zakon-nebes",
+          "gorod-torgovli-abora",
+          "voyna-yarostnoy-zmei",
+          "rastsvet-gildiy",
+          "poslednyaya-noch",
+          "obyatie",
+          "padenie-baraskusa"
+        ],
+        [
+          "narekateli",
+          "vozvraschenie-beloy-tsitadeli",
+          "vysokiy-krug",
+          "mifrasovyy-put",
+          "rastsvet-danguna",
+          "videnie-arhona",
+          "velikiy-agha-hurhona",
+          "plamennyy-yazyk",
+          "put-maraka",
+          "temnaya-nit"
+        ]
+      ],
+      "images": [
+        {
+          "src": "/assets/nodes/historia.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/zhertva-purusha.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-rassveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-pererozhdeniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-sveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-lyudey.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-vosstanovleniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/vremya-vetrov.webp",
+          "ok": true
+        }
+      ],
+      "overflow": 0,
+      "fonts": [
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text"
+      ],
+      "prose": "\"FW Literata\", Georgia, serif",
+      "sealFilter": "brightness(1)",
+      "axis": "\"\""
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "madness",
+      "status": 200,
+      "file": "madness-1920.png",
+      "passed": true,
+      "errors": [],
+      "title": "Нить Башни Мафраш",
+      "ids": [
+        "zhertva-purusha",
+        "epoha-rassveta",
+        "epoha-pererozhdeniya",
+        "epoha-sveta",
+        "epoha-lyudey",
+        "epoha-vosstanovleniya",
+        "vremya-vetrov"
+      ],
+      "chapters": [
+        [],
+        [
+          "voyna-iskry"
+        ],
+        [
+          "pervoe-znamenie",
+          "porcha",
+          "vechnyy-zmey",
+          "tingir"
+        ],
+        [],
+        [
+          "vremena-koroley",
+          "elor-poteryannyy-starshiy-brat",
+          "korol-koroley",
+          "obman",
+          "vtoroe-znamenie",
+          "ochischenie",
+          "geroy-raskola",
+          "istoriya-daskara",
+          "leto-treh-solnts"
+        ],
+        [
+          "poteryannye-domeny-i-bogi-kochevniki",
+          "daskar",
+          "vozvraschenie-titanii",
+          "dyuny-adzhaidov",
+          "dva-velikih-zmeya",
+          "chotgory-slepye-providtsy",
+          "zakon-nebes",
+          "gorod-torgovli-abora",
+          "voyna-yarostnoy-zmei",
+          "rastsvet-gildiy",
+          "poslednyaya-noch",
+          "obyatie",
+          "padenie-baraskusa"
+        ],
+        [
+          "narekateli",
+          "vozvraschenie-beloy-tsitadeli",
+          "vysokiy-krug",
+          "mifrasovyy-put",
+          "rastsvet-danguna",
+          "videnie-arhona",
+          "velikiy-agha-hurhona",
+          "plamennyy-yazyk",
+          "put-maraka",
+          "temnaya-nit"
+        ]
+      ],
+      "images": [
+        {
+          "src": "/assets/nodes/historia.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/zhertva-purusha.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-rassveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-pererozhdeniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-sveta.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-lyudey.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/epoha-vosstanovleniya.webp",
+          "ok": true
+        },
+        {
+          "src": "/assets/nodes/vremya-vetrov.webp",
+          "ok": true
+        }
+      ],
+      "overflow": 0,
+      "fonts": [
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Cormorant Garamond",
+        "FW Cormorant Garamond",
+        "FW Literata",
+        "FW Literata",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text",
+        "FW Golos Text"
+      ],
+      "prose": "\"FW Literata\", Georgia, serif",
+      "sealFilter": "brightness(1)",
+      "axis": "\"\""
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "Text, hierarchy, paths and original artwork",
+      "status": "passed",
+      "details": {
+        "eras": 7,
+        "chapters": 37,
+        "verseBlocks": 2,
+        "matched": true
+      }
+    },
+    {
+      "name": "Direct fragment, keyboard disclosure, current epoch and previous/next",
+      "status": "passed",
+      "details": {
+        "keyboard": true,
+        "keys": [
+          "Enter",
+          "PageDown",
+          "Home"
+        ],
+        "epoch": "epoha-rassveta"
+      }
+    },
+    {
+      "name": "Related Lore and direct chapter routes",
+      "status": "passed",
+      "details": {
+        "atlas": "/lore/shards?era=epoha-rassveta",
+        "chapter": "voyna-iskry",
+        "relatedHttp": 3
+      }
+    },
+    {
+      "name": "Hover, motion preferences, print and forced colors",
+      "status": "passed",
+      "details": {
+        "hover": true,
+        "reducedMotion": true,
+        "print": true,
+        "forcedColors": true
+      }
+    },
+    {
+      "name": "Theme switch and persistence",
+      "status": "passed",
+      "details": {
+        "theme": "shamas"
+      }
+    }
+  ],
+  "smoke": [
+    {
+      "route": "/lore",
+      "status": 200,
+      "errors": [],
+      "warningCount": 0,
+      "passed": true
+    },
+    {
+      "route": "/lore/glossary",
+      "status": 200,
+      "errors": [],
+      "warningCount": 0,
+      "passed": true
+    },
+    {
+      "route": "/lore/shards",
+      "status": 200,
+      "errors": [],
+      "warningCount": 48,
+      "warningSample": "[Vue warn]: Failed setting prop \"transform\" on <g>: value rotate(45) scale(0.8) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+      "passed": true
+    },
+    {
+      "route": "/dnd5e",
+      "status": 200,
+      "errors": [],
+      "warningCount": 0,
+      "passed": true
+    },
+    {
+      "route": "/dnd55e",
+      "status": 200,
+      "errors": [],
+      "warningCount": 0,
+      "passed": true
+    },
+    {
+      "route": "/pf2e",
+      "status": 200,
+      "errors": [],
+      "warningCount": 0,
+      "passed": true
+    }
+  ],
+  "ssr": [
+    {
+      "theme": "void",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "theme": "shamas",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "theme": "manu",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "theme": "madness",
+      "status": 200,
+      "passed": true
+    }
+  ],
+  "captured": {
+    "matrix": [
+      "screenshots/void-390.png",
+      "screenshots/void-768.png",
+      "screenshots/void-1440.png",
+      "screenshots/void-1920.png",
+      "screenshots/shamas-390.png",
+      "screenshots/shamas-768.png",
+      "screenshots/shamas-1440.png",
+      "screenshots/shamas-1920.png",
+      "screenshots/manu-390.png",
+      "screenshots/manu-768.png",
+      "screenshots/manu-1440.png",
+      "screenshots/manu-1920.png",
+      "screenshots/madness-390.png",
+      "screenshots/madness-768.png",
+      "screenshots/madness-1440.png",
+      "screenshots/madness-1920.png"
+    ],
+    "full": [
+      {
+        "file": "screenshots/void-full.png",
+        "width": 1440,
+        "height": 11409
+      },
+      {
+        "file": "screenshots/shamas-full.png",
+        "width": 1440,
+        "height": 11409
+      },
+      {
+        "file": "screenshots/manu-full.png",
+        "width": 1440,
+        "height": 11409
+      },
+      {
+        "file": "screenshots/madness-full.png",
+        "width": 1440,
+        "height": 11409
+      }
+    ],
+    "comparison": [
+      "comparison/void-before-1440.png",
+      "comparison/shamas-before-1440.png",
+      "comparison/manu-before-1440.png",
+      "comparison/madness-before-1440.png"
+    ],
+    "states": [
+      "screenshots/manu-selected-epoch.png",
+      "screenshots/manu-witness-open.png",
+      "screenshots/manu-focus-visible.png",
+      "screenshots/manu-hover.png",
+      "screenshots/manu-reduced-motion.png",
+      "screenshots/manu-forced-colors.png",
+      "screenshots/manu-print.png"
+    ]
+  },
+  "nodeTests": {
+    "passed": 13,
+    "command": "node --test scripts/test-fractal-weave.mjs scripts/test-lore-chronicle.mjs scripts/test-lore-glossary.mjs scripts/test-reference-search.mjs"
+  },
+  "build": {
+    "command": "pnpm build",
+    "telemetryDisabled": true,
+    "exitCode": 0,
+    "warnings": [
+      "Nitro external dependency warning",
+      "Large minified chunks",
+      "Rollup removed misplaced PURE annotations in a dependency",
+      "Legacy trailing slash package export mappings"
+    ]
+  },
+  "production": {
+    "ssr": [
+      {
+        "theme": "void",
+        "status": 200,
+        "epochs": 7,
+        "witnesses": 37
+      },
+      {
+        "theme": "shamas",
+        "status": 200,
+        "epochs": 7,
+        "witnesses": 37
+      },
+      {
+        "theme": "manu",
+        "status": 200,
+        "epochs": 7,
+        "witnesses": 37
+      },
+      {
+        "theme": "madness",
+        "status": 200,
+        "epochs": 7,
+        "witnesses": 37
+      }
+    ],
+    "directRoutes": [
+      {
+        "path": "/lore/history/zhertva-purusha",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-rassveta",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-rassveta?chapter=voyna-iskry",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-pererozhdeniya",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-pererozhdeniya?chapter=pervoe-znamenie",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-pererozhdeniya?chapter=porcha",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-pererozhdeniya?chapter=vechnyy-zmey",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-pererozhdeniya?chapter=tingir",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-sveta",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-lyudey",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-lyudey?chapter=vremena-koroley",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-lyudey?chapter=elor-poteryannyy-starshiy-brat",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-lyudey?chapter=korol-koroley",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-lyudey?chapter=obman",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-lyudey?chapter=vtoroe-znamenie",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-lyudey?chapter=ochischenie",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-lyudey?chapter=geroy-raskola",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-lyudey?chapter=istoriya-daskara",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-lyudey?chapter=leto-treh-solnts",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-vosstanovleniya",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-vosstanovleniya?chapter=poteryannye-domeny-i-bogi-kochevniki",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-vosstanovleniya?chapter=daskar",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-vosstanovleniya?chapter=vozvraschenie-titanii",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-vosstanovleniya?chapter=dyuny-adzhaidov",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-vosstanovleniya?chapter=dva-velikih-zmeya",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-vosstanovleniya?chapter=chotgory-slepye-providtsy",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-vosstanovleniya?chapter=zakon-nebes",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-vosstanovleniya?chapter=gorod-torgovli-abora",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-vosstanovleniya?chapter=voyna-yarostnoy-zmei",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-vosstanovleniya?chapter=rastsvet-gildiy",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-vosstanovleniya?chapter=poslednyaya-noch",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-vosstanovleniya?chapter=obyatie",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/epoha-vosstanovleniya?chapter=padenie-baraskusa",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/vremya-vetrov",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/vremya-vetrov?chapter=narekateli",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/vremya-vetrov?chapter=vozvraschenie-beloy-tsitadeli",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/vremya-vetrov?chapter=vysokiy-krug",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/vremya-vetrov?chapter=mifrasovyy-put",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/vremya-vetrov?chapter=rastsvet-danguna",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/vremya-vetrov?chapter=videnie-arhona",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/vremya-vetrov?chapter=velikiy-agha-hurhona",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/vremya-vetrov?chapter=plamennyy-yazyk",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/vremya-vetrov?chapter=put-maraka",
+        "status": 200
+      },
+      {
+        "path": "/lore/history/vremya-vetrov?chapter=temnaya-nit",
+        "status": 200
+      }
+    ],
+    "hydration": {
+      "theme": "manu",
+      "epochs": 7,
+      "witnesses": 37,
+      "active": "#epoha-rassveta",
+      "seal": "grayscale(1) brightness(0.55)",
+      "overflow": 0,
+      "errors": [],
+      "disclosure": true
+    },
+    "redirect": {
+      "status": 301,
+      "location": "/lore/history/epoha-rassveta?chapter=voyna-iskry"
+    },
+    "serverStderr": ""
+  },
+  "notes": [
+    "Chromium viewport and media emulation; physical devices and printer hardware were outside this run.",
+    "A harness initially waited for a legacy chapter URL as its final URL. The repeat validated the existing HTTP 301 explicitly.",
+    "Existing Vue SVG warnings on Shards are recorded under smoke.",
+    "Full shots are the full scrollable index with disclosures closed. An open witness is shown separately."
+  ]
+}

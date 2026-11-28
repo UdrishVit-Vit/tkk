@@ -1481,7 +1481,7 @@ if (initialClass) await loadClassData()
     </div>
 
     <LazyClassPage v-if="vm.showClassPage" :vm="vm" :state="state" @up="closeClass" />
-    <LazyLoreHistoryPage v-if="vm.showLoreHistory" :theme="vm.th" @up="closeLoreHistory" />
+    <LazyLoreHistoryPage v-if="vm.showLoreHistory" @up="closeLoreHistory" />
     <LazyLoreGuildsPage v-if="vm.showLoreGuilds" :theme="vm.th" @up="closeLoreHistory" />
     <LazyLoreCalendarPage v-if="vm.showLoreCalendar" :theme="vm.th" @up="closeLoreHistory" />
     <LazyLoreGlossaryPage v-if="vm.showLoreGlossary" :theme="vm.th" @up="closeLoreHistory" />
