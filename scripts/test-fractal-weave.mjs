@@ -43,9 +43,9 @@ const report = {
   themes: {},
 }
 
-test('Fractal Weave is restricted to the four Lore indexes', () => {
-  for (const path of ['/lore', '/lore/history', '/lore/glossary', '/lore/shards/']) assert.ok(isFractalWeaveRoute(path), path)
-  for (const path of ['/lore/history/epoha-sveta', '/lore/glossary/azrak', '/lore/calendar', '/dnd5e', '/dnd55e', '/pf2e']) {
+test('Fractal Weave includes only the pilot Lore indexes and archive entry routes', () => {
+  for (const path of ['/lore', '/lore/history', '/lore/glossary', '/lore/glossary/azrak', '/lore/shards/']) assert.ok(isFractalWeaveRoute(path), path)
+  for (const path of ['/lore/history/epoha-sveta', '/lore/glossary/azrak/extra', '/lore/calendar', '/dnd5e', '/dnd55e', '/pf2e']) {
     assert.equal(isFractalWeaveRoute(path), false, path)
   }
 })

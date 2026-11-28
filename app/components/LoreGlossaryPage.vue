@@ -14,6 +14,7 @@ import {
 import { ogniChapterLink } from '~/data/loreOgniGlossary/index.js'
 import { LORE_DOSSIERS } from '~/data/loreDossiers.js'
 import { glossaryTermPath, glossaryThreadLinks } from '~/data/loreGlossaryThreads.js'
+import { buildArchiveSearchIndex, normalizeArchiveText, searchArchive } from '~/data/loreGlossarySearch.js'
 import { isFractalWeaveRoute } from '~/data/fractalWeave.js'
 
 defineProps({ theme: { type: Object, default: () => ({}) } })
@@ -64,10 +65,7 @@ const HISTORY_LABELS = {
 const categoryMap = Object.fromEntries(LORE_GLOSSARY_CATEGORIES.map(item => [item.id, item]))
 // Вид точнее категории: категория — навигация, вид — что это такое.
 const typeMap = Object.fromEntries(LORE_ENTITY_TYPES.map(item => [item.id, item]))
-const normalize = value => String(value || '')
-  .toLocaleLowerCase('ru-RU')
-  .replace(/ё/g, 'е')
-  .replace(/[’'«»]/g, '')
+const normalize = normalizeArchiveText
 
 function sourceIdsFor(term) {
   return term?.sources?.length
@@ -178,37 +176,27 @@ const activeFilterCount = computed(() => [
   chapterCut.value > 0,
 ].filter(Boolean).length)
 
-const termsBeforeLetter = computed(() => {
-  const needle = normalize(query.value).trim()
-  return glossary.value
-    .filter(term => activeCategory.value === 'all' || term.category === activeCategory.value)
-    .filter(term => activeSource.value === 'all' || sourceIdsFor(term).includes(activeSource.value))
-    .filter(term => !historyOnly.value || Boolean(term.history))
-    .filter(term => !relatedOnly.value || Boolean(term.related?.length || term.links?.length || glossaryThreadLinks(term.ogni).length))
-    .filter((term) => {
-      if (!needle) return true
-      const source = sourceFor(term)
-      return normalize([
-        term.term,
-        ...(term.aliases || []),
-        term.definition,
-        source?.title,
-        term.attributedTo || source?.attributedTo,
-      ].join(' ')).includes(needle)
-    })
-})
+const searchIndex = computed(() => buildArchiveSearchIndex(glossary.value, {
+  categories: categoryMap,
+  types: typeMap,
+  sources: LORE_GLOSSARY_SOURCES,
+}))
+
+const filteredSearchIndex = computed(() => searchIndex.value.filter(({ term }) => (
+  (activeCategory.value === 'all' || term.category === activeCategory.value)
+  && (activeSource.value === 'all' || sourceIdsFor(term).includes(activeSource.value))
+  && (!historyOnly.value || Boolean(term.history))
+  && (!relatedOnly.value || Boolean(term.related?.length || term.links?.length || glossaryThreadLinks(term.ogni).length))
+)))
+
+const termsBeforeLetter = computed(() => searchArchive(filteredSearchIndex.value, query.value, sortDirection.value))
 
 const alphabet = computed(() => [...new Set(
   termsBeforeLetter.value.map(term => term.term[0].toLocaleUpperCase('ru-RU')),
 )].sort((a, b) => a.localeCompare(b, 'ru')))
 
 const filteredTerms = computed(() => termsBeforeLetter.value
-  .filter(term => activeLetter.value === 'all' || term.term.toLocaleUpperCase('ru-RU').startsWith(activeLetter.value))
-  .slice()
-  .sort((a, b) => {
-    const result = a.term.localeCompare(b.term, 'ru')
-    return sortDirection.value === 'asc' ? result : -result
-  }))
+  .filter(term => activeLetter.value === 'all' || term.term.toLocaleUpperCase('ru-RU').startsWith(activeLetter.value)))
 
 // Статья живёт по собственному адресу: /lore/glossary/<id>. Старая ссылка вида
 // ?term=<id> продолжает работать — на неё уже могли сослаться.
@@ -235,6 +223,7 @@ const selected = computed(() => (
 const selectedSource = computed(() => sourceFor(selected.value))
 const selectedSources = computed(() => sourcesFor(selected.value).filter(source => source.id !== 'ogni'))
 const campaignThreads = computed(() => glossaryThreadLinks(selected.value?.ogni))
+const hasArchiveConnections = computed(() => Boolean(relatedTerms.value.length || campaignThreads.value.length || selectedSources.value.length || selected.value?.history))
 const selectedAttribution = computed(() => selected.value?.attributedTo || selectedSource.value?.attributedTo)
 const relatedTerms = computed(() => {
   const visible = glossaryById.value
@@ -472,7 +461,7 @@ function chooseCategory(id) {
 // Термин, кликнутый прямо в тексте статьи.
 function openTerm(id) {
   closeTermCard()
-  chooseRelated(glossary.value.find(term => term.id === id) || LORE_GLOSSARY_BY_ID[id])
+  chooseTerm(glossaryById.value.get(id))
 }
 
 // Всплывающая карточка термина: средняя ступень между словом и статьёй.
@@ -480,25 +469,27 @@ function openTerm(id) {
 // умеет держать несколько статей и спрашивает, какая имелась в виду.
 const termCardIds = ref([])
 const termCardRect = ref(null)
-const termCardTerms = computed(() => termCardIds.value
-  .map(id => glossary.value.find(term => term.id === id) || LORE_GLOSSARY_BY_ID[id])
-  .filter(Boolean))
+let previewButton = null
+
+const termCardTerms = computed(() => termCardIds.value.map(id => glossaryById.value.get(id)).filter(Boolean))
 
 function showTermCard({ ids, rect }) {
-  termCardIds.value = Array.isArray(ids) ? ids : [ids]
+  termCardIds.value = (Array.isArray(ids) ? ids : [ids]).filter(id => glossaryById.value.has(id))
   termCardRect.value = rect
 }
 
-function closeTermCard() {
-  termCardIds.value = []
-  termCardRect.value = null
+function showRelatedPreview(event, id) {
+  previewButton = event.currentTarget
+  showTermCard({ ids: id, rect: previewButton.getBoundingClientRect() })
+  nextTick(() => document.querySelector('.term-card button')?.focus({ preventScroll: true }))
 }
 
-function chooseRelated(term) {
-  activeCategory.value = 'all'
-  activeSource.value = 'all'
-  activeLetter.value = 'all'
-  chooseTerm(term)
+function closeTermCard(restoreFocus = false) {
+  const trigger = previewButton
+  previewButton = null
+  termCardIds.value = []
+  termCardRect.value = null
+  if (restoreFocus) trigger?.focus({ preventScroll: true })
 }
 
 function resetFilters() {
@@ -745,15 +736,15 @@ function handleKeydown(event) {
     return
   }
   if (event.key === 'Escape') {
-    if (termCardIds.value.length) closeTermCard()
+    if (termCardIds.value.length) closeTermCard(true)
     else if (detailExpanded.value) detailExpanded.value = false
     else if (filtersOpen.value) setFiltersOpen(false)
-    else if (mobileDetailOpen.value) mobileDetailOpen.value = false
+    else if (mobileDetailOpen.value) closeDetail()
     else return
     return
   }
   if (!['ArrowUp', 'ArrowDown'].includes(event.key) || ['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName)) return
-  if (!filteredTerms.value.length) return
+  if (!listPanel.value?.contains(document.activeElement) || !filteredTerms.value.length) return
   event.preventDefault()
   const current = Math.max(0, filteredTerms.value.findIndex(term => term.id === selected.value?.id))
   const direction = event.key === 'ArrowDown' ? 1 : -1
@@ -795,7 +786,7 @@ function dismissTermCard(event) {
   if (!termCardIds.value.length) return
   if (event?.type === 'pointerdown') {
     const target = event.target
-    if (target?.closest?.('.term-card') || target?.closest?.('.lore-term')) return
+    if (target?.closest?.('.term-card, .lore-term, .archive-preview')) return
   }
   closeTermCard()
 }
@@ -819,53 +810,19 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <main class="lore-glossary ds-reference" :class="{ 'detail-expanded': detailExpanded, 'filters-active': filtersOpen }">
+  <main class="lore-glossary ds-reference knowledge-archive" :class="{ 'detail-expanded': detailExpanded, 'filters-active': filtersOpen }">
     <div class="glossary-texture" aria-hidden="true" />
 
-    <aside class="category-rail" aria-label="Категории глоссария">
-      <header>
-        <span>Архив понятий</span>
-        <strong>Категории</strong>
-      </header>
-      <nav>
-        <button :class="{ active: activeCategory === 'all' }" type="button" @click="chooseCategory('all')">
-          <i /><span><b>Все понятия</b><small>Полный свод мира</small></span><em>{{ glossary.length }}</em>
-        </button>
-        <button
-          v-for="category in LORE_GLOSSARY_CATEGORIES"
-          :key="category.id"
-          :class="{ active: activeCategory === category.id }"
-          type="button"
-          @click="chooseCategory(category.id)"
-        >
-          <i /><span><b>{{ category.title }}</b><small>{{ category.short }}</small></span><em>{{ categoryCounts[category.id] }}</em>
-        </button>
-      </nav>
-      <footer>
-        <span>Источники свода</span>
-        <b>Башня Мафраш · Огни</b>
-        <small>{{ sourceCounts['threads-of-unseen'] }} + {{ sourceCounts.ogni }} записей</small>
-      </footer>
-    </aside>
-
     <section class="glossary-layout">
-      <header class="index-heading">
-        <p>LORE · Справочник мира Эноа</p>
-        <h1>Глоссарий</h1>
-        <span role="status">{{ filteredTerms.length }} из {{ glossary.length }} записей</span>
-      </header>
-
-      <div class="thread-column">
-        <button class="main-sigil" type="button" title="Вернуться в раздел Lore" aria-label="Вернуться в раздел Lore" @click="navigateTo('/lore')">
-          <img src="/assets/nodes/glossary-lore.webp" width="512" height="512" alt="Символ глоссария Эноа">
-        </button>
-        <div class="central-thread" aria-hidden="true"><i /><i /><i /><i /></div>
-        <div class="current-knot" aria-hidden="true"><i /></div>
-      </div>
-
-      <header class="detail-heading">
-        <span>Запись архива</span>
-        <p><i /> Выберите понятие слева, чтобы прочитать полное толкование</p>
+      <header class="archive-masthead">
+        <div>
+          <p class="archive-kicker">Архив Башни Мафраш</p>
+          <h1>Глоссарий Эноа</h1>
+          <p class="archive-catalogue">{{ glossary.length }} записей · {{ LORE_GLOSSARY_CATEGORIES.length }} категорий</p>
+        </div>
+        <NuxtLink to="/lore" class="archive-seal" aria-label="Вернуться в раздел Lore">
+          <img src="/assets/nodes/glossary-lore.webp" width="512" height="512" alt="">
+        </NuxtLink>
       </header>
 
       <section class="index-panel" aria-label="Перечень терминов">
@@ -991,13 +948,18 @@ onBeforeUnmount(() => {
           </section>
         </Transition>
 
-        <div class="mobile-categories" aria-label="Категории">
-          <button class="ds-control ds-button" type="button" :aria-pressed="activeCategory === 'all'" @click="chooseCategory('all')">Все</button>
-          <button v-for="category in LORE_GLOSSARY_CATEGORIES" :key="category.id" class="ds-control ds-button" type="button" :aria-pressed="activeCategory === category.id" @click="chooseCategory(category.id)">{{ category.title }}</button>
-        </div>
+        <label class="archive-category">
+          <span>Категория</span>
+          <select :value="activeCategory" @change="chooseCategory($event.target.value)">
+            <option value="all">Все понятия ({{ glossary.length }})</option>
+            <option v-for="category in LORE_GLOSSARY_CATEGORIES" :key="category.id" :value="category.id">
+              {{ category.title }} ({{ categoryCounts[category.id] }})
+            </option>
+          </select>
+        </label>
 
         <div class="results-bar">
-          <span>{{ categoryMap[activeCategory]?.title || 'Все понятия' }}</span>
+          <span role="status">{{ filteredTerms.length }} из {{ glossary.length }} записей</span>
           <em v-if="chapterCut || seasonNumber !== latestSeason?.season" class="chapter-badge">
             сезон {{ seasonNumber }}<template v-if="chapterCut"> · до главы {{ chapterCut }}</template>
           </em>
@@ -1011,6 +973,7 @@ onBeforeUnmount(() => {
             :data-term-id="term.id"
             class="ds-control"
             :class="{ active: selected?.id === term.id }"
+            :aria-current="activeId === term.id ? 'true' : undefined"
             type="button"
             @click="chooseTerm(term)"
           >
@@ -1041,7 +1004,7 @@ onBeforeUnmount(() => {
         @touchend="onSwipeEnd"
         @touchcancel="onSwipeEnd"
       >
-        <button class="mobile-close" type="button" @click="mobileDetailOpen = false">← К списку понятий</button>
+        <button class="mobile-close" type="button" @click="closeDetail">← К списку понятий</button>
         <div v-if="selected && detailVisible" class="detail-actions" aria-label="Действия с карточкой">
           <span v-if="actionMessage" class="action-message">{{ actionMessage }}</span>
           <button type="button" :title="detailExpanded ? 'Свернуть' : 'Развернуть на весь экран'" :aria-label="detailExpanded ? 'Свернуть карточку' : 'Развернуть карточку на весь экран'" @click="toggleExpand">
@@ -1053,6 +1016,8 @@ onBeforeUnmount(() => {
           <button type="button" title="Закрыть" aria-label="Закрыть карточку" @click="closeDetail"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19" /></svg></button>
         </div>
         <template v-if="selected && detailVisible">
+          <div class="archive-record-grid" :class="{ 'has-connections': hasArchiveConnections }">
+            <div class="archive-prose">
           <div class="detail-meta">
             <span>{{ typeMap[selected.type]?.title || categoryMap[selected.category]?.title }}</span>
             <em>{{ selectedNumber }}</em>
@@ -1064,43 +1029,6 @@ onBeforeUnmount(() => {
           <p v-if="showLead" class="definition definition-lead"><LoreRichText :text="selected.definition" :skip-id="selected.id" @preview="showTermCard" /></p>
           <p v-else-if="!portraitFacets.length" class="definition"><span :class="dropcapMode === 'drop' ? 'definition-dropcap' : 'definition-versal'">{{ selected.definition.slice(0, 1) }}</span><LoreRichText :text="selected.definition.slice(1)" :skip-id="selected.id" @preview="showTermCard" /></p>
 
-
-          <section v-if="relatedTerms.length || campaignThreads.length" class="related-block" aria-labelledby="glossary-related-title">
-            <h3 id="glossary-related-title">Связанные нити</h3>
-            <ul>
-              <li v-for="relation in relatedTerms" :key="relation.key">
-                <NuxtLink
-                  class="relation-link ds-control"
-                  :to="relatedLocation(relation.id)"
-                  :title="relation.why || undefined"
-                  no-prefetch
-                >
-                  <i aria-hidden="true" />
-                  <span>
-                    <span v-if="relation.label" class="relation-label">{{ relation.label }}</span>
-                    <strong>{{ relation.term }}</strong>
-                  </span>
-                  <span class="relation-arrow" aria-hidden="true">→</span>
-                </NuxtLink>
-              </li>
-              <li v-for="chapter in campaignThreads.slice(0, 4)" :key="`ogni:${chapter.key}`">
-                <NuxtLink :to="chapter.to" class="relation-link ds-control" no-prefetch>
-                  <i aria-hidden="true" /><span><span class="relation-label">Упоминание в кампании</span><strong>{{ chapter.title }}</strong></span>
-                  <span class="relation-arrow" aria-hidden="true">→</span>
-                </NuxtLink>
-              </li>
-            </ul>
-            <details v-if="campaignThreads.length > 4" class="more-threads">
-              <summary class="ds-control">Другие главы «Огней» ({{ campaignThreads.length - 4 }})</summary>
-              <ul>
-                <li v-for="chapter in campaignThreads.slice(4)" :key="chapter.key">
-                  <NuxtLink :to="chapter.to" class="relation-link ds-control" no-prefetch>
-                    <i aria-hidden="true" /><strong>{{ chapter.title }}</strong><span class="relation-arrow" aria-hidden="true">→</span>
-                  </NuxtLink>
-                </li>
-              </ul>
-            </details>
-          </section>
 
           <section v-if="selectedDossier" class="dossier-block">
             <header>
@@ -1156,7 +1084,7 @@ onBeforeUnmount(() => {
                   :key="relation.id"
                   type="button"
                   :title="relation.chapter ? `Впервые вместе в главе ${relation.chapter}` : 'Связь без указания главы'"
-                  @click="chooseRelated(relation.target)"
+                  @click="chooseTerm(relation.target)"
                 >
                   <i />{{ loreDisplayTerm(relation.term) }}<em v-if="relation.chapter">{{ relation.chapter }}</em>
                 </button>
@@ -1173,6 +1101,52 @@ onBeforeUnmount(() => {
             <p v-else-if="!selected.ogni.facets.length" class="ogni-cut">
               Сущность упомянута в сезоне, но отдельных сведений о ней пока не записано.
             </p>
+          </section>
+
+            </div>
+            <aside v-if="hasArchiveConnections" class="archive-connections" aria-label="Связи и происхождение">
+          <section v-if="relatedTerms.length || campaignThreads.length" class="related-block" aria-labelledby="glossary-related-title">
+            <h3 id="glossary-related-title">Связанные нити</h3>
+            <ul>
+              <li v-for="relation in relatedTerms" :key="relation.key" class="archive-relation">
+                <NuxtLink
+                  class="relation-link ds-control"
+                  :to="relatedLocation(relation.id)"
+                  :title="relation.why || undefined"
+                  no-prefetch
+                >
+                  <i aria-hidden="true" />
+                  <span>
+                    <span v-if="relation.label" class="relation-label">{{ relation.label }}</span>
+                    <strong>{{ relation.term }}</strong>
+                  </span>
+                  <span class="relation-arrow" aria-hidden="true">→</span>
+                </NuxtLink>
+                <button
+                  type="button"
+                  class="archive-preview ds-control"
+                  aria-haspopup="dialog"
+                  :aria-label="`Предпросмотр: ${relation.term}`"
+                  @click="showRelatedPreview($event, relation.id)"
+                >+</button>
+              </li>
+              <li v-for="chapter in campaignThreads.slice(0, 4)" :key="`ogni:${chapter.key}`">
+                <NuxtLink :to="chapter.to" class="relation-link ds-control" no-prefetch>
+                  <i aria-hidden="true" /><span><span class="relation-label">Упоминание в кампании</span><strong>{{ chapter.title }}</strong></span>
+                  <span class="relation-arrow" aria-hidden="true">→</span>
+                </NuxtLink>
+              </li>
+            </ul>
+            <details v-if="campaignThreads.length > 4" class="more-threads">
+              <summary class="ds-control">Другие главы «Огней» ({{ campaignThreads.length - 4 }})</summary>
+              <ul>
+                <li v-for="chapter in campaignThreads.slice(4)" :key="chapter.key">
+                  <NuxtLink :to="chapter.to" class="relation-link ds-control" no-prefetch>
+                    <i aria-hidden="true" /><strong>{{ chapter.title }}</strong><span class="relation-arrow" aria-hidden="true">→</span>
+                  </NuxtLink>
+                </li>
+              </ul>
+            </details>
           </section>
 
           <section v-if="selectedSources.length" class="related-block thread-sources" aria-labelledby="glossary-source-title">
@@ -1195,6 +1169,8 @@ onBeforeUnmount(() => {
             <b>{{ HISTORY_LABELS[selected.history] || 'Открыть летопись' }}</b>
             <i>↗</i>
           </NuxtLink>
+            </aside>
+          </div>
         </template>
         <div v-else-if="detailVisible && selectedUnavailable" class="detail-empty" role="status">
           <i aria-hidden="true" />
@@ -1203,9 +1179,8 @@ onBeforeUnmount(() => {
         </div>
         <div v-else class="detail-empty">
           <i />
-          <span>Запись архива закрыта</span>
-          <b>Выберите понятие слева</b>
-          <p>Карточка откроется здесь и продолжит центральную нить.</p>
+                    <b>Выберите понятие из списка</b>
+          <p>В досье собраны толкование, связанные материалы и доступные сведения об источниках.</p>
         </div>
       </article>
     </section>
@@ -1216,7 +1191,7 @@ onBeforeUnmount(() => {
         :anchor="termCardRect"
         :type-titles="typeMap"
         @open="openTerm"
-        @close="closeTermCard"
+        @close="closeTermCard(true)"
       />
     </Teleport>
   </main>
@@ -1607,3 +1582,5 @@ a.relation-link:hover { border-color: var(--ds-focus); }
 }
 @media(prefers-reduced-motion:reduce){.lore-glossary *{scroll-behavior:auto!important;animation:none!important;transition-duration:.01ms!important}}
 </style>
+
+<style scoped src="../assets/css/knowledge-archive.css"></style>

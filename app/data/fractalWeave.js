@@ -1,8 +1,9 @@
-// Foundation 07.2 applies to these route indexes. Article pages keep their existing theme.
+// The knowledge archive shares the pilot roles on the glossary index and its entry routes.
 const LORE_PILOT_PATHS = new Set(['/lore', '/lore/history', '/lore/glossary', '/lore/shards'])
 
 export function isFractalWeaveRoute(path) {
-  return LORE_PILOT_PATHS.has(path.replace(/\/$/, ''))
+  const pathname = path.replace(/\/$/, '')
+  return LORE_PILOT_PATHS.has(pathname) || /^\/lore\/glossary\/[^/]+$/.test(pathname)
 }
 
 const themes = {

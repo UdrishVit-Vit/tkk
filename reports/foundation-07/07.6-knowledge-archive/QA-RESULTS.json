@@ -1,0 +1,889 @@
+{
+  "browser": "Chrome/158.0.8127.37",
+  "matrix": [
+    {
+      "theme": "void",
+      "width": 390,
+      "height": 844,
+      "file": "void-390.png",
+      "passed": true,
+      "result": {
+        "over": 0,
+        "entries": 971,
+        "theme": "void",
+        "title": "Глоссарий Эноа",
+        "seal": 512,
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "search": 210.625
+      },
+      "errors": []
+    },
+    {
+      "theme": "void",
+      "width": 768,
+      "height": 1024,
+      "file": "void-768.png",
+      "passed": true,
+      "result": {
+        "over": 0,
+        "entries": 971,
+        "theme": "void",
+        "title": "Глоссарий Эноа",
+        "seal": 512,
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "search": 118
+      },
+      "errors": []
+    },
+    {
+      "theme": "void",
+      "width": 1440,
+      "height": 900,
+      "file": "void-1440.png",
+      "passed": true,
+      "result": {
+        "over": 0,
+        "entries": 971,
+        "theme": "void",
+        "title": "Глоссарий Эноа",
+        "seal": 512,
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "search": 193.234375
+      },
+      "errors": []
+    },
+    {
+      "theme": "void",
+      "width": 1920,
+      "height": 1080,
+      "file": "void-1920.png",
+      "passed": true,
+      "result": {
+        "over": 0,
+        "entries": 971,
+        "theme": "void",
+        "title": "Глоссарий Эноа",
+        "seal": 512,
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "search": 193.234375
+      },
+      "errors": []
+    },
+    {
+      "theme": "shamas",
+      "width": 390,
+      "height": 844,
+      "file": "shamas-390.png",
+      "passed": true,
+      "result": {
+        "over": 0,
+        "entries": 971,
+        "theme": "shamas",
+        "title": "Глоссарий Эноа",
+        "seal": 512,
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "search": 210.625
+      },
+      "errors": []
+    },
+    {
+      "theme": "shamas",
+      "width": 768,
+      "height": 1024,
+      "file": "shamas-768.png",
+      "passed": true,
+      "result": {
+        "over": 0,
+        "entries": 971,
+        "theme": "shamas",
+        "title": "Глоссарий Эноа",
+        "seal": 512,
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "search": 118
+      },
+      "errors": []
+    },
+    {
+      "theme": "shamas",
+      "width": 1440,
+      "height": 900,
+      "file": "shamas-1440.png",
+      "passed": true,
+      "result": {
+        "over": 0,
+        "entries": 971,
+        "theme": "shamas",
+        "title": "Глоссарий Эноа",
+        "seal": 512,
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "search": 193.234375
+      },
+      "errors": []
+    },
+    {
+      "theme": "shamas",
+      "width": 1920,
+      "height": 1080,
+      "file": "shamas-1920.png",
+      "passed": true,
+      "result": {
+        "over": 0,
+        "entries": 971,
+        "theme": "shamas",
+        "title": "Глоссарий Эноа",
+        "seal": 512,
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "search": 193.234375
+      },
+      "errors": []
+    },
+    {
+      "theme": "manu",
+      "width": 390,
+      "height": 844,
+      "file": "manu-390.png",
+      "passed": true,
+      "result": {
+        "over": 0,
+        "entries": 971,
+        "theme": "manu",
+        "title": "Глоссарий Эноа",
+        "seal": 512,
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "search": 210.625
+      },
+      "errors": []
+    },
+    {
+      "theme": "manu",
+      "width": 768,
+      "height": 1024,
+      "file": "manu-768.png",
+      "passed": true,
+      "result": {
+        "over": 0,
+        "entries": 971,
+        "theme": "manu",
+        "title": "Глоссарий Эноа",
+        "seal": 512,
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "search": 118
+      },
+      "errors": []
+    },
+    {
+      "theme": "manu",
+      "width": 1440,
+      "height": 900,
+      "file": "manu-1440.png",
+      "passed": true,
+      "result": {
+        "over": 0,
+        "entries": 971,
+        "theme": "manu",
+        "title": "Глоссарий Эноа",
+        "seal": 512,
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "search": 193.234375
+      },
+      "errors": []
+    },
+    {
+      "theme": "manu",
+      "width": 1920,
+      "height": 1080,
+      "file": "manu-1920.png",
+      "passed": true,
+      "result": {
+        "over": 0,
+        "entries": 971,
+        "theme": "manu",
+        "title": "Глоссарий Эноа",
+        "seal": 512,
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "search": 193.234375
+      },
+      "errors": []
+    },
+    {
+      "theme": "madness",
+      "width": 390,
+      "height": 844,
+      "file": "madness-390.png",
+      "passed": true,
+      "result": {
+        "over": 0,
+        "entries": 971,
+        "theme": "madness",
+        "title": "Глоссарий Эноа",
+        "seal": 512,
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "search": 210.625
+      },
+      "errors": []
+    },
+    {
+      "theme": "madness",
+      "width": 768,
+      "height": 1024,
+      "file": "madness-768.png",
+      "passed": true,
+      "result": {
+        "over": 0,
+        "entries": 971,
+        "theme": "madness",
+        "title": "Глоссарий Эноа",
+        "seal": 512,
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "search": 118
+      },
+      "errors": []
+    },
+    {
+      "theme": "madness",
+      "width": 1440,
+      "height": 900,
+      "file": "madness-1440.png",
+      "passed": true,
+      "result": {
+        "over": 0,
+        "entries": 971,
+        "theme": "madness",
+        "title": "Глоссарий Эноа",
+        "seal": 512,
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "search": 193.234375
+      },
+      "errors": []
+    },
+    {
+      "theme": "madness",
+      "width": 1920,
+      "height": 1080,
+      "file": "madness-1920.png",
+      "passed": true,
+      "result": {
+        "over": 0,
+        "entries": 971,
+        "theme": "madness",
+        "title": "Глоссарий Эноа",
+        "seal": 512,
+        "fonts": [
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Cormorant Garamond",
+          "FW Cormorant Garamond",
+          "FW Literata",
+          "FW Literata",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text",
+          "FW Golos Text"
+        ],
+        "search": 193.234375
+      },
+      "errors": []
+    }
+  ],
+  "states": [
+    {
+      "theme": "void",
+      "label": "search",
+      "file": "void-search.png"
+    },
+    {
+      "theme": "void",
+      "label": "focus",
+      "file": "void-focus.png"
+    },
+    {
+      "theme": "void",
+      "label": "dossier",
+      "file": "void-dossier.png"
+    },
+    {
+      "theme": "void",
+      "label": "related",
+      "file": "void-related.png"
+    },
+    {
+      "theme": "void",
+      "label": "specialized",
+      "file": "void-specialized.png"
+    },
+    {
+      "theme": "void",
+      "label": "empty",
+      "file": "void-empty.png"
+    },
+    {
+      "theme": "shamas",
+      "label": "search",
+      "file": "shamas-search.png"
+    },
+    {
+      "theme": "shamas",
+      "label": "focus",
+      "file": "shamas-focus.png"
+    },
+    {
+      "theme": "shamas",
+      "label": "dossier",
+      "file": "shamas-dossier.png"
+    },
+    {
+      "theme": "shamas",
+      "label": "related",
+      "file": "shamas-related.png"
+    },
+    {
+      "theme": "shamas",
+      "label": "specialized",
+      "file": "shamas-specialized.png"
+    },
+    {
+      "theme": "shamas",
+      "label": "empty",
+      "file": "shamas-empty.png"
+    },
+    {
+      "theme": "manu",
+      "label": "search",
+      "file": "manu-search.png"
+    },
+    {
+      "theme": "manu",
+      "label": "focus",
+      "file": "manu-focus.png"
+    },
+    {
+      "theme": "manu",
+      "label": "dossier",
+      "file": "manu-dossier.png"
+    },
+    {
+      "theme": "manu",
+      "label": "related",
+      "file": "manu-related.png"
+    },
+    {
+      "theme": "manu",
+      "label": "specialized",
+      "file": "manu-specialized.png"
+    },
+    {
+      "theme": "manu",
+      "label": "empty",
+      "file": "manu-empty.png"
+    },
+    {
+      "theme": "madness",
+      "label": "search",
+      "file": "madness-search.png"
+    },
+    {
+      "theme": "madness",
+      "label": "focus",
+      "file": "madness-focus.png"
+    },
+    {
+      "theme": "madness",
+      "label": "dossier",
+      "file": "madness-dossier.png"
+    },
+    {
+      "theme": "madness",
+      "label": "related",
+      "file": "madness-related.png"
+    },
+    {
+      "theme": "madness",
+      "label": "specialized",
+      "file": "madness-specialized.png"
+    },
+    {
+      "theme": "madness",
+      "label": "empty",
+      "file": "madness-empty.png"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "Combined filters, archive search, empty state and reset",
+      "status": "passed",
+      "details": {
+        "filtered": 26,
+        "reset": 971,
+        "alias": true,
+        "definition": true
+      }
+    },
+    {
+      "name": "Article navigation, archived URL, browser history and mobile list",
+      "status": "passed",
+      "details": {
+        "back": true,
+        "forward": true,
+        "legacy": true,
+        "mobile": true
+      }
+    },
+    {
+      "name": "Existing dossier sources, campaign cut and relation preview keyboard access",
+      "status": "passed",
+      "details": {
+        "specialized": [
+          "race",
+          "pantheon",
+          "faction"
+        ],
+        "preview": true,
+        "source": true,
+        "history": true,
+        "cut": true
+      }
+    },
+    {
+      "name": "Theme persistence and CSS media",
+      "status": "passed",
+      "details": {
+        "theme": "shamas",
+        "print": true,
+        "forcedColors": true,
+        "reducedMotion": true
+      }
+    }
+  ],
+  "smoke": [
+    {
+      "route": "/lore",
+      "status": 200,
+      "errors": [],
+      "warningCount": 0,
+      "passed": true
+    },
+    {
+      "route": "/lore/history",
+      "status": 200,
+      "errors": [],
+      "warningCount": 0,
+      "passed": true
+    },
+    {
+      "route": "/lore/shards",
+      "status": 200,
+      "errors": [],
+      "warningCount": 48,
+      "warningSample": "[Vue warn]: Failed setting prop \"transform\" on <g>: value rotate(45) scale(0.8) is invalid. TypeError: Cannot set property transform of #<SVGGraphicsElement> which has only a getter",
+      "passed": true
+    },
+    {
+      "route": "/lore/pantheon",
+      "status": 200,
+      "errors": [],
+      "warningCount": 0,
+      "passed": true
+    },
+    {
+      "route": "/lore/pantheon/sadhiyary",
+      "status": 200,
+      "errors": [],
+      "warningCount": 0,
+      "passed": true
+    },
+    {
+      "route": "/dnd5e",
+      "status": 200,
+      "errors": [],
+      "warningCount": 0,
+      "passed": true
+    },
+    {
+      "route": "/dnd55e",
+      "status": 200,
+      "errors": [],
+      "warningCount": 0,
+      "passed": true
+    },
+    {
+      "route": "/pf2e",
+      "status": 200,
+      "errors": [],
+      "warningCount": 0,
+      "passed": true
+    }
+  ],
+  "ssr": [
+    {
+      "theme": "void",
+      "status": 200,
+      "root": "<html  data-theme=\"void\" data-design=\"fractal-weave\" style=\"color-scheme:dark;--theme-canvas:#0B0C12;--theme-surface:#161923;--theme-surface-rgb:22,25,35;--theme-elevated:#292D39;--theme-interactive:#1D202C;--theme-overlay:#222633;--theme-t",
+      "title": "<h2 data-v-c8504b00>Шамас</h2>",
+      "archive": true,
+      "passed": true
+    },
+    {
+      "theme": "shamas",
+      "status": 200,
+      "root": "<html  data-theme=\"shamas\" data-design=\"fractal-weave\" style=\"color-scheme:light;--theme-canvas:#F3E4C6;--theme-surface:#FFF6E2;--theme-surface-rgb:255,246,226;--theme-elevated:#E9D0A2;--theme-interactive:#FFFAEE;--theme-overlay:#FFFAEF;--t",
+      "title": "<h2 data-v-c8504b00>Шамас</h2>",
+      "archive": true,
+      "passed": true
+    },
+    {
+      "theme": "manu",
+      "status": 200,
+      "root": "<html  data-theme=\"manu\" data-design=\"fractal-weave\" style=\"color-scheme:light;--theme-canvas:#F1F3F7;--theme-surface:#FFFFFF;--theme-surface-rgb:255,255,255;--theme-elevated:#DCE3ED;--theme-interactive:#F8FAFD;--theme-overlay:#FCFDFF;--the",
+      "title": "<h2 data-v-c8504b00>Шамас</h2>",
+      "archive": true,
+      "passed": true
+    },
+    {
+      "theme": "madness",
+      "status": 200,
+      "root": "<html  data-theme=\"madness\" data-design=\"fractal-weave\" style=\"color-scheme:dark;--theme-canvas:#181329;--theme-surface:#251E3B;--theme-surface-rgb:37,30,59;--theme-elevated:#382C51;--theme-interactive:#2C2345;--theme-overlay:#302645;--them",
+      "title": "<h2 data-v-c8504b00>Шамас</h2>",
+      "archive": true,
+      "passed": true
+    }
+  ],
+  "environment": "Windows, local Nuxt dev server and headless Chromium, emulated viewports",
+  "unitTests": {
+    "status": "passed",
+    "passed": 17,
+    "command": "node --test scripts/test-knowledge-archive.mjs scripts/test-fractal-weave.mjs scripts/test-lore-chronicle.mjs scripts/test-lore-glossary.mjs scripts/test-reference-search.mjs"
+  },
+  "production": {
+    "buildExit": 0,
+    "ssr": [
+      {
+        "theme": "void",
+        "count": 971,
+        "status": 200,
+        "passed": true
+      },
+      {
+        "theme": "shamas",
+        "count": 971,
+        "status": 200,
+        "passed": true
+      },
+      {
+        "theme": "manu",
+        "count": 971,
+        "status": 200,
+        "passed": true
+      },
+      {
+        "theme": "madness",
+        "count": 971,
+        "status": 200,
+        "passed": true
+      }
+    ],
+    "smoke": [
+      {
+        "route": "/lore",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "route": "/lore/history",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "route": "/lore/shards",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "route": "/lore/pantheon",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "route": "/dnd5e",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "route": "/dnd55e",
+        "status": 200,
+        "passed": true
+      },
+      {
+        "route": "/pf2e",
+        "status": 200,
+        "passed": true
+      }
+    ],
+    "passed": true
+  },
+  "notes": [
+    "Chromium media emulation for print, forced colors and reduced motion.",
+    "No real-device or multi-engine review performed.",
+    "The Shards smoke test reports existing Vue warnings when present."
+  ]
+}

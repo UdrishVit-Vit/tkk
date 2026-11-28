@@ -261,22 +261,6 @@ html[data-theme][data-design="fractal-weave"] {
   & .shards-page .lore-thread-axis i:nth-child(1) { background: var(--theme-thread); box-shadow: none; }
   & .shards-page :is(h4, .epoch-story-label) { font: var(--ds-type-h4); color: var(--theme-text); }
 
-  @media (721px <= width <= 1000px) {
-    & .lore-glossary { --thread-x: 50%; }
-    & .lore-glossary .glossary-layout {
-      inset: var(--ds-space-4);
-      grid-template-columns: minmax(0, 1fr) 56px minmax(0, 1fr);
-      grid-template-rows: 128px minmax(0, 1fr);
-    }
-    & .lore-glossary .main-sigil { width: 44px; height: 44px; }
-    & .lore-glossary .main-sigil::before { inset: 6px; background: var(--theme-surface); box-shadow: none; }
-    & .lore-glossary .main-sigil img { width: 40px; height: 40px; }
-    & .lore-glossary .central-thread { top: 52px; }
-    & .lore-glossary .detail-heading { padding-inline: var(--ds-space-2); }
-    & .lore-glossary .search-field kbd { display: none; }
-    & .lore-glossary .filters-panel { right: var(--ds-space-3); left: calc(50% + 68px); width: auto; }
-  }
-
   @media (max-width: 760px) {
     & .lore-history { left: 0; bottom: var(--ds-mobile-nav-space); }
     & .lore-glossary { left: 0; }

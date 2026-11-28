@@ -1,0 +1,169 @@
+{
+  "runtime": "v24.13.1",
+  "unit": "ms",
+  "configuration": "Windows, one Node process, same 971-entry corpus for both search paths",
+  "indexConstruction": {
+    "medianMs": 265.47,
+    "p95Ms": 625.49
+  },
+  "searchCompute": {
+    "repetitions": 35,
+    "warmups": 5,
+    "samples": [
+      {
+        "query": "Шамас",
+        "before": {
+          "medianMs": 16.37,
+          "p95Ms": 311.86
+        },
+        "after": {
+          "medianMs": 0.61,
+          "p95Ms": 12.95
+        },
+        "beforeCount": 10,
+        "afterCount": 10
+      },
+      {
+        "query": "Первоосновы",
+        "before": {
+          "medianMs": 12.82,
+          "p95Ms": 453.62
+        },
+        "after": {
+          "medianMs": 0.56,
+          "p95Ms": 35.57
+        },
+        "beforeCount": 1,
+        "afterCount": 1
+      },
+      {
+        "query": "золотой солнечный диск",
+        "before": {
+          "medianMs": 13.26,
+          "p95Ms": 448.6
+        },
+        "after": {
+          "medianMs": 0.61,
+          "p95Ms": 517.95
+        },
+        "beforeCount": 1,
+        "afterCount": 1
+      },
+      {
+        "query": "zz-q-no-archive",
+        "before": {
+          "medianMs": 15.06,
+          "p95Ms": 199.54
+        },
+        "after": {
+          "medianMs": 0.33,
+          "p95Ms": 12.37
+        },
+        "beforeCount": 0,
+        "afterCount": 0
+      },
+      {
+        "query": "",
+        "before": {
+          "medianMs": 0.51,
+          "p95Ms": 14.3
+        },
+        "after": {
+          "medianMs": 0.06,
+          "p95Ms": 1.44
+        },
+        "beforeCount": 971,
+        "afterCount": 971
+      }
+    ]
+  },
+  "notes": [
+    "Search-only comparison uses the previous text-match and sort operation and the new pre-normalized index, with facet filtering omitted from both.",
+    "Browser timings include the dev server, automation overhead and hydration. Single observations cannot establish a regression or speedup.",
+    "The baseline first navigation was cold. The after measurements ran on a warm dev server while a separate production build was still in progress. Compare observable timings with that limitation in mind."
+  ],
+  "browserBefore": [
+    {
+      "theme": "void",
+      "shellReady": 84106.3521,
+      "search": 131.1463999999978,
+      "dossier": 599.1104999999952,
+      "initial": 971,
+      "matching": 10,
+      "domInteractive": 33443.5,
+      "loadEventEnd": 33485.29999999702
+    },
+    {
+      "theme": "shamas",
+      "shellReady": 12618.647800000006,
+      "search": 247.02360000000044,
+      "dossier": 514.9825999999885,
+      "initial": 971,
+      "matching": 10,
+      "domInteractive": 2956,
+      "loadEventEnd": 2997.0999999940395
+    },
+    {
+      "theme": "manu",
+      "shellReady": 8288.809800000003,
+      "search": 187.0627999999997,
+      "dossier": 732.5188000000053,
+      "initial": 971,
+      "matching": 10,
+      "domInteractive": 2654.2000000029802,
+      "loadEventEnd": 2685.5999999940395
+    },
+    {
+      "theme": "madness",
+      "shellReady": 7866.247499999998,
+      "search": 68.78560000000289,
+      "dossier": 348.85890000000654,
+      "initial": 971,
+      "matching": 10,
+      "domInteractive": 1536.9000000059605,
+      "loadEventEnd": 2092
+    }
+  ],
+  "browserAfter": [
+    {
+      "theme": "void",
+      "shellReady": 19260.5549,
+      "search": 244.59660000000076,
+      "dossier": 665.0252,
+      "initial": 971,
+      "matching": 10,
+      "domInteractive": 2640.2000000029802,
+      "loadEventEnd": 3220.3999999910593
+    },
+    {
+      "theme": "shamas",
+      "shellReady": 11583.4741,
+      "search": 147.03729999999632,
+      "dossier": 771.2945999999938,
+      "initial": 971,
+      "matching": 10,
+      "domInteractive": 3573.0999999940395,
+      "loadEventEnd": 4212
+    },
+    {
+      "theme": "manu",
+      "shellReady": 10899.657400000004,
+      "search": 235.92599999999948,
+      "dossier": 1074.990700000002,
+      "initial": 971,
+      "matching": 10,
+      "domInteractive": 848.0999999940395,
+      "loadEventEnd": 1849.0999999940395
+    },
+    {
+      "theme": "madness",
+      "shellReady": 23213.747999999992,
+      "search": 223.30280000000494,
+      "dossier": 930.0092000000004,
+      "initial": 971,
+      "matching": 10,
+      "domInteractive": 14496.89999999106,
+      "loadEventEnd": 14535.79999999702
+    }
+  ]
+}

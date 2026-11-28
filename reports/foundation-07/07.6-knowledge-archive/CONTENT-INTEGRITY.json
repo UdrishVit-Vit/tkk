@@ -1,0 +1,332 @@
+{
+  "base": "058f971429b71e2b4d85c76aef4f1acb7c79c359",
+  "inventory": {
+    "entries": 971,
+    "uniqueIds": 971,
+    "categories": {
+      "foundations": 95,
+      "beings": 137,
+      "characters": 221,
+      "places": 166,
+      "powers": 145,
+      "history": 29,
+      "practices": 140,
+      "culture": 38
+    },
+    "sources": {
+      "threads-of-unseen": 425,
+      "ogni": 588
+    },
+    "seasons": [
+      {
+        "season": 1,
+        "chapters": 32
+      },
+      {
+        "season": 2,
+        "chapters": 28
+      },
+      {
+        "season": 3,
+        "chapters": 10
+      }
+    ],
+    "matchedDossiers": {
+      "race": [
+        "adzhaidy",
+        "boros",
+        "borosy",
+        "vetu-zemli",
+        "vetu",
+        "virmorozhdennye",
+        "dzhabari",
+        "kobold",
+        "marakiets",
+        "morhory",
+        "oyrdugi",
+        "samaghi",
+        "udrishi",
+        "hudduliny",
+        "chelovek",
+        "chotgory",
+        "ehornury"
+      ],
+      "pantheon": [
+        "12-nebesnyh-muzykantov",
+        "ay-anga",
+        "ayrun",
+        "akrepa",
+        "belyy-prorok",
+        "bogi-kochevniki",
+        "verokha-bin",
+        "vosem-sadhiyarov",
+        "gantsaar",
+        "graar-narekatel",
+        "dom-ra",
+        "eiza-vsevidyashchaya",
+        "zhark",
+        "zariy",
+        "zvezdy",
+        "zvezdy-yuzhnogo-neba",
+        "igeros",
+        "ilbesh",
+        "indrar",
+        "ke-el",
+        "kto-takie-sadhiyary",
+        "lak-dzhana",
+        "luny-i-solntsa",
+        "maga-siyayushchiy",
+        "mal-aa",
+        "mulungur",
+        "narar-i-raran",
+        "nochnaya-kolesnitsa",
+        "purush",
+        "sadhiyary",
+        "salhi",
+        "sumug",
+        "tri-docheri-zugrula",
+        "tri-luny-i-tri-solntsa",
+        "uktee",
+        "ulungury",
+        "urma-i-eril",
+        "hada-ra",
+        "chidkur",
+        "shahram-pustoy",
+        "eos",
+        "erker"
+      ],
+      "faction": [
+        "ahav",
+        "bashnya-mafrash",
+        "bezimiannye",
+        "boaka",
+        "vliyanie-narekateley-na-daskare",
+        "vual",
+        "giyat",
+        "diyatam",
+        "dom-ra",
+        "zapovedi",
+        "izir",
+        "imperiya-yarmas",
+        "yondani",
+        "koveni",
+        "kogorta",
+        "labirint",
+        "lozhnye-deti-edr-y",
+        "madahari",
+        "medrese-mafrash",
+        "meridiri",
+        "mech-vo-tme",
+        "ner",
+        "narekateli",
+        "ninavesh",
+        "nirar",
+        "nomera-i-osheynik",
+        "oderzhimosti-labirintov",
+        "operatsii",
+        "osnovanie",
+        "otnimayushchie",
+        "paltsy-severnoy-ruki",
+        "paltsy-yuzhnoy-ruki",
+        "pereprava",
+        "piramida",
+        "pitomniki",
+        "poprannye-drevneyshie-zaprety",
+        "poslednyaya-ekspeditsiya",
+        "pravosudie",
+        "probuzhdenie-spyashchih",
+        "pustota",
+        "raskolotye-vrata",
+        "ruki",
+        "svyashchennyy-put-medrese",
+        "sekrety-spryatannye-mgloy",
+        "sem-glaz-vuali",
+        "sindikat-chernogo-falanga",
+        "slomannyy-mehanizm-pererozhdeniya",
+        "spirali",
+        "stigmaty-labirinta",
+        "struktura",
+        "struktura-ordena",
+        "ucheniya-belogo-proroka",
+        "fakelonostsy",
+        "hakary",
+        "haranhu",
+        "hraniteli-balansa",
+        "tseli-yondani",
+        "tseli-narekateley",
+        "shest-gladov",
+        "shkola-begushchih-po-vetru",
+        "shkola-zolotoy-niti",
+        "shkola-klykov",
+        "shkola-kostey",
+        "shkola-pylayushchih-peskov",
+        "shkola-tantsa-razuma",
+        "shkola-tysyachelikih"
+      ]
+    },
+    "tags": 971
+  },
+  "fullDatasetSha256": "7c9fdb74626fbdebf8cb0a2a20d61a3c2961cee12e64b9913ecbb4876067997d",
+  "canonical": [
+    {
+      "path": "app/data/lore-types.review.md",
+      "sha256": "48c44a5384a679a1e4fd26ca9d1384e0d172e85e428dd0c959db4a6d8a5d1b6c",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreCalendar.js",
+      "sha256": "5e9c090648c310643a126d9b3f1fc8e1d16b7cbf82ddc93e288377ac0ecd27ca",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreChronology.js",
+      "sha256": "a58713a71fb3eaaadbac0019ccff8e1d66ed8cb7c2eee3c539b24703ab9e9aca",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreDossiers.js",
+      "sha256": "9045bbb8ae276f47a856f6f6f7e05bc1b308d30a3960ce9618cb1be65d177ea7",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreEntity.js",
+      "sha256": "7f945113b47b3457b82abaea1b8cc107690521d7e3a610a43e761d7ba95e7a8e",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreFactions.js",
+      "sha256": "4d3e7edb07db3edbf5c5cfd53f3be13483311e9dadf33b2cf2db8f0437d162ee",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreGeography.js",
+      "sha256": "ba0ae930f1fd9e224d521981944fe164e5da7cff880eb0e6ef9fbd9b52f2894d",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreGlossary.js",
+      "sha256": "61c77540c190fd77395ee8e7477a92c27459365334a7945b1793e76bad051ca5",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreGlossaryThreads.js",
+      "sha256": "e00abcf494c9a1420efbd51a541aaecd5af0430c24b4b965ed74c7567fb3fd39",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreGuilds.js",
+      "sha256": "e5d04c0d30bc01a4da85f9a25d795bdf7712b17c4f780465126e0ad6ee136edd",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreHistory.js",
+      "sha256": "ad5a41da75f34a4846a4b8981b58a7a5f44718fe91f737c1d5b4957960673861",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreHistoryContent.generated.json",
+      "sha256": "45b47890b1f0c3a774862a94bd4cd58273fc6d3e70fa15a4a5496deb071ec1a0",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreOgniGlossary/index.js",
+      "sha256": "38bbc9dfd6b6d8dbb56f44545e28b95d8ee2b74c80ecf53a1332a11dd4f71d68",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreOgniGlossary/season-01.generated.json",
+      "sha256": "52003279f74b02c86c7fee42ef92421e83cb45c9bf885a58e380f77fb23f8faa",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreOgniGlossary/season-01.report.md",
+      "sha256": "70d6425692154af55c30f00d8030d39cfe2331bf45e37a583a15dca5b7fcbbef",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreOgniGlossary/season-02.generated.json",
+      "sha256": "babd0a043fb114b3d7568cb04351fee019ca61aefd134cbf4dad1c1e597d2db3",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreOgniGlossary/season-02.report.md",
+      "sha256": "a6b049a1c8f42214de3436d2fe664cc5077097df6458b6df6e334b9eac849bf8",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreOgniGlossary/season-03.generated.json",
+      "sha256": "9d7f02f7b5e9b88f8a3304652235e182e30d4bbccaa0311b57be05599640d314",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreOgniGlossary/season-03.report.md",
+      "sha256": "2b801c8eb986e5481eee1c20874f65a13a2adbb7a0354ca06950a8e1ed87b0a6",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreOgniGlossary/slugs.json",
+      "sha256": "7d375c9d83cbe91cf412f814babd1f7ed85acae4bae178fd1251943fd3b136a8",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/lorePantheon.js",
+      "sha256": "2acdb1133b95cbcebc530623c7234b317ebfdbf7f56fa0a86704926cfa71dc1b",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreRelations.js",
+      "sha256": "715d2e4b079964025ee03638a30b37c25ba78e2f4ae667cbff7cb5f00b4032e8",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreShardEras.js",
+      "sha256": "1abd1a240e99176e18c441c790f7fe8d8e5a82f466d90c2b8aa8b2d312a7ef2a",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreShardExperience.js",
+      "sha256": "d63723c48b4847971e2598d98d8786a0c3fa2d04fbfd1fee61f40b7b424a478a",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreShardStories.js",
+      "sha256": "0d51279fd7b72afd7b8d415c8dd23eaf560288a6fe104a5f1bfc7fd0e62dbbe3",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreTales.js",
+      "sha256": "bb0a838c0c0a9463323b7b3b62b01d38ea0e4fdd57735185f881ab6eceb2e1d8",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreUzly.js",
+      "sha256": "0149ad2642e26fcada618333843c705315b9203d083389e7a4aa7a90728297fe",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreUzlyOgni.generated.json",
+      "sha256": "9fcdd0243043f0bf599dbc39414d2af26eb82f9cb9f6a9517ccc2c132d5510af",
+      "unchanged": true
+    },
+    {
+      "path": "app/data/loreUzlyVremyaKoroley.generated.json",
+      "sha256": "f41adf069fa9b78b6b8306e8faa40ed4737572d1ca075858421cbc47acf300fe",
+      "unchanged": true
+    },
+    {
+      "path": "app/pages/lore/glossary/[slug].vue",
+      "sha256": "dea844537db008cf8c3628e86a2c8e7113390dd48e4484c69dac603e7561f506",
+      "unchanged": true
+    },
+    {
+      "path": "app/pages/lore/glossary/index.vue",
+      "sha256": "aaebe54483416947ba6e480f561abddffd68b06cc79daa2a644ca7358c29627d",
+      "unchanged": true
+    },
+    {
+      "path": "public/assets/nodes/glossary-lore.webp",
+      "sha256": "bddf69e1f0e594b20072684e61eda70ec0d1e3cd3c5cf53430c7797a45b3f16f",
+      "unchanged": true
+    }
+  ]
+}
