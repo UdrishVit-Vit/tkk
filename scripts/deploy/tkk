@@ -56,7 +56,7 @@ DENIED = re.compile(
     r"|\.(?:db|sqlite\d*|pem|key|p12|pfx)(?:[-.].*)?$", re.I
 )
 HEALTH = {
-    "/": "Эноа",
+    "/": "Выберите нить",
     "/lore": "Узел Узлов",
     "/lore/history": "Нить Башни Мафраш",
     "/lore/glossary": "Глоссарий Эноа",
