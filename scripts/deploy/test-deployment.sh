@@ -24,6 +24,7 @@ import importlib.util
 import json
 import os
 import socket
+import sqlite3
 import subprocess
 import sys
 import tarfile
@@ -166,6 +167,29 @@ def archive_cases(root):
     no_entry = root / "no-entry.tar.gz"
     fixture(no_entry, entry=False)
     case("missing entry point", lambda: expect_failure("file missing", module.archive_scan, no_entry, new_rev))
+
+
+def generated_content(root):
+    from contextlib import closing
+
+    for name in (".output/server/node_modules/@vue/shared",
+                 ".output/server/node_modules/unhead/dist/shared/chunk.mjs", module.CONTENT_DB):
+        module.path_parts(name)
+    for name in (".output/shared/data", ".output/server/accounts.sqlite", module.CONTENT_DB + "-wal",
+                 ".output/server/node_modules/unhead/dist/shared/.env"):
+        expect_failure("Forbidden artifact path", module.path_parts, name)
+
+    database = root / "catalog.sqlite"
+    with closing(sqlite3.connect(database)) as connection:
+        connection.execute("CREATE TABLE _content_info (id TEXT PRIMARY KEY)")
+        connection.execute("CREATE TABLE _content_example (id TEXT PRIMARY KEY)")
+        connection.commit()
+        with database.open("rb") as source:
+            module.validate_content_db(source)
+        connection.execute("CREATE TABLE accounts (id TEXT PRIMARY KEY)")
+        connection.commit()
+        with database.open("rb") as source:
+            expect_failure("Unexpected table", module.validate_content_db, source)
 
 
 def wrong_sha(archive, destination):
@@ -342,6 +366,7 @@ def backup_case():
 
 with tempfile.TemporaryDirectory(prefix="enoa-archive-test-") as directory:
     archive_cases(Path(directory))
+    case("generated Nuxt catalog accepted and unrelated data rejected", lambda: generated_content(Path(directory)))
 case("production and mismatching host identity rejected", production_identity)
 case("occupied loopback port is skipped", port_conflict)
 case("real loopback GET for five routes and a referenced resource", health_checks)

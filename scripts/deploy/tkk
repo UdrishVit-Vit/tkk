@@ -13,6 +13,7 @@ import posixpath
 import re
 import shutil
 import socket
+import sqlite3
 import stat
 import subprocess
 import sys
@@ -54,6 +55,12 @@ DENIED = re.compile(
     r"^(?:\.env(?:\..*)?|\.npmrc|\.git|\.ssh|\.data|\.htpasswd|credentials(?:\..*)?"
     r"|secrets?|uploads?|user-data|shared|id_(?:rsa|ed25519))$"
     r"|\.(?:db|sqlite\d*|pem|key|p12|pfx)(?:[-.].*)?$", re.I
+)
+CONTENT_DB = ".output/server/contents.sqlite"
+CONTENT_DB_LIMIT = 32 * 1024**2
+DEPENDENCY_SHARED = re.compile(
+    r"\.output/server/node_modules/(?:\.pnpm/[^/]+/node_modules/)?"
+    r"(?:@vue|(?:@[^/]+/)?[^/]+/dist)/shared(?:/|$)"
 )
 HEALTH = {
     "/": "Выберите нить",
@@ -262,7 +269,13 @@ def path_parts(name):
     parts = PurePosixPath(name).parts
     require(0 < len(parts) <= 64 and parts[0] == ".output" and ".." not in name.split("/")
             and name == "/".join(parts), "Archive member is outside .output or noncanonical")
-    require(not any(DENIED.search(part) for part in parts), "Forbidden artifact path")
+    dependency = DEPENDENCY_SHARED.match(name)
+    for index, part in enumerate(parts):
+        allowed = name == CONTENT_DB and part == "contents.sqlite"
+        if dependency and part == "shared":
+            allowed = "/".join(parts[:index + 1]) == dependency[0].rstrip("/")
+        require(allowed or not DENIED.search(part),
+                f"Forbidden artifact path component: {part!r}")
     return parts
 
 
@@ -320,6 +333,9 @@ def inspect_archive(tar):
             require(ancestor and ancestor.isdir(), "Archive member has non-directory parent")
         if member.issym():
             resolve_archive_link(name, entries)
+    if database := entries.get(CONTENT_DB):
+        require(database.isfile() and 0 < database.size <= CONTENT_DB_LIMIT,
+                "Expected a bounded regular Nuxt Content SQLite file")
     for filename in (".output/REVISION", ".output/server/index.mjs"):
         entry = entries.get(filename)
         require(entry and entry.isfile() and entry.size > 0, "Required archive file missing")
@@ -333,6 +349,39 @@ def copy_file(source, destination=None):
         tail = block[-128:]
         if destination is not None:
             destination.write(block)
+
+
+def validate_content_db(source):
+    # Inspect a private snapshot without opening or modifying any working data.
+    with tempfile.TemporaryDirectory(prefix="tkk-content-check-") as workspace:
+        database = Path(workspace) / "contents.sqlite"
+        with database.open("xb") as file:
+            copy_file(source, file)
+        try:
+            with contextlib.closing(sqlite3.connect(
+                database.as_uri() + "?mode=ro&immutable=1", uri=True
+            )) as connection:
+                connection.execute("PRAGMA trusted_schema=OFF")
+                objects = connection.execute(
+                    "SELECT type, name, tbl_name, sql FROM sqlite_schema"
+                ).fetchall()
+                tables = set()
+                for kind, name, table, sql in objects:
+                    require(re.fullmatch(r"_content_[A-Za-z][A-Za-z0-9_]*", table),
+                            "Unexpected table in Nuxt Content SQLite file")
+                    if kind == "table":
+                        require(name == table and sql and sql.upper().startswith("CREATE TABLE "),
+                                "Unexpected Nuxt Content SQLite table definition")
+                        tables.add(name)
+                    else:
+                        require(kind == "index" and name.startswith(f"sqlite_autoindex_{table}_")
+                                and sql is None, "Unexpected Nuxt Content SQLite schema object")
+                require("_content_info" in tables and len(tables) > 1,
+                        "Missing Nuxt Content catalog tables")
+                require(connection.execute("PRAGMA quick_check(1)").fetchone() == ("ok",),
+                        "Nuxt Content SQLite integrity check failed")
+        except sqlite3.Error:
+            raise Failure("Invalid Nuxt Content SQLite file") from None
 
 
 class BoundedTarInput:
@@ -374,6 +423,9 @@ def archive_scan(archive, revision, destination=None, preview=False):
             member = entries[".output/REVISION"]
             require(member.size == 41 and tar.extractfile(member).read(41) ==
                     (revision + "\n").encode("ascii"), "Artifact revision mismatch")
+            if database := entries.get(CONTENT_DB):
+                with tar.extractfile(database) as source:
+                    validate_content_db(source)
             asset_prefix = ".output/public/_nuxt/"
             require(any(name.startswith(asset_prefix) and member.isfile() and member.size
                         and ASSET.fullmatch(name.removeprefix(".output/public"))
