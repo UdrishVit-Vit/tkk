@@ -60,7 +60,7 @@ def case(name, operation):
         print(f"FAIL {name}: {error!r}")
 
 
-def fixture(path, *, revision=new_rev, entry=True, extra=()):
+def fixture(path, *, revision=new_rev, entry=True, extra=(), asset=b"export default true;"):
     with tarfile.open(path, "w:gz") as archive:
         for directory in (".output", ".output/server", ".output/public", ".output/public/_nuxt"):
             info = tarfile.TarInfo(directory)
@@ -68,7 +68,7 @@ def fixture(path, *, revision=new_rev, entry=True, extra=()):
             archive.addfile(info)
         files = {
             ".output/REVISION": (revision + "\n").encode(),
-            ".output/public/_nuxt/app.js": b"export default true;",
+            ".output/public/_nuxt/app.js": asset,
         }
         if entry:
             files[".output/server/index.mjs"] = b"export default {};"
@@ -85,7 +85,7 @@ def fixture(path, *, revision=new_rev, entry=True, extra=()):
 
 
 @contextmanager
-def environment():
+def environment(baseline_name=old_rev):
     with tempfile.TemporaryDirectory(prefix="enoa-deployment-test-") as directory, ExitStack() as stack:
         app = Path(directory)
         releases, state, incoming = [app / name for name in ("releases", ".deploy", "incoming")]
@@ -126,7 +126,7 @@ def environment():
         source = incoming / transfer
         source.parent.mkdir()
         fixture(source, revision=old_rev)
-        baseline = releases / old_rev
+        baseline = releases / baseline_name
         baseline.mkdir()
         module.archive_scan(source, old_rev, baseline)
         module.set_link("current", baseline)
@@ -339,6 +339,81 @@ def transaction_cases():
     case("interrupted switch detected and recovered", interruption)
 
 
+def identity_cases():
+    def repeat(directory_name, registered, conflict):
+        with environment(directory_name) as (app, args), patch.object(module, "preview") as preview:
+            current = module.target_link("current")
+            previous = app / "releases" / new_rev
+            previous.mkdir()
+            module.archive_scan(app / "incoming" / transfer, new_rev, previous)
+            module.set_link("previous", previous)
+            source = app / "incoming" / transfer
+            fixture(source, revision=old_rev)
+            if registered:
+                marker = current / ".artifact-sha256"
+                marker.write_text(hashlib.sha256(source.read_bytes()).hexdigest() + "\n", encoding="ascii")
+            if conflict:
+                fixture(source, revision=old_rev, asset=b"export default false;")
+            args.sha256 = hashlib.sha256(source.read_bytes()).hexdigest()
+            args.revision = old_rev
+
+            if conflict:
+                expect_failure("Artifact identity conflict", module.deploy, args)
+            else:
+                with redirect_stdout(StringIO()) as stdout:
+                    module.deploy(args)
+                assert stdout.getvalue().strip() == f"Already active {old_rev}"
+                module.ready.assert_called_once_with(current)
+
+            assert module.target_link("current") == current
+            assert module.target_link("previous") == previous
+            assert set((app / "releases").iterdir()) == {current, previous}
+            assert not module.transaction_path().exists()
+            module.run.assert_not_called()
+            preview.assert_not_called()
+
+    def invalid_revision(contents, message):
+        with environment(old_rev[:7]) as (app, args), patch.object(module, "preview") as preview:
+            current = module.target_link("current")
+            marker = current / ".output/REVISION"
+            if contents is None:
+                marker.unlink()
+            else:
+                marker.write_bytes(contents)
+            expect_failure(message, module.deploy, args)
+            assert module.target_link("current") == current
+            assert module.target_link("previous", optional=True) is None
+            assert list((app / "releases").iterdir()) == [current]
+            module.run.assert_not_called()
+            preview.assert_not_called()
+
+    def rollback_to(directory_name):
+        with environment(directory_name) as (_, args), patch.object(module, "preview"):
+            module.deploy(args)
+            module.rollback()
+            assert module.target_link("current").name == directory_name
+            assert module.revision_at(module.target_link("current")) == old_rev
+            assert module.target_link("previous").name == new_rev
+            restarts = [call for call in module.run.call_args_list
+                        if call.args == ("systemctl", "restart", module.UNIT)]
+            assert len(restarts) == 2
+
+    case("repeat activation with short current name and matching legacy output",
+         lambda: repeat(old_rev[:7], registered=False, conflict=False))
+    case("repeat activation with full current name and matching archive checksum",
+         lambda: repeat(old_rev, registered=True, conflict=False))
+    case("same revision with modified legacy output is rejected",
+         lambda: repeat(old_rev[:7], registered=False, conflict=True))
+    case("same revision with a different registered archive is rejected",
+         lambda: repeat(old_rev, registered=True, conflict=True))
+    case("missing current REVISION leaves deployment untouched",
+         lambda: invalid_revision(None, "Missing or unsafe .output/REVISION"))
+    case("corrupt current REVISION leaves deployment untouched",
+         lambda: invalid_revision(bytes([255]) * 40 + b"\n", "Invalid .output/REVISION"))
+    case("rollback to a release with a short directory name", lambda: rollback_to(old_rev[:7]))
+    case("rollback to a release with a full directory name", lambda: rollback_to(old_rev))
+
+
 def backup_case():
     with environment() as (app, _):
         shared = app / "shared"
@@ -375,6 +450,7 @@ if os.name == "posix":
 else:
     print("BLOCKED Linux flock and openat checks on non-POSIX host")
 transaction_cases()
+identity_cases()
 case("backup checksum and private key exclusion", backup_case)
 print("NOT_RUN Real systemd Preview, service restart, process revision proof and host restore")
 sys.exit(bool(failures))

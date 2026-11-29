@@ -191,10 +191,15 @@ def guard():
 
 
 def revision_at(release):
-    with (release / ".output/REVISION").open("rb") as file:
+    tree = release / ".output"
+    marker = tree / "REVISION"
+    require(tree.is_dir() and not tree.is_symlink() and marker.is_file() and not marker.is_symlink(),
+            f"Missing or unsafe .output/REVISION for release {release.name}")
+    with marker.open("rb") as file:
         revision = file.read(42)
-    require(len(revision) == 41 and revision.endswith(b"\n"), "Invalid release REVISION file")
-    return require_revision(revision[:-1].decode("ascii"))
+    require(re.fullmatch(rb"[0-9a-f]{40}\n", revision),
+            f"Invalid .output/REVISION for release {release.name}")
+    return revision[:-1].decode("ascii")
 
 
 def require_revision(revision):
@@ -817,18 +822,50 @@ def locked_operation(name):
             raise
 
 
+def output_identity(release):
+    tree = release / ".output"
+    identity = {}
+    for path in tree.rglob("*"):
+        mode = path.lstat().st_mode
+        if stat.S_ISLNK(mode):
+            entry = ("symlink", os.readlink(path))
+        elif stat.S_ISDIR(mode):
+            entry = ("directory",)
+        else:
+            require(stat.S_ISREG(mode), "Unexpected file type in release output")
+            with path.open("rb") as file:
+                entry = ("file", bool(mode & 0o111), hashlib.file_digest(file, "sha256").digest())
+        identity[path.relative_to(tree)] = entry
+    return identity
+
+
+def verify_artifact_identity(release, candidate, digest, *, allow_legacy=False):
+    marker = release / ".artifact-sha256"
+    if os.path.lexists(marker) or not allow_legacy:
+        protected(marker)
+        with marker.open(encoding="ascii", errors="replace") as file:
+            identical = file.read(66) == f"{digest}\n"
+    else:
+        # Legacy directories have no archive checksum. Compare the immutable
+        # output itself because the original compressed bytes are unavailable.
+        identical = output_identity(release) == output_identity(candidate)
+    require(identical, f"Artifact identity conflict for release {release.name}")
+
+
 def deploy(args):
     revision = require_revision(args.revision)
     with locked_operation("deploy"):
         require(not transaction_path().exists(), "Unfinished transaction; run tkk rollback to recover")
         current = target_link("current")
         previous = target_link("previous", optional=True)
+        current_revision = None if args.verify_only else revision_at(current)
+        needs_preview = current_revision != revision
         with tempfile.TemporaryDirectory(prefix=".tkk-stage-", dir=RELEASES) as staging_name:
             stage = Path(staging_name)
             archive = stage_archive(args.artifact, args.sha256, stage)
             unpacked = stage / "release"
             unpacked.mkdir()
-            archive_scan(archive, revision, unpacked, preview=True)
+            archive_scan(archive, revision, unpacked, preview=needs_preview)
             archive.chmod(0o600)
             stage.chmod(0o711)
             unpacked.chmod(0o755)
@@ -838,24 +875,24 @@ def deploy(args):
                 record("verify_ok", revision=revision)
                 print(f"Verified {revision}; Preview passed")
                 return
-            final = RELEASES / revision
-            if os.path.lexists(final):
-                release_path(revision)
-                marker = final / ".artifact-sha256"
-                protected(marker)
-                require(marker.read_text(encoding="ascii") == f"{args.sha256}\n",
-                        "Release already exists with a different artifact")
-                usable_baseline(final)
-                layout(final, revision)
-                access_as_tkk(final)
             usable_baseline(current)
-            ready(current)
-            if final == current:
+            if current_revision == revision:
+                verify_artifact_identity(current, unpacked, args.sha256, allow_legacy=True)
+                ready(current)
                 record("deploy_already_active", revision=revision)
                 print(f"Already active {revision}")
                 return
+
+            final = RELEASES / revision
+            if os.path.lexists(final):
+                release_path(revision)
+                verify_artifact_identity(final, unpacked, args.sha256)
+                usable_baseline(final)
+                layout(final, revision)
+                access_as_tkk(final)
+            ready(current)
             if not os.path.lexists(final):
-                with (unpacked / ".artifact-sha256").open("x", encoding="ascii") as file:
+                with (unpacked / ".artifact-sha256").open("x", encoding="ascii", newline="\n") as file:
                     file.write(f"{args.sha256}\n")
                 run("sync", "-f", str(unpacked), timeout=120)
                 unpacked.rename(final)
