@@ -277,7 +277,7 @@ export function useKnotCanvas(canvasRef, density = 46, themeRef = null, paletteR
     }
 
     function isStatic() {
-      return motionQuery.matches || (living && intensityRef?.value === "off")
+      return motionQuery.matches || (intensityRef?.value === "off")
     }
 
     function frame(now) {

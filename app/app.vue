@@ -5,7 +5,7 @@ const { theme } = useKnotTheme()
 const pilot = computed(() => isFractalWeaveRoute(route.path))
 
 const hubRoute = computed(() => {
-  if (route.path === '/' || route.path === '/dnd5e' || route.path === '/dnd55e' || /^\/lore(?:\/|$)/.test(route.path)) return true
+  if (route.path === '/' || route.path === '/dnd5e' || route.path === '/dnd55e' || route.path === '/pf2e' || /^\/lore(?:\/|$)/.test(route.path)) return true
   return /^\/dnd(?:5e|55e)\/classes(?:\/[^/]+)?\/?$/.test(route.path)
 })
 const embeddedThemeRoute = computed(() => (
@@ -21,17 +21,16 @@ const referenceSearch = ref(null)
 function openReferenceSearch() { referenceSearch.value?.show() }
 
 const legacyFonts = 'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Hanken+Grotesk:wght@300;400;500;600&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap'
-const legacyCanvas = { void: '#070810', shamas: '#0c0805', manu: '#252c35', madness: '#100a1b' }
 useHead(() => {
-  const palette = pilot.value ? FRACTAL_WEAVE_THEMES[theme.value] : null
+  const palette = FRACTAL_WEAVE_THEMES[theme.value]
   return {
     htmlAttrs: {
       'data-theme': theme.value,
       'data-design': pilot.value ? 'fractal-weave' : undefined,
-      style: palette ? fractalWeaveStyle(palette) : 'color-scheme:dark',
+      style: fractalWeaveStyle(palette),
     },
-    link: palette ? [] : [{ rel: 'stylesheet', href: legacyFonts }],
-    meta: [{ name: 'theme-color', content: palette?.canvas ?? legacyCanvas[theme.value] }],
+    link: pilot.value ? [] : [{ rel: 'stylesheet', href: legacyFonts }],
+    meta: [{ name: 'theme-color', content: palette.canvas }],
   }
 })
 </script>
@@ -50,7 +49,19 @@ useHead(() => {
 </template>
 
 <style>
-.site-page-frame{min-height:100vh}
+html[data-theme] {
+  --enoa-material: url('/assets/enoa-materials/void-material.webp');
+  --theme-bg: var(--theme-canvas);
+  --theme-bg-deep: var(--theme-canvas);
+  --theme-heading-rgb: var(--theme-text-rgb);
+  --theme-contrast-rgb: var(--theme-text-rgb);
+  --theme-page-bg: linear-gradient(rgb(0 0 0 / .30), var(--theme-canvas) 68vh), var(--enoa-material) center top / 100% auto no-repeat, var(--theme-canvas);
+  --ds-focus: var(--theme-focus);
+}
+html[data-theme="shamas"] { --enoa-material: url('/assets/enoa-materials/shamas-material.webp'); }
+html[data-theme="manu"] { --enoa-material: url('/assets/enoa-materials/manu-material.webp'); }
+html[data-theme="madness"] { --enoa-material: url('/assets/enoa-materials/madness-material.webp'); }
+html[data-theme] .site-page-frame { min-height: 100vh; background: var(--theme-page-bg); }
 .site-page-frame.with-sidebar{padding-left:68px}
 @media (max-width:760px){
   .site-page-frame.with-sidebar{padding-left:0;padding-bottom:54px}
