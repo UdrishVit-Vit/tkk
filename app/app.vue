@@ -50,17 +50,26 @@ useHead(() => {
 
 <style>
 html[data-theme] {
-  --enoa-material: url('/assets/enoa-materials/void-material.webp');
+  --enoa-material: url('/assets/enoa-materials/void-fractal-backdrop.webp');
   --theme-bg: var(--theme-canvas);
   --theme-bg-deep: var(--theme-canvas);
   --theme-heading-rgb: var(--theme-text-rgb);
   --theme-contrast-rgb: var(--theme-text-rgb);
-  --theme-page-bg: linear-gradient(rgb(0 0 0 / .30), var(--theme-canvas) 68vh), var(--enoa-material) center top / 100% auto no-repeat, var(--theme-canvas);
+  --theme-page-bg: linear-gradient(var(--enoa-material-veil, rgb(0 0 0 / .30)), var(--theme-canvas) 68vh), var(--enoa-material) center top / 100% auto no-repeat, var(--theme-canvas);
   --ds-focus: var(--theme-focus);
 }
-html[data-theme="shamas"] { --enoa-material: url('/assets/enoa-materials/shamas-material.webp'); }
-html[data-theme="manu"] { --enoa-material: url('/assets/enoa-materials/manu-material.webp'); }
-html[data-theme="madness"] { --enoa-material: url('/assets/enoa-materials/madness-material.webp'); }
+html[data-theme="shamas"] {
+  --enoa-material: url('/assets/enoa-materials/shamas-fractal-backdrop.webp');
+  --enoa-material-veil: rgb(33 16 11 / .76);
+}
+html[data-theme="manu"] {
+  --enoa-material: url('/assets/enoa-materials/manu-fractal-backdrop.webp');
+  --enoa-material-veil: rgb(15 27 41 / .89);
+}
+html[data-theme="madness"] {
+  --enoa-material: url('/assets/enoa-materials/madness-fractal-backdrop.webp');
+  --enoa-material-veil: rgb(21 13 33 / .24);
+}
 html[data-theme] .site-page-frame { min-height: 100vh; background: var(--theme-page-bg); }
 .site-page-frame.with-sidebar{padding-left:68px}
 @media (max-width:760px){

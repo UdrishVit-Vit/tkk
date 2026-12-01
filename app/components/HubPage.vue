@@ -21,9 +21,9 @@ const pilot = computed(() => isFractalWeaveRoute(route.path))
 const livingHub = computed(() => route.path.replace(/\/$/, "") === "/lore")
 const motionPreference = useCookie("tkk-motion", { default: () => "full", sameSite: "lax", maxAge: 31536000 })
 const homeAtlas = computed(() => route.path === '/' && state.view === 'home')
+const homeTrace = 'M241 297H223L205 315H179L164 300H154'
+const homeEcho = 'M241 304H221L215 298M209 292L202 285H181L162 304H154'
 const selectedThread = ref(null)
-const lastHomeThread = useState('enoa-last-home-thread', () => null)
-const highlightedThread = computed(() => selectedThread.value || lastHomeThread.value)
 const sparkTarget = ref(null)
 const homePaths = { '5e': '/dnd5e', '2024': '/dnd55e', pf: '/pf2e', lore: '/lore' }
 const homeLabels = { '5e': 'D&D 2014', '2024': 'D&D 2024', pf: 'Pathfinder 2e', lore: 'LORE' }
@@ -295,7 +295,7 @@ function applyFit() {
   center.x = window.innerWidth / 2 + 34
   center.y = window.innerHeight / 2
   if (homeAtlas.value) {
-    fit.value = Math.min(1.14, Math.max(.58, (window.innerHeight - 110) / 540))
+    fit.value = Math.min(1.18, (window.innerHeight - 112) / 620, (window.innerWidth - 100) / 620)
     return
   }
   if (livingHub.value) {
@@ -315,8 +315,7 @@ function selectSystem(id) {
   const path = homePaths[id]
   if (path && !props.initialSystem) {
     if (selectedThread.value) return
-    lastHomeThread.value = id
-    const animate = homeAtlas.value && motionPreference.value !== 'off'
+    const animate = homeAtlas.value
       && window.matchMedia('(min-width: 761px) and (prefers-reduced-motion: no-preference)').matches
     if (!animate) return navigateTo(path)
 
@@ -449,7 +448,7 @@ function mkNode(o, th) {
   const shimmer = !!o.mask && !o.img
   const blur = (hasImg ? (o.active?12:7) : (o.active?16:8)) * gs
   const ga = o.active ? '0.5' : '0.2'
-  const gap = Math.round(o.knot*0.12)+6
+  const gap = o.home ? 1 : Math.round(o.knot*0.12)+6
   const dc = th.disc || '7,8,12'
   const discScale = th.discScale || 1.16
   const screenOpaqueAsset = !pilot.value && selectedTheme.value === 'manu' && typeof src === 'string' && src.endsWith('/shaman.png')
@@ -495,7 +494,8 @@ function mkNode(o, th) {
       WebkitMaskImage:screenOpaqueAsset?'radial-gradient(ellipse 50% 54% at center,#000 58%,rgba(0,0,0,.72) 74%,transparent 100%)':'none',
       maskImage:screenOpaqueAsset?'radial-gradient(ellipse 50% 54% at center,#000 58%,rgba(0,0,0,.72) 74%,transparent 100%)':'none',
       transition:'filter .45s, color .5s, transform .45s cubic-bezier(.34,1.4,.5,1)',
-      backgroundImage: hasImg ? ('url("'+src+'")') : 'none',
+      backgroundImage: hasImg && !o.home ? ('url("'+src+'")') : 'none',
+      '--atlas-sigil': o.home && hasImg ? `url("${src}")` : undefined,
       backgroundSize:'contain', backgroundRepeat:'no-repeat', backgroundPosition:'center',
       animation: !o.onClick ? 'none' : hasImg ? (shimmer ? ('knotTwinkle '+(o.active?2.8:4.8)+'s ease-in-out infinite') : 'none') : ('knotSpin '+(o.active?70:150)+'s linear infinite') },
     discStyle: { position:'absolute', left:'0', top:'0', transform:'translate(-50%,-50%)',
@@ -507,13 +507,13 @@ function mkNode(o, th) {
       transform: o.labelAbove
         ? ('translate(-50%, calc(-100% - '+(Math.round(o.knot/2)+gap)+'px))')
         : ('translate(-50%, '+(Math.round(o.knot/2)+gap)+'px)') },
-    labelStyle: { fontFamily:pilot.value ? "var(--ds-serif)" : "'Cormorant Garamond',serif", fontSize:(o.lsize||16)+'px', fontWeight:pilot.value ? 600 : 500,
-      letterSpacing:o.dense?'.05em':'.2em', textTransform:'uppercase', color:o.color, opacity:pilot.value || o.active ? 1 : 0.85,
+    labelStyle: { fontFamily:pilot.value ? "var(--ds-serif)" : "'Cormorant Garamond',serif", fontSize:(o.lsize||16)+'px', fontWeight:o.home || pilot.value ? 600 : 500,
+      letterSpacing:o.home?'0':o.dense?'.05em':'.2em', textTransform:o.home?'none':'uppercase', color:o.color, opacity:pilot.value || o.active ? 1 : 0.85,
       whiteSpace:o.wrap?'normal':'nowrap', maxWidth:o.wrap?'160px':'none', textAlign:'center', lineHeight:1.18,
       textShadow:th.labelShadow || '0 0 7px rgba(5,6,10,.95), 0 0 16px rgba(5,6,10,.85), 0 1px 3px rgba(5,6,10,.95)',
       transition:'opacity .5s' },
-    subStyle: { fontFamily:pilot.value ? 'var(--ds-sans)' : "'Hanken Grotesk',sans-serif", fontSize:pilot.value ? '12px' : '9px', letterSpacing:'.32em',
-      textTransform:'uppercase', color:o.color, opacity:o.sub ? (pilot.value ? 1 : 0.55) : 0, textAlign:'center',
+    subStyle: { fontFamily:pilot.value ? 'var(--ds-sans)' : "'Hanken Grotesk',sans-serif", fontSize:pilot.value ? '12px' : '9px', letterSpacing:o.home?'.1em':'.32em',
+      textTransform:o.home?'none':'uppercase', color:o.color, opacity:o.sub ? (pilot.value ? 1 : 0.55) : 0, textAlign:'center',
       textShadow:th.subShadow || '0 0 6px rgba(5,6,10,.95), 0 0 13px rgba(5,6,10,.85)' },
   }
 }
@@ -634,16 +634,16 @@ const vm = computed(() => {
   const sysObj = S.active ? SYSTEMS.find(s => s.id === S.active) : null
 
   if (S.view === 'home') {
-    nodes.push(mkNode({ cx:CX, x:0, y:0, scale:1.2, opacity:1, color:inkHi, knot:128,
-      img:IMG.main, label:'', sub:'Узел Узлов', lsize:30, onClick:null }, th))
-    const R = 212
+    nodes.push(mkNode({ cx:CX, x:0, y:0, scale:1, opacity:1, color:inkHi, knot:108,
+      img:IMG.main, label:'', sub:'THE KNOT OF KNOTS', lsize:30, onClick:null, home:true }, th))
+    const R = 166
     SYSTEMS.forEach((s, i) => {
       const ang = (-90 + i*90) * Math.PI/180
       const x = Math.cos(ang)*R, y = Math.sin(ang)*R
-      nodes.push(mkNode({ cx:CX, x, y, scale:1, opacity:1, color:ink, knot:96,
-        img:IMG[s.id], label:homeLabels[s.id], lsize:20, systemId:s.id, onClick:() => selectSystem(s.id) }, th))
-      const thread = 'M58 0 H76 L88 -12 H123 L135 0 H160 M58 0 H76 L88 12 H123 L135 0'
-      connectors.push({ ...mkLoreLink(thread, false, th, 'thread'), systemId: s.id, transform: 'rotate(' + ang * 180 / Math.PI + ')' })
+      nodes.push(mkNode({ cx:CX, x, y, scale:1, opacity:1, color:ink, knot:76,
+        img:IMG[s.id], label:homeLabels[s.id], lsize:21, home:true, systemId:s.id, onClick:() => selectSystem(s.id) }, th))
+      const transform = `rotate(${ang * 180 / Math.PI + 180}) translate(-300 -300)`
+      connectors.push({ ...mkLoreLink(homeTrace, false, th), echo: homeEcho, systemId: s.id, transform })
     })
   } else if (S.section && S.active && sysObj) {
     const entries = entriesFor(S.active, S.section).map(e => String(e).split('|')[0].split(' · ')[0])
@@ -1228,9 +1228,9 @@ if (initialClass) await loadClassData()
 </script>
 
 <template>
-  <div class="tkk" :class="[`theme-${state.theme}`, { 'is-lore-map': vm.isLoreMap, 'living-hub': livingHub, 'home-atlas': homeAtlas, 'atlas-still': motionPreference === 'off', 'ds-atlas': !vm.isSystem || state.active === '2024' }]" :style="{ background: vm.th.bg, '--living-scale': fit }">
-    <EnoaAtlasBackdrop :settings="homeAtlas" v-model:motion="motionPreference" />
-    <EnoaHomeSparks v-if="homeAtlas" :point="sparkTarget" :motion="motionPreference" />
+  <div class="tkk" :class="[`theme-${state.theme}`, { 'is-lore-map': vm.isLoreMap, 'living-hub': livingHub, 'home-atlas': homeAtlas, 'atlas-still': !homeAtlas && motionPreference === 'off', 'ds-atlas': !vm.isSystem || state.active === '2024' }]" :style="{ background: vm.th.bg, '--living-scale': fit }">
+    <EnoaAtlasBackdrop :home="homeAtlas" :motion="homeAtlas ? 'full' : motionPreference" />
+    <EnoaHomeSparks v-if="homeAtlas" :point="sparkTarget" motion="full" />
     <canvas v-else ref="canvasEl" class="tkk-canvas" aria-hidden="true" />
     <div v-if="vm.isLoreMap" class="tkk-lore-carpet-bg" aria-hidden="true" />
 
@@ -1251,8 +1251,8 @@ if (initialClass) await loadClassData()
 
       <section v-if="!vm.isSystem" class="tkk-mobile-home">
         <div class="tkk-mobile-intro">
-          <img :src="IMG.main" width="116" height="116" alt="Узел узлов">
-          <h1>Выберите нить</h1>
+          <img :src="IMG.main" width="116" height="116" alt="">
+          <h1>THE KNOT OF KNOTS</h1>
         </div>
         <div class="tkk-mobile-system-list">
           <button v-for="system in SYSTEMS" :key="system.id" type="button" class="tkk-mobile-system ds-control" @click="selectSystem(system.id)">
@@ -1322,26 +1322,21 @@ if (initialClass) await loadClassData()
       </template>
     </main>
 
-    <div v-if="route.path === '/' || route.path === '/dnd55e'" class="tkk-desktop-guide">
+    <div v-if="route.path === '/dnd55e'" class="tkk-desktop-guide">
       <UiBreadcrumb v-if="vm.isSystem" :items="[{ to: '/', label: 'Системы' }]" current="D&D 2024" />
-      <h1>{{ vm.isSystem ? 'D&D 2024' : 'Выберите нить' }}</h1>
+      <h1>D&D 2024</h1>
       <details>
-        <summary class="ds-control ds-button">{{ vm.isSystem ? 'Список разделов' : 'Список направлений' }}</summary>
+        <summary class="ds-control ds-button">Список разделов</summary>
         <div class="tkk-desktop-guide-list">
-          <template v-if="vm.isSystem">
-            <section v-for="group in mobileGroups" :key="group.name">
-              <h2>{{ group.name }}</h2>
-              <button v-for="section in group.sections" :key="section" type="button" class="ds-control" @click="openSection(section)">{{ section }}</button>
-            </section>
-          </template>
-          <button v-else v-for="system in SYSTEMS" :key="system.id" type="button" class="ds-control" @click="selectSystem(system.id)">
-            {{ system.id === 'lore' ? system.name : `${system.name} · ${system.tag}` }}
-          </button>
+          <section v-for="group in mobileGroups" :key="group.name">
+            <h2>{{ group.name }}</h2>
+            <button v-for="section in group.sections" :key="section" type="button" class="ds-control" @click="openSection(section)">{{ section }}</button>
+          </section>
         </div>
       </details>
     </div>
 
-    <svg v-if="!vm.isLoreMap" class="tkk-rings" :style="{ color: vm.th.ring }">
+    <svg v-if="!vm.isLoreMap && !homeAtlas" class="tkk-rings" :style="{ color: vm.th.ring }">
       <g :transform.attr="`translate(${center.x},${center.y})`">
         <g style="animation:ringTurn 240s linear infinite">
           <circle r="318" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="1 13" opacity="0.5" />
@@ -1373,14 +1368,16 @@ if (initialClass) await loadClassData()
             />
           </mask>
         </defs>
-        <g class="tkk-halo" :class="{ 'tkk-halo-lore': vm.isLoreMap }" aria-hidden="true">
+        <g v-if="!homeAtlas" class="tkk-halo" :class="{ 'tkk-halo-lore': vm.isLoreMap }" aria-hidden="true">
           <rect x="-300" y="-300" width="600" height="600" transform="rotate(45)" />
           <rect x="-436" y="-436" width="872" height="872" transform="rotate(45)" />
         </g>
-        <g v-for="(c, i) in vm.connectors" :key="'c'+i" :mask="`url(#${sparkMaskId})`">
+        <g v-for="(c, i) in vm.connectors" :key="'c'+i" :mask="homeAtlas ? undefined : `url(#${sparkMaskId})`">
           <path v-if="c.hasGlow" :d="c.d" :style="c.glow" />
-          <path :d="c.d" :style="c.base" :transform="c.transform" :data-system="c.systemId" :data-thread="livingHub && c.to || undefined" :data-ornament="livingHub && !c.to ? c.kind : undefined" :class="{ 'living-thread-highlight': livingHub && c.to && highlightedLoreRoute === c.to, 'atlas-thread-lit': homeAtlas && c.systemId && highlightedThread === c.systemId }" />
-          <path :d="c.d" :style="c.flow" />
+          <path :d="c.d" :style="c.base" :transform.attr="c.transform" :data-system="c.systemId" :data-thread="livingHub && c.to || undefined" :data-ornament="livingHub && !c.to ? c.kind : undefined" :class="{ 'living-thread-highlight': livingHub && c.to && highlightedLoreRoute === c.to }" />
+          <path v-if="homeAtlas && c.echo" :d="c.echo" class="atlas-thread-echo"
+            :transform.attr="c.transform" />
+          <path v-if="!homeAtlas" :d="c.d" :style="c.flow" />
           <circle v-if="c.hasSpark" :r.attr="c.sparkR" :style="c.sparkStyle">
             <animateMotion :dur="c.sparkDur" :begin="c.sparkBegin" repeatCount="indefinite" :path="c.d" />
           </circle>
@@ -1401,7 +1398,7 @@ if (initialClass) await loadClassData()
         @keydown.enter.self="(pilot || homeAtlas) && node.onClick?.()"
         @keydown.space.self="(pilot || homeAtlas) && node.onClick && ($event.preventDefault(), node.onClick())"
       >
-        <div :style="node.discStyle" />
+        <div v-if="!homeAtlas || state.theme === 'void'" :style="node.discStyle" />
         <div v-if="node.hasMantraFrame" class="tkk-mantra-frame tkk-mantra-frame-outer" :style="node.frameOuterStyle" />
         <div v-if="node.hasFrame" :style="node.frameStyle" />
         <div v-if="node.hasMantraFrame" class="tkk-mantra-frame tkk-mantra-frame-inner" :style="node.frameInnerStyle" />
@@ -1421,11 +1418,11 @@ if (initialClass) await loadClassData()
           @pointerenter="hoveredLoreRoute = node.to" @pointerleave="hoveredLoreRoute = null"
           @focus="focusedLoreRoute = node.to" @blur="focusedLoreRoute = null"
           @click="beginLoreNavigation($event, node.to)">
-          <span class="living-knot-label">{{ node.hubCenter ? 'Узел Узлов' : node.label }}</span>
+          <span class="living-knot-label">{{ node.hubCenter ? 'Lore' : node.label }}</span>
         </NuxtLink>
         <div v-else :style="node.textStyle">
-          <div :style="node.labelStyle">{{ node.label }}</div>
-          <div :style="node.subStyle">{{ node.sub }}</div>
+          <div class="tkk-node-label" :style="node.labelStyle">{{ node.label }}</div>
+          <div class="tkk-node-sub" :style="node.subStyle">{{ node.sub }}</div>
         </div>
       </div>
     </div>
@@ -1555,16 +1552,86 @@ if (initialClass) await loadClassData()
 }
 .tkk.theme-madness .tkk-sidebar{border-right-color:rgba(215,187,255,.1);background:linear-gradient(180deg,rgba(30,20,50,.72),rgba(12,8,22,.62));box-shadow:10px 0 42px rgba(4,2,10,.16)}
 .tkk.theme-madness .tkk-sidebar-btn:hover{color:rgba(235,221,255,.98);background:linear-gradient(135deg,rgba(174,116,255,.14),rgba(90,89,211,.1));box-shadow:0 0 18px rgba(160,105,238,.09)}
+.tkk.home-atlas::before, .tkk.home-atlas::after { content: none; }
+.home-atlas .tkk-wordmark { top: 18px; display: flex; flex-direction: column-reverse; gap: 7px; }
+.home-atlas .tkk-wordmark-title { margin: 0; font-size: 31px; font-weight: 600; letter-spacing: .09em; }
+.home-atlas .tkk-wordmark-title span { opacity: 1 !important; }
+.home-atlas .tkk-wordmark-eyebrow { font-size: 8px; letter-spacing: .2em; }
+.home-atlas {
+  --atlas-symbol: #dce4ef;
+  --atlas-copy: #f1ebdf;
+  --atlas-thread: #75879e;
+  --atlas-thread-width: 1.1px;
+  --atlas-orbit: #78889e;
+}
+.home-atlas.theme-shamas {
+  --atlas-plate: #352921;
+  --atlas-symbol: #f1cd9c;
+  --atlas-copy: #fff1db;
+  --atlas-thread: #c5976d;
+  --atlas-thread-width: 2.5px;
+  --atlas-thread-shadow: 1px 1px 0 #1d130d;
+  --atlas-orbit: #b98d63;
+}
+.home-atlas.theme-manu {
+  --atlas-plate: #596976;
+  --atlas-symbol: #e6eef7;
+  --atlas-copy: #f6f7f8;
+  --atlas-thread: #b7c5d4;
+  --atlas-thread-width: 1.5px;
+  --atlas-orbit: #bccbd7;
+}
+.home-atlas.theme-madness {
+  --atlas-symbol: #ecd7f4;
+  --atlas-copy: #fae1d2;
+  --atlas-thread: #b478a5;
+  --atlas-thread-width: 1.25px;
+  --atlas-orbit: #bc87c0;
+}
+.home-atlas .tkk-knot::before {
+  position: absolute;
+  inset: 0;
+  content: '';
+  background: var(--atlas-symbol);
+  mask: var(--atlas-sigil) center / contain no-repeat;
+}
+.home-atlas .atlas-node-selected .tkk-knot::before { background: var(--theme-accent-strong); }
+.home-atlas :is(.tkk-node-label, .tkk-node-sub) { color: var(--atlas-copy) !important; }
+.home-atlas :is(.tkk-node-label, .tkk-node-sub):not(:empty) {
+  padding-inline: 3px;
+  background: var(--atlas-plate, transparent);
+}
+.home-atlas.theme-madness .tkk-conn path[data-system] {
+  filter: drop-shadow(1px 0 0 #ab715e);
+}
+.home-atlas .tkk-conn path[data-system] {
+  stroke: var(--atlas-thread) !important;
+  stroke-width: var(--atlas-thread-width) !important;
+  filter: drop-shadow(var(--atlas-thread-shadow, 0 0 0 transparent));
+  vector-effect: non-scaling-stroke;
+}
+@media (max-width: 760px) {
+  .home-atlas .tkk-wordmark { display: none; }
+}
 .home-atlas .tkk-nodes { animation: atlas-appear .75s ease-out both; }
 .home-atlas .tkk-node[tabindex]:focus-visible .tkk-knot { outline: 2px solid var(--theme-focus); outline-offset: 3px; border-radius: 12px; }
-.home-atlas .atlas-thread-lit,
-.home-atlas:has(.tkk-node[data-system="lore"]:is(:hover, :focus)) .tkk-conn [data-system="lore"],
-.home-atlas:has(.tkk-node[data-system="5e"]:is(:hover, :focus)) .tkk-conn [data-system="5e"],
-.home-atlas:has(.tkk-node[data-system="2024"]:is(:hover, :focus)) .tkk-conn [data-system="2024"],
-.home-atlas:has(.tkk-node[data-system="pf"]:is(:hover, :focus)) .tkk-conn [data-system="pf"] {
-  stroke: var(--theme-accent-strong) !important;
-  stroke-width: 1.7px !important;
+.home-atlas:where(:not(.theme-void)) :where(.tkk-conn) [data-system] {
+  stroke: rgba(var(--theme-accent-strong-rgb), .59) !important;
+  stroke-width: 1.35px !important;
 }
+.home-atlas:not(.theme-void) .tkk-wordmark-eyebrow {
+  color: rgba(var(--theme-text-rgb), .76);
+}
+.atlas-thread-echo {
+  fill: none;
+  stroke: var(--atlas-thread);
+  stroke-width: 1.1px;
+  opacity: .78;
+  vector-effect: non-scaling-stroke;
+}
+.home-atlas.theme-shamas .atlas-thread-echo { stroke: #ddb386; }
+.home-atlas.theme-manu .atlas-thread-echo { opacity: .58; }
+.home-atlas.theme-madness .atlas-thread-echo { stroke: #ad796f; }
 .home-atlas .atlas-node-selected .tkk-knot { animation: atlas-resonance .46s ease-out both !important; }
 .atlas-still .tkk-nodes, .atlas-still .tkk-rings g, .atlas-still .tkk-conn path, .atlas-still .tkk-knot { animation: none !important; }
 @keyframes atlas-appear { from { opacity: 0; } to { opacity: 1; } }
