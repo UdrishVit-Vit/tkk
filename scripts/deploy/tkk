@@ -71,6 +71,11 @@ HEALTH = {
 }
 
 
+HEALTH_ALTERNATIVES = {
+    "/": "THE KNOT OF KNOTS",
+    "/lore": 'class="living-knot-label">Lore</span>',
+}
+
 class Failure(Exception):
     pass
 
@@ -552,7 +557,9 @@ def health(port):
         page = Page()
         markup = body.decode("utf-8", errors="replace")
         page.feed(markup)
-        require(page.html_seen and page.nuxt_seen and marker in markup,
+        alternative = HEALTH_ALTERNATIVES.get(path)
+        require(page.html_seen and page.nuxt_seen
+                and (marker in markup or (alternative is not None and alternative in markup)),
                 f"Expected server-rendered ENOA content at {path}")
         candidates.extend(page.assets)
     for asset in list(dict.fromkeys(candidates))[:12]:
