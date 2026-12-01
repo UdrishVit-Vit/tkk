@@ -313,7 +313,9 @@ function activate(event, node) {
           <path :d="coreFrame" class="core-frame" />
           <path :d="coreFrame" class="core-inlay" transform="translate(500 330) scale(.91) translate(-500 -330)" />
         </svg>
-        <img :src="IMG.lore" alt="" width="110" height="110">
+        <NuxtLink to="/" class="center-link" aria-label="На главную">
+          <img :src="IMG.lore" alt="" width="110" height="110">
+        </NuxtLink>
         <h1 v-if="!branchLayout" id="inner-lore-title">Lore</h1>
       </div>
       <NuxtLink v-for="node in nodes" :key="node.to" :to="node.to" no-prefetch class="seal"
@@ -476,6 +478,10 @@ function activate(event, node) {
   translate: -50% -50%;
 }
 .center { inset: 45.9% auto auto 50%; align-items: center; }
+.center-link { position: relative; display: block; border-radius: 2px; }
+.center-link::before { content: ''; position: absolute; inset: -8px; }
+.center-link:focus-visible { outline: 2px solid var(--theme-focus); outline-offset: 6px; }
+.center-link:is(:hover, :focus-visible) img { filter: brightness(1.2); }
 .center img {
   width: clamp(88px, 9.5vh, 105px);
   height: auto;
