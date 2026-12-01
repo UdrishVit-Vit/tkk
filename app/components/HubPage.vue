@@ -23,7 +23,7 @@ const livingHub = computed(() => route.path.replace(/\/$/, "") === "/lore")
 const slots = useSlots()
 const customLore = computed(() => livingHub.value && Boolean(slots.lore))
 const motionPreference = useCookie("tkk-motion", { default: () => "full", sameSite: "lax", maxAge: 31536000 })
-const homeAtlas = computed(() => route.path === '/' && state.view === 'home')
+const homeAtlas = computed(() => route.path === '/' && !props.initialSystem)
 const selectedThread = ref(null)
 const sparkTarget = ref(null)
 const homePaths = { '5e': '/dnd5e', '2024': '/dnd55e', pf: '/pf2e', lore: '/lore' }
@@ -33,10 +33,7 @@ onUnmounted(() => clearTimeout(activationTimer))
 
 const loreRoutes = SECTION_ROUTES_BY_SYSTEM.lore
 const nextLoreRoute = ref(null)
-const hoveredLoreRoute = ref(null)
-const focusedLoreRoute = ref(null)
 const previousLoreRoute = useState("lore-previous-route", () => null)
-const highlightedLoreRoute = computed(() => nextLoreRoute.value || focusedLoreRoute.value || hoveredLoreRoute.value)
 let removeLoreRouteHook
 
 function beginLoreNavigation(event, destination) {
@@ -199,24 +196,26 @@ const classFeatureUrl = (id, system) => `${featureRefBase(system)}/class-feature
 if (!props.initialClass && route.query.section === 'classes' && route.query.class && CLASS_FROM_QUERY[route.query.class]) {
   navigateTo(`/dnd5e/classes/${route.query.class}`, { replace: true })
 }
-if (!props.initialSystem && route.path === '/' && route.query.system === '5e' && !route.query.section && !route.query.class) {
-  navigateTo('/dnd5e', { replace: true })
-}
-if (!props.initialSystem && route.path === '/' && route.query.system === '2024' && !route.query.section && !route.query.class) {
-  navigateTo('/dnd55e', { replace: true })
-}
-if (!props.initialSystem && route.path === '/' && route.query.system === 'lore' && !route.query.section && !route.query.class) {
-  navigateTo('/lore', { replace: true })
+const requestedSystem = route.query.system
+const legacySystem = typeof requestedSystem === 'string' && Object.hasOwn(homePaths, requestedSystem) ? homePaths[requestedSystem] : null
+if (!props.initialSystem && route.path === '/' && legacySystem && !route.query.class) {
+  const { system, ...query } = route.query
+  navigateTo({ path: legacySystem, query }, { replace: true })
 }
 
-// Allow deep-linking straight into a system map, e.g. /dnd5e (used by the
-// races page's central node to jump back to "D&D 5e" instead of the home view).
-const initialSystem = props.initialSystem || route.query.system
+// System selection is determined by the page route.
+const initialSystem = props.initialSystem
 if (initialSystem && SYSTEMS.some(s => s.id === initialSystem)) {
   state.view = 'system'
   state.active = initialSystem
 }
-const initialSection = props.initialSection || null
+function sectionFromQuery(system, value) {
+  if (typeof value !== 'string') return null
+  const definition = SYSTEMS.find(item => item.id === system)
+  const sections = definition?.groups?.flatMap(group => group.sections) ?? definition?.sections
+  return sections?.includes(value) ? value : null
+}
+const initialSection = props.initialSection || sectionFromQuery(initialSystem, route.query.section)
 if (initialSection) state.section = initialSection
 const initialClass = props.initialClass || null
 if (initialClass) {
@@ -258,16 +257,13 @@ watch(() => [props.initialSystem, props.initialSection, props.initialClass], ([s
   state.openSubclass = null
 })
 
-// Keep only the selected system in the root map query. Class pages have clean
-// routes such as /dnd5e/classes/bard.
-watch(() => state.active, (id) => {
-  if (!props.syncQuery) return
-  const next = { ...route.query }
-  if (id) next.system = id
-  else delete next.system
-  delete next.section
-  delete next.class
-  router.replace({ query: next })
+watch(() => route.query.section, (section, previousSection) => {
+  if (props.initialSection || !props.initialSystem) return
+  const selected = sectionFromQuery(props.initialSystem, section)
+  if (selected || sectionFromQuery(props.initialSystem, previousSection)) {
+    state.section = selected
+    state.cls = null
+  }
 })
 
 const canvasEl = ref(null)
@@ -315,7 +311,8 @@ watch(() => [state.view, state.section], applyFit)
 
 function selectSystem(id) {
   const path = homePaths[id]
-  if (path && !props.initialSystem) {
+  if (path) {
+    closeNavigationPanels()
     if (selectedThread.value) return
     const animate = homeAtlas.value
       && window.matchMedia('(min-width: 761px) and (prefers-reduced-motion: no-preference)').matches
@@ -334,13 +331,19 @@ function selectSystem(id) {
     }, 460)
     return
   }
-  Object.assign(state, { view:'system', active:id, group:null, section:null, overlay:null })
 }
-function recenter() { Object.assign(state, { view:'home', active:null, group:null, section:null }) }
+function recenter() {
+  closeNavigationPanels()
+  if (route.path !== '/' || route.query.system) return navigateTo('/')
+  Object.assign(state, { view:'home', active:null, group:null, section:null })
+}
 function goUp() {
   const sys = SYSTEMS.find(x => x.id === state.active)
   if (state.cls) closeClass()
   else if (state.section && props.initialSection) {
+    navigateTo(systemHome(state.active))
+  }
+  else if (state.section && sectionFromQuery(state.active, route.query.section)) {
     navigateTo(systemHome(state.active))
   }
   else if (state.section) state.section = null
@@ -354,8 +357,21 @@ function crumbSystem() {
 // "Расы и происхождения" (D&D 5e/2014) and "Виды" (D&D 5.5e/2024) are different
 // rulesets with their own terms — each gets its own page branch instead of
 // sharing one /races list, the same way Pathfinder will get its own branch.
-const SYSTEM_HOME = { '5e': '/dnd5e', '2024': '/dnd55e', pf: '/pf2e', lore: '/lore' }
-function systemHome(id) { return SYSTEM_HOME[id] || '/dnd5e' }
+function systemHome(id) { return homePaths[id] || '/dnd5e' }
+function closeNavigationPanels() {
+  state.overlay = null
+  mobileMoreOpen.value = false
+  overlayTrigger = null
+}
+function openSearchResult({ sid, label, to }) {
+  if (!to) {
+    to = SECTION_ROUTES_BY_SYSTEM[sid]?.[label]
+      || (sid === '5e' && label === 'Классы' ? '/dnd5e/classes' : null)
+      || { path: systemHome(sid), query: { section: label } }
+  }
+  closeNavigationPanels()
+  return navigateTo(to)
+}
 function openSection(name) {
   const sectionRoute = SECTION_ROUTES_BY_SYSTEM[state.active]?.[name]
   if (sectionRoute) { navigateTo(sectionRoute); return }
@@ -635,7 +651,7 @@ const vm = computed(() => {
   const nodes = [], connectors = [], markers = [], embers = [], sparks = []
   const sysObj = S.active ? SYSTEMS.find(s => s.id === S.active) : null
 
-  if (S.view === 'home') {
+  if (homeAtlas.value) {
     nodes.push(mkNode({ cx:CX, x:0, y:0, scale:1, opacity:1, color:inkHi, knot:108,
       img:IMG.main, label:'', sub:'THE KNOT OF KNOTS', lsize:30, onClick:null, home:true }, th))
     const R = 166
@@ -708,80 +724,8 @@ const vm = computed(() => {
       nodes.unshift(mkNode({ cx:CX, x:0, y:0, scale:1.1, opacity:1, color:inkHi, knot:120,
         mask:nodeImg(S.section, S.active), label:S.section, sub:sysObj.name, lsize:23, active:true, onClick:() => centreSectionClick() }, th))
     }
-  } else if (sysObj) {
-    if (sysObj.id === 'lore') {
-      // Lore is arranged as one woven carpet diagram: every subject sits on a
-      // single evenly-spaced ring (angle = 360°/N), so adding or removing a
-      // subject never leaves a gap or crowds a neighbour. Each route bends
-      // once as it nears its node instead of radiating as a straight spoke,
-      // so navigation still reads as one continuous ornament.
-      const loreRingSections = ['Пантеон', 'Осколки', 'География', 'Фракции', 'Нить Башни Мафраш', 'Гильдии', 'Сказания', 'Узлы', 'Глоссарий', 'Календарь']
-      const ringSections = [...new Set([...loreRingSections, ...sysObj.sections])]
-      const loreRingRadius = 350
-      function loreSpoke(angleDeg) {
-        const rad = angleDeg * Math.PI / 180
-        const ux = Math.sin(rad), uy = -Math.cos(rad)
-        const perp = [uy, -ux]
-        const pt = (r, k = 0) => [Math.round(ux * r + perp[0] * k), Math.round(uy * r + perp[1] * k)]
-        const pStart = pt(82), p1 = pt(loreRingRadius * .6), p2 = pt(loreRingRadius * .66, 18), p3 = pt(loreRingRadius * .72), pEnd = pt(loreRingRadius)
-        const d = `M ${pStart[0]} ${pStart[1]} L ${p1[0]} ${p1[1]} L ${p2[0]} ${p2[1]} L ${p3[0]} ${p3[1]} L ${pEnd[0]} ${pEnd[1]}`
-        return { pos: pEnd, d, bends: [p1, p2, p3] }
-      }
-      const lorePositions = {}
-      const loreSpokes = {}
-      ringSections.forEach((sec, i) => {
-        const spoke = loreSpoke(i * (360 / ringSections.length))
-        lorePositions[sec] = spoke.pos
-        loreSpokes[sec] = [spoke.d, spoke.bends]
-      })
-
-      // Nested octagons, two interlocked squares and angular diagonals build the
-      // quiet carpet repeat behind the functional routes.
-      const ornamentPaths = [
-        'M 0 -328 L 296 -232 L 416 0 L 296 232 L 0 328 L -296 232 L -416 0 L -296 -232 Z',
-        'M 0 -328 L 416 0 L 0 328 L -416 0 Z',
-        'M -296 -232 L 296 -232 L 296 232 L -296 232 Z',
-        'M 0 -268 L 238 -188 L 338 0 L 238 188 L 0 268 L -238 188 L -338 0 L -238 -188 Z',
-        'M 0 -220 L 278 0 L 0 220 L -278 0 Z',
-        'M -196 -154 L 196 -154 L 196 154 L -196 154 Z',
-        'M -472 -104 L -368 -208 L -184 -208 L 0 -392 L 184 -208 L 368 -208 L 472 -104',
-        'M -472 104 L -368 208 L -184 208 L 0 392 L 184 208 L 368 208 L 472 104',
-      ]
-      ornamentPaths.forEach((d, i) => connectors.push(mkLoreLink(d, false, th, i < 3 ? 'lace' : 'ornament')))
-
-      const rotateLorePoint = ([x, y], angle) => {
-        const c = Math.cos(angle), s = Math.sin(angle)
-        return [Math.round(x*c-y*s), Math.round(x*s+y*c)]
-      }
-      const petal = [[0,-92],[-58,-154],[0,-244],[58,-154]]
-      for (let i=0; i<8; i++) {
-        const points = petal.map(point => rotateLorePoint(point, i*Math.PI/4))
-        const d = `M ${points[0][0]} ${points[0][1]} ` + points.slice(1).map(([px, py]) => `L ${px} ${py}`).join(' ') + ' Z'
-        connectors.push(mkLoreLink(d, false, th, livingHub.value ? 'solar' : i%2?'ornament':'lace'))
-      }
-      ;[
-        [0,-268],[238,-188],[338,0],[238,188],[0,268],[-238,188],[-338,0],[-238,-188],
-        [0,-220],[196,-154],[278,0],[196,154],[0,220],[-196,154],[-278,0],[-196,-154],
-      ].forEach(([mx, my], i) => markers.push(mkMarker(mx, my, i%4===0?3.4:2.2, false, th)))
-
-      sysObj.sections.forEach((sec) => {
-        const [x, y] = lorePositions[sec]
-        const [d, bends] = loreSpokes[sec]
-        const isOpen = S.section === sec
-        const destination = loreRoutes[sec]
-        connectors.push(mkLoreLink(d, isOpen, th, 'thread', destination))
-        bends.forEach(([bx, by], bi) => markers.push(mkMarker(bx, by, bi === 1 ? 3.2 : 2.5, false, th)))
-        nodes.push(mkNode({
-          cx:CX, x, y, scale:isOpen?1.14:1, opacity:1, color:isOpen?inkHi:ink,
-          knot:70, label:sec, sub:'', lsize:12.5,
-          dense:true, wrap:true, active:isOpen,
-          frame:'mantra', mask:nodeImg(sec, sysObj.id), to:destination, onClick:() => openSection(sec),
-        }, th))
-      })
-
-      const outerThread = 'M 0 -328 L 296 -232 L 416 0 L 296 232 L 0 328 L -296 232 L -416 0 L -296 -232 Z'
-      if (!livingHub.value) sparks.push(mkSpark(outerThread, 92, '-18s'))
-    } else if (sysObj.groups) {
+  } else if (sysObj && !customLore.value) {
+    if (sysObj.groups) {
       // ---- knot library. Section knots sit on a ring; every connection is a
       // drafted "circuit-board" branch (the /dnd5e/races look) — right-angle
       // bends, stub ticks and small knot beads — so the design lives in the
@@ -841,10 +785,10 @@ const vm = computed(() => {
           label:sec, sub:'', lsize:13, dense:secs.length>6, wrap:true, active:isOpen, mask:nodeImg(sec, sysObj.id), onClick:() => openSection(sec) }, th))
       })
     }
-    const centreLabel = sysObj.id === 'lore' ? '' : sysObj.name
-    const centreSub = sysObj.id === 'lore' ? '' : sysObj.tag
+    const centreLabel = sysObj.name
+    const centreSub = sysObj.tag
     nodes.unshift(mkNode({ cx:CX, x:0, y:0, scale:1.1, opacity:1, color:inkHi, knot:150,
-      img:IMG[sysObj.id], label:centreLabel, sub:centreSub, lsize:25, active:true, hubCenter: livingHub.value, to: livingHub.value ? '/' : undefined, onClick:() => recenter() }, th))
+      img:IMG[sysObj.id], label:centreLabel, sub:centreSub, lsize:25, active:true, onClick:recenter }, th))
   }
 
   const showSection = !!S.section && !!sysObj
@@ -875,8 +819,14 @@ const vm = computed(() => {
     secs.forEach(sec => idx.push({ label:sec, sys:s.name, sid:s.id }))
   })
   const q = S.query.trim().toLowerCase()
-  const results = (q ? idx.filter(r => r.label.toLowerCase().indexOf(q)>-1 || r.sys.toLowerCase().indexOf(q)>-1) : idx).slice(0,8)
-    .map(r => ({ label:r.label, sys:r.sys, onClick:() => { Object.assign(state, { view:'system', active:r.sid, section:r.label, overlay:null }) } }))
+  const systemResults = q ? SYSTEMS.filter(system =>
+    [system.name, homeLabels[system.id], system.tag].some(label => label.toLowerCase().includes(q))
+  ).map(system => ({ label: homeLabels[system.id], sys: system.tag, sid: system.id, to: homePaths[system.id] })) : []
+  const sectionResults = q ? idx.filter(result =>
+    result.label.toLowerCase().includes(q) || result.sys.toLowerCase().includes(q)
+  ) : idx
+  const results = [...systemResults, ...sectionResults].slice(0, 8)
+    .map(result => ({ ...result, onClick: () => openSearchResult(result) }))
 
   const class2024 = S.active === '2024'
     ? DND55E_CLASSES.find(item => item.title === S.cls)
@@ -1230,7 +1180,7 @@ if (initialClass) await loadClassData()
 </script>
 
 <template>
-  <div class="tkk" :class="[`theme-${state.theme}`, { 'is-lore-map': vm.isLoreMap, 'living-hub': livingHub, 'home-atlas': homeAtlas, 'atlas-still': !homeAtlas && motionPreference === 'off', 'ds-atlas': !vm.isSystem || state.active === '2024' }]" :style="{ background: vm.th.bg, '--living-scale': fit }">
+  <div class="tkk" :class="[`theme-${state.theme}`, { 'living-hub': livingHub, 'home-atlas': homeAtlas, 'atlas-still': !homeAtlas && motionPreference === 'off', 'ds-atlas': !vm.isSystem || state.active === '2024' }]" :style="{ background: vm.th.bg, '--living-scale': fit }">
     <EnoaAtlasBackdrop :home="homeAtlas" :motion="homeAtlas ? 'full' : motionPreference" />
     <EnoaHomeSparks v-if="homeAtlas" :point="sparkTarget" motion="full" />
     <canvas v-if="showLegacyCanvas" ref="canvasEl" class="tkk-canvas" aria-hidden="true" />
@@ -1242,7 +1192,6 @@ if (initialClass) await loadClassData()
       :motion="motionPreference"
       :navigate="beginLoreNavigation"
     />
-    <div v-if="vm.isLoreMap && !customLore" class="tkk-lore-carpet-bg" aria-hidden="true" />
 
     <main v-if="!customLore && !vm.showClassPage && !vm.showCards && !vm.showLoreHistory && !vm.showLoreGlossary && !vm.showLorePantheon && !vm.showLoreGeography && !vm.showLoreShards && !vm.showLoreFactions && !vm.showLoreTales && !vm.showLoreUzly && !vm.showLoreCalendar && !vm.showLoreGuilds" class="tkk-mobile" aria-label="Мобильная навигация">
       <header class="tkk-mobile-head">
@@ -1312,15 +1261,7 @@ if (initialClass) await loadClassData()
             <section v-for="(group, groupIndex) in mobileGroups" :key="group.name" class="tkk-mobile-group">
               <header v-if="!vm.isLoreMap"><span>0{{ groupIndex + 1 }}</span><h3>{{ group.name }}</h3></header>
               <template v-for="section in group.sections" :key="section">
-                <NuxtLink v-if="livingHub && loreRoutes[section]" :to="loreRoutes[section]" no-prefetch class="living-mobile-link ds-control"
-                  :data-selected="previousLoreRoute === loreRoutes[section] || undefined"
-                  :data-navigating="nextLoreRoute === loreRoutes[section] || undefined"
-                  @click="beginLoreNavigation($event, loreRoutes[section])">
-                  <span class="tkk-mobile-section-knot"><img :src="nodeImg(section, state.active)" alt=""></span>
-                  <b>{{ section }}</b>
-                  <UiActionIcon name="next" />
-                </NuxtLink>
-                <button v-else type="button" class="ds-control" @click="openSection(section)">
+                <button type="button" class="ds-control" @click="openSection(section)">
                 <span class="tkk-mobile-section-knot"><img v-if="nodeImg(section, state.active)" :src="nodeImg(section, state.active)" alt=""></span>
                 <b>{{ section }}</b>
                 <UiActionIcon name="next" />
@@ -1346,7 +1287,7 @@ if (initialClass) await loadClassData()
       </details>
     </div>
 
-    <svg v-if="!vm.isLoreMap && !homeAtlas" class="tkk-rings" :style="{ color: vm.th.ring }">
+    <svg v-if="!customLore && !homeAtlas" class="tkk-rings" :style="{ color: vm.th.ring }">
       <g :transform.attr="`translate(${center.x},${center.y})`">
         <g style="animation:ringTurn 240s linear infinite">
           <circle r="318" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="1 13" opacity="0.5" />
@@ -1378,13 +1319,13 @@ if (initialClass) await loadClassData()
             />
           </mask>
         </defs>
-        <g v-if="!homeAtlas" class="tkk-halo" :class="{ 'tkk-halo-lore': vm.isLoreMap }" aria-hidden="true">
+        <g v-if="!homeAtlas" class="tkk-halo" aria-hidden="true">
           <rect x="-300" y="-300" width="600" height="600" transform="rotate(45)" />
           <rect x="-436" y="-436" width="872" height="872" transform="rotate(45)" />
         </g>
         <g v-for="(c, i) in vm.connectors" :key="'c'+i" :mask="homeAtlas ? undefined : `url(#${sparkMaskId})`">
           <path v-if="c.hasGlow" :d="c.d" :style="c.glow" />
-          <path :d="c.d" :style="c.base" :transform.attr="c.transform" :data-system="c.systemId" :data-thread="livingHub && c.to || undefined" :data-ornament="livingHub && !c.to ? c.kind : undefined" :class="{ 'living-thread-highlight': livingHub && c.to && highlightedLoreRoute === c.to }" />
+          <path :d="c.d" :style="c.base" :transform.attr="c.transform" :data-system="c.systemId" />
           <path v-if="homeAtlas && c.echo" :d="c.echo" class="atlas-thread-echo"
             :transform.attr="c.transform" />
           <path v-if="!homeAtlas" :d="c.d" :style="c.flow" />
@@ -1401,10 +1342,10 @@ if (initialClass) await loadClassData()
     </svg>
 
     <div v-if="!customLore" class="tkk-nodes" :style="{ transform: `scale(${fit})` }">
-      <div v-for="(node, i) in vm.nodes" :key="'n'+i" class="tkk-node" :class="{ 'is-interactive': !!node.onClick && !(livingHub && node.to), 'living-node': livingHub && node.to, 'living-center': livingHub && node.hubCenter, 'atlas-node-selected': homeAtlas && node.systemId && selectedThread === node.systemId }" :style="node.boxStyle" :data-system="node.systemId" :role="(pilot || homeAtlas) && node.onClick && !(livingHub && node.to) ? 'button' : undefined"
-        :tabindex="(pilot || homeAtlas) && node.onClick && !(livingHub && node.to) ? (state.section ? -1 : 0) : undefined"
-        :aria-label="(pilot || homeAtlas) && node.onClick && !(livingHub && node.to) ? node.label : undefined"
-        @click="!(livingHub && node.to) && node.onClick?.()"
+      <div v-for="(node, i) in vm.nodes" :key="'n'+i" class="tkk-node" :class="{ 'is-interactive': !!node.onClick, 'living-node': livingHub && node.to, 'living-center': livingHub && node.hubCenter, 'atlas-node-selected': homeAtlas && node.systemId && selectedThread === node.systemId }" :style="node.boxStyle" :data-system="node.systemId" :role="(pilot || homeAtlas) && node.onClick ? 'button' : undefined"
+        :tabindex="(pilot || homeAtlas) && node.onClick ? (state.section ? -1 : 0) : undefined"
+        :aria-label="(pilot || homeAtlas) && node.onClick ? node.label : undefined"
+        @click="node.onClick?.()"
         @keydown.enter.self="(pilot || homeAtlas) && node.onClick?.()"
         @keydown.space.self="(pilot || homeAtlas) && node.onClick && ($event.preventDefault(), node.onClick())"
       >
@@ -1421,16 +1362,7 @@ if (initialClass) await loadClassData()
             </g>
           </svg>
         </div>
-        <NuxtLink v-if="livingHub && node.to" :to="node.to" no-prefetch class="living-knot-link"
-          :data-selected="previousLoreRoute === node.to || undefined"
-          :data-navigating="nextLoreRoute === node.to || undefined"
-          :aria-label="node.hubCenter ? 'Вернуться к системам' : undefined"
-          @pointerenter="hoveredLoreRoute = node.to" @pointerleave="hoveredLoreRoute = null"
-          @focus="focusedLoreRoute = node.to" @blur="focusedLoreRoute = null"
-          @click="beginLoreNavigation($event, node.to)">
-          <span class="living-knot-label">{{ node.hubCenter ? 'Lore' : node.label }}</span>
-        </NuxtLink>
-        <div v-else :style="node.textStyle">
+        <div :style="node.textStyle">
           <div class="tkk-node-label" :style="node.labelStyle">{{ node.label }}</div>
           <div class="tkk-node-sub" :style="node.subStyle">{{ node.sub }}</div>
         </div>
@@ -1652,18 +1584,12 @@ if (initialClass) await loadClassData()
   .home-atlas .tkk-nodes, .home-atlas .tkk-rings g, .home-atlas .tkk-conn path, .home-atlas .tkk-knot, .tkk.theme-madness::before { animation: none !important; }
 }
 .tkk-canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1}
-.tkk-lore-carpet-bg{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:.72;background:linear-gradient(45deg,transparent 49.85%,rgba(var(--theme-accent-rgb),.026) 49.94% 50.06%,transparent 50.15%) 0 0/184px 184px,linear-gradient(135deg,transparent 49.85%,rgba(var(--theme-contrast-rgb),.021) 49.94% 50.06%,transparent 50.15%) 0 0/184px 184px,radial-gradient(circle,rgba(var(--theme-accent-rgb),.16) 0 1px,transparent 1.5px) 0 0/92px 92px;-webkit-mask-image:radial-gradient(ellipse 72% 82% at 52% 50%,#000 18%,rgba(0,0,0,.72) 58%,transparent 92%);mask-image:radial-gradient(ellipse 72% 82% at 52% 50%,#000 18%,rgba(0,0,0,.72) 58%,transparent 92%)}
 .tkk-rings{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
 .tkk-conn{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none;overflow:visible}
 .tkk-halo rect{fill:none;stroke:rgba(var(--theme-accent-rgb),.14);stroke-width:1}
 .tkk-halo rect:first-child{stroke:rgba(var(--theme-accent-rgb),.22)}
 .tkk-halo-lore rect{stroke:rgba(var(--theme-accent-rgb),.11);stroke-width:.7}
 .tkk-halo-lore rect:first-child{stroke:rgba(var(--theme-accent-rgb),.18)}
-.tkk.is-lore-map .tkk-knot{filter:drop-shadow(0 0 5px rgba(var(--theme-accent-rgb),.16))!important}
-.tkk.is-lore-map .tkk-node.is-interactive:hover .tkk-knot{transform:translate(-50%,-50%) scale(1.12)!important;filter:drop-shadow(0 0 11px rgba(var(--theme-accent-rgb),.34))!important}
-.tkk.is-lore-map .tkk-mantra-frame{transition:transform .5s ease,border-color .35s,opacity .35s}
-.tkk.is-lore-map .tkk-node.is-interactive:hover .tkk-mantra-frame-outer{transform:translate(-50%,-50%) rotate(45deg) scale(1.04)!important;border-color:rgba(var(--theme-accent-strong-rgb),.34)!important}
-.tkk.is-lore-map .tkk-node.is-interactive:hover .tkk-mantra-frame-inner{transform:translate(-50%,-50%) rotate(45deg) scale(.94)!important;border-color:rgba(var(--theme-accent-strong-rgb),.5)!important}
 .tkk-nodes{position:absolute;inset:0;z-index:4;pointer-events:none;transform-origin:calc(50% + 34px) 50%}
 .tkk-node{cursor:default}
 .tkk-node.is-interactive .tkk-knot:hover{transform:translate(-50%,-50%) scale(1.2) !important}
