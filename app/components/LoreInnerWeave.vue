@@ -192,7 +192,7 @@ function activate(event, node) {
   <main class="inner-weave" :class="{ 'branch-layout': branchLayout }" :data-motion="motion">
     <nav ref="chart" class="cosmogram" aria-labelledby="inner-lore-title" :data-active="Boolean(activeRoute) || undefined">
       <!-- Keep the accessible heading compatible with the installed DEV health check. -->
-      <h1 v-if="branchLayout" id="inner-lore-title" class="sr-only"><span class="living-knot-label">Lore</span></h1>
+      <h1 v-if="branchLayout" id="inner-lore-title" class="sr-only" v-html="'<span class=&quot;living-knot-label&quot;>Lore</span>'" />
       <EnoaHomeSparks :point="sparkPoint" :motion="motion" :center-offset="0" />
       <svg v-if="branchLayout" class="threads branch-threads" viewBox="0 0 1000 674" aria-hidden="true">
         <defs>
