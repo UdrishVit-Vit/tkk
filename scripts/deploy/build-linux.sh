@@ -23,7 +23,8 @@ printf 'Build directory: %s\n' "$work"
 mkdir "$work/source" "$work/home" "$work/tmp"
 git -C "$repo" archive "$revision" -- \
     app content public scripts patches package.json pnpm-lock.yaml pnpm-workspace.yaml \
-    nuxt.config.ts content.config.ts tsconfig.json |
+    nuxt.config.ts content.config.ts tsconfig.json \
+    ':(exclude)scripts/deploy/test-deployment.sh' |
     tar -x -C "$work/source" --no-same-owner --no-same-permissions
 
 # A fresh HOME and a clean environment exclude external credentials and DB settings.
