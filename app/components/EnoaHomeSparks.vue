@@ -2,6 +2,7 @@
 const props = defineProps({
   point: Object,
   motion: String,
+  centerOffset: { type: Number, default: 34 },
 })
 
 const canvas = ref(null)
@@ -15,7 +16,7 @@ let lastTime = 0
 let arrival = null
 const motes = []
 const count = 16
-const center = () => ({ x: .5 + 34 / width, y: .5 })
+const center = () => ({ x: .5 + props.centerOffset / width, y: .5 })
 
 function origin(index, initial = false) {
   const angle = index * 2.39996 + Math.random() * .42

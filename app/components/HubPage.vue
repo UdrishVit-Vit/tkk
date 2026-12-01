@@ -5,6 +5,7 @@ import { SYSTEMS, POOL, IMG, nodeImg, classImg, layoutPoints, entriesFor } from 
 import { useKnotCanvas } from '~/composables/useKnotCanvas.js'
 import { FRACTAL_WEAVE_THEMES, fractalWeaveMapColors, isFractalWeaveRoute } from '~/data/fractalWeave.js'
 import { SECTION_ROUTES_BY_SYSTEM } from '~/data/sectionRoutes.js'
+import { WEAVE_TRACE, WEAVE_ECHO } from '~/data/cosmogramThreads.js'
 
 const props = defineProps({
   initialSystem: { type: String, default: '' },
@@ -19,10 +20,10 @@ const router = useRouter()
 const { theme: selectedTheme } = useKnotTheme()
 const pilot = computed(() => isFractalWeaveRoute(route.path))
 const livingHub = computed(() => route.path.replace(/\/$/, "") === "/lore")
+const slots = useSlots()
+const customLore = computed(() => livingHub.value && Boolean(slots.lore))
 const motionPreference = useCookie("tkk-motion", { default: () => "full", sameSite: "lax", maxAge: 31536000 })
 const homeAtlas = computed(() => route.path === '/' && state.view === 'home')
-const homeTrace = 'M241 297H223L205 315H179L164 300H154'
-const homeEcho = 'M241 304H221L215 298M209 292L202 285H181L162 304H154'
 const selectedThread = ref(null)
 const sparkTarget = ref(null)
 const homePaths = { '5e': '/dnd5e', '2024': '/dnd55e', pf: '/pf2e', lore: '/lore' }
@@ -271,8 +272,9 @@ watch(() => state.active, (id) => {
 
 const canvasEl = ref(null)
 const { start, stop } = useKnotCanvas(canvasEl, 46, selectedTheme, pilotPalette, livingHub, motionPreference)
-watch(homeAtlas, home => home ? stop() : nextTick(start))
-onMounted(() => { if (!homeAtlas.value) start() })
+const showLegacyCanvas = computed(() => !homeAtlas.value && !customLore.value)
+watch(showLegacyCanvas, visible => visible ? nextTick(start) : stop())
+onMounted(() => { if (showLegacyCanvas.value) start() })
 onUnmounted(stop)
 
 function onKeydown(event) {
@@ -643,7 +645,7 @@ const vm = computed(() => {
       nodes.push(mkNode({ cx:CX, x, y, scale:1, opacity:1, color:ink, knot:76,
         img:IMG[s.id], label:homeLabels[s.id], lsize:21, home:true, systemId:s.id, onClick:() => selectSystem(s.id) }, th))
       const transform = `rotate(${ang * 180 / Math.PI + 180}) translate(-300 -300)`
-      connectors.push({ ...mkLoreLink(homeTrace, false, th), echo: homeEcho, systemId: s.id, transform })
+      connectors.push({ ...mkLoreLink(WEAVE_TRACE, false, th), echo: WEAVE_ECHO, systemId: s.id, transform })
     })
   } else if (S.section && S.active && sysObj) {
     const entries = entriesFor(S.active, S.section).map(e => String(e).split('|')[0].split(' · ')[0])
@@ -1231,10 +1233,18 @@ if (initialClass) await loadClassData()
   <div class="tkk" :class="[`theme-${state.theme}`, { 'is-lore-map': vm.isLoreMap, 'living-hub': livingHub, 'home-atlas': homeAtlas, 'atlas-still': !homeAtlas && motionPreference === 'off', 'ds-atlas': !vm.isSystem || state.active === '2024' }]" :style="{ background: vm.th.bg, '--living-scale': fit }">
     <EnoaAtlasBackdrop :home="homeAtlas" :motion="homeAtlas ? 'full' : motionPreference" />
     <EnoaHomeSparks v-if="homeAtlas" :point="sparkTarget" motion="full" />
-    <canvas v-else ref="canvasEl" class="tkk-canvas" aria-hidden="true" />
-    <div v-if="vm.isLoreMap" class="tkk-lore-carpet-bg" aria-hidden="true" />
+    <canvas v-if="showLegacyCanvas" ref="canvasEl" class="tkk-canvas" aria-hidden="true" />
+    <slot
+      v-if="customLore"
+      name="lore"
+      :pending-route="nextLoreRoute"
+      :previous-route="previousLoreRoute"
+      :motion="motionPreference"
+      :navigate="beginLoreNavigation"
+    />
+    <div v-if="vm.isLoreMap && !customLore" class="tkk-lore-carpet-bg" aria-hidden="true" />
 
-    <main v-if="!vm.showClassPage && !vm.showCards && !vm.showLoreHistory && !vm.showLoreGlossary && !vm.showLorePantheon && !vm.showLoreGeography && !vm.showLoreShards && !vm.showLoreFactions && !vm.showLoreTales && !vm.showLoreUzly && !vm.showLoreCalendar && !vm.showLoreGuilds" class="tkk-mobile" aria-label="Мобильная навигация">
+    <main v-if="!customLore && !vm.showClassPage && !vm.showCards && !vm.showLoreHistory && !vm.showLoreGlossary && !vm.showLorePantheon && !vm.showLoreGeography && !vm.showLoreShards && !vm.showLoreFactions && !vm.showLoreTales && !vm.showLoreUzly && !vm.showLoreCalendar && !vm.showLoreGuilds" class="tkk-mobile" aria-label="Мобильная навигация">
       <header class="tkk-mobile-head">
         <NuxtLink v-if="livingHub" to="/" class="tkk-mobile-back ds-control ds-button" aria-label="Назад к системам"><UiActionIcon name="back" /></NuxtLink>
         <button v-else class="tkk-mobile-back ds-control ds-button" :class="{ placeholder: !vm.isSystem }" type="button" :aria-label="vm.isSystem ? 'Назад к системам' : undefined" :tabindex="vm.isSystem ? 0 : -1" @click="vm.isSystem && goUp()">
@@ -1348,7 +1358,7 @@ if (initialClass) await loadClassData()
       </g>
     </svg>
 
-    <svg class="tkk-conn" aria-hidden="true" focusable="false">
+    <svg v-if="!customLore" class="tkk-conn" aria-hidden="true" focusable="false">
       <g :transform.attr="`translate(${center.x},${center.y}) scale(${fit})`">
         <defs>
           <radialGradient :id="sparkFadeId">
@@ -1390,7 +1400,7 @@ if (initialClass) await loadClassData()
       </g>
     </svg>
 
-    <div class="tkk-nodes" :style="{ transform: `scale(${fit})` }">
+    <div v-if="!customLore" class="tkk-nodes" :style="{ transform: `scale(${fit})` }">
       <div v-for="(node, i) in vm.nodes" :key="'n'+i" class="tkk-node" :class="{ 'is-interactive': !!node.onClick && !(livingHub && node.to), 'living-node': livingHub && node.to, 'living-center': livingHub && node.hubCenter, 'atlas-node-selected': homeAtlas && node.systemId && selectedThread === node.systemId }" :style="node.boxStyle" :data-system="node.systemId" :role="(pilot || homeAtlas) && node.onClick && !(livingHub && node.to) ? 'button' : undefined"
         :tabindex="(pilot || homeAtlas) && node.onClick && !(livingHub && node.to) ? (state.section ? -1 : 0) : undefined"
         :aria-label="(pilot || homeAtlas) && node.onClick && !(livingHub && node.to) ? node.label : undefined"
@@ -1427,16 +1437,16 @@ if (initialClass) await loadClassData()
       </div>
     </div>
 
-    <div class="tkk-wordmark">
+    <div v-if="!customLore" class="tkk-wordmark">
       <div class="tkk-wordmark-eyebrow">Threads of the Knot of Knots</div>
       <div class="tkk-wordmark-title">TKK<span style="opacity:.5">.club</span></div>
     </div>
 
-    <nav v-if="livingHub" aria-label="Навигационная цепочка" class="tkk-crumb">
+    <nav v-if="livingHub && !customLore" aria-label="Навигационная цепочка" class="tkk-crumb">
       <NuxtLink to="/" class="tkk-crumb-link">Системы</NuxtLink><span aria-hidden="true" class="tkk-crumb-sep">/</span>
       <span aria-current="page" class="tkk-crumb-strong">Lore</span>
     </nav>
-    <div v-else-if="vm.isSystem && route.path !== '/dnd55e'" class="tkk-crumb">
+    <div v-else-if="!customLore && vm.isSystem && route.path !== '/dnd55e'" class="tkk-crumb">
       <span class="tkk-crumb-link" @click="recenter">Системы</span>
       <span class="tkk-crumb-sep">/</span>
       <span class="tkk-crumb-link tkk-crumb-strong" @click="crumbSystem">{{ vm.activeName }}</span>
@@ -1455,7 +1465,7 @@ if (initialClass) await loadClassData()
       <span class="tkk-crumb-exit" @click="goUp">← выйти</span>
     </div>
 
-    <div v-if="vm.showFrame" class="tkk-ornate-frame" :style="{ '--tint': vm.th.glow }">
+    <div v-if="vm.showFrame && !customLore" class="tkk-ornate-frame" :style="{ '--tint': vm.th.glow }">
       <div class="tkk-ornate-frame-inner" />
       <svg width="74" height="74" viewBox="0 0 74 74" class="corner corner-tl"><g fill="none" :stroke="vm.th.glow+'0.5)'" stroke-width="1.1"><path d="M2 66 L2 2 L66 2"/><path d="M11 66 L11 11 L66 11"/><path d="M22 38 L22 22 L38 22 L38 30 L30 30 L30 27"/></g></svg>
       <svg width="74" height="74" viewBox="0 0 74 74" class="corner corner-tr"><g fill="none" :stroke="vm.th.glow+'0.5)'" stroke-width="1.1"><path d="M2 66 L2 2 L66 2"/><path d="M11 66 L11 11 L66 11"/><path d="M22 38 L22 22 L38 22 L38 30 L30 30 L30 27"/></g></svg>
